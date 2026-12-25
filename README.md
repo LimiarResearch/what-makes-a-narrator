@@ -3,7 +3,7 @@
 Code, recorded lives and study protocols for the paper **What Makes a Narrator? A Closed-Loop Agent That Tells Its Own Life and Acts Inside the Story It Makes Up**, by Gabriel Santos, Limiar Research.
 
 - Paper: [`paper/paper.pdf`](paper/paper.pdf)
-- Archive: [doi:10.5281/zenodo.25629926](https://doi.org/10.5281/zenodo.25629926)
+- Archive: [doi:10.5281/zenodo.25629926](https://doi.org/10.5281/zenodo.25629926) ([what it holds, and when you need it](#what-is-in-the-zenodo-archive))
 - Repository: [github.com/LimiarResearch/what-makes-a-narrator](https://github.com/LimiarResearch/what-makes-a-narrator)
 - Contact: gabriel@limiarresearch.com.br
 
@@ -157,7 +157,7 @@ conclusions rest on many lives, and not on one.
 | `exp_present.py`, `exp_noticing.py`, `exp_what_it_knows.py`, `present_report.py`, `present_figure.py` | Experiment 6: the story in progress, noticing of internal signals, causal beliefs, analysis, Figure 3 |
 | `exp_order.py`, `exp_out_of_the_void.py`, `order_report.py`, `order_figure.py` | Experiment 7: orders undone, empty environment, analysis, Figure 4 |
 | `chronicler.py`, `exp_chronicler_exam.py` | The control program, and its evaluation with the fourteen parts of version 7 |
-| `counts_after_opening.py`, `counts_for_referees.py` | Post hoc analyses. The first reads the raw records of every condition, which are in the deposit |
+| `counts_after_opening.py`, `counts_for_referees.py` | Post hoc analyses. The first reads the raw records of every condition, which are in the [Zenodo archive](#what-is-in-the-zenodo-archive) |
 | `word_forms.py` | Exploratory analysis of the word forms that the agent produces without having heard them (Section 6.1) |
 | `raw_record.py`, `a_few_minutes.py` | Raw record of a life; a readable excerpt of a life |
 | `paper_numbers.py`, `run_all.py` and the other programs | Evaluations of the earlier versions of the agent, and the numbers that the paper takes from `results/held-out` (Section 6.1, the cited memory, the twin, Table 13) |
@@ -192,11 +192,42 @@ conclusions rest on many lives, and not on one.
 (a story presented as a story) or lie (something made up, presented as a fact). *Episode*: one stored memory, with a strength that decays. *Weight*: number of times that positive or
 negative feedback reached the agent for something it had said.
 
+## What is in the Zenodo archive
+
+[doi:10.5281/zenodo.25629926](https://doi.org/10.5281/zenodo.25629926) is a fixed copy of the version described in the paper. It stays as it is, whatever changes here. It holds three files:
+
+| File | Size | Content |
+|---|---|---|
+| `what-makes-a-narrator-1.0.0.pdf` | 1 MB | The paper |
+| `what-makes-a-narrator-1.0.0.zip` | 117 MB | This repository, as published with the paper |
+| `raw-records-1.0.0.zip` | 594 MB | The complete record of 672 lives, minute by minute |
+
+**You do not need it** to run the agent, to recompute the results of the seven experiments or to build the paper. All of that can be done from this repository. The one exception is the set of post hoc
+counts shown below, which read the lives of the comparison copies.
+
+**You need `raw-records-1.0.0.zip`** to look inside those lives without running them again: the witness, the shuffled lives, the agent without autobiography and the others. Each file is one life. It
+holds what happened in the environment, with its true causes; what reached the agent, and when; the cause that the agent gave for each event; every thought; what it imagined and what it said; and the
+story of its life that it told. This repository already has the records of the complete agent, 120 lives, in the `raw` folders of `results`.
+
+To open a life and read the story that it told on its last day, in Portuguese:
+
+```python
+import gzip, json
+life = json.load(gzip.open("raw-records-1.0.0/order-of-life/history_1305.json.gz", "rt", encoding="utf-8"))
+print(life["legend"])  # what each field holds
+print(". ".join(words for _, words in life["ages"][-1]["life"]))
+```
+
+To check against the records how many of the episodes that each condition puts down to its own acts did happen (110 of 118 in the agent, 0 of 24 in the witness; Table 8 of the paper):
+
+```
+python experiments/counts_after_opening.py acts raw-records-1.0.0/four-comparisons acts.json
+```
+
 ## Data
 
-File names are `<condition>_<seed>`. The raw records of the lives of Experiments 1 to 5 and 7, and of the last evaluation of version 7, are in the deposit (`raw-records-1.0.0.zip`, at the DOI
-above), with a legend inside each file. Those of the complete agent are also here, in the `raw` folders of `results`. The output of each life of Experiment 6 is in `results/present`. The twin, and the
-lives with seeds 1065 to 1111, have results and no raw record.
+File names are `<condition>_<seed>`. The raw records cover the lives of Experiments 1 to 5 and 7, and of the last evaluation of version 7. The output of each life of Experiment 6 is in
+`results/present`. The twin, and the lives with seeds 1065 to 1111, have results and no raw record.
 
 `results/held-out` holds the evaluation of version 7, the agent of the paper, and `results/version-2` to `results/version-6` those of the earlier versions. They were evaluated with a list of parts and a threshold for
 each; `VERDICT.txt` states what was required and what was obtained, including what failed. Protocols are available from version 4 on. The protocols of versions 1 to 3 and the results of version 1 are not included.
