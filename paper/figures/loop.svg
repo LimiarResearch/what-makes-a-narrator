@@ -1,0 +1,61 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 372' role='img' aria-label='The environment and the agent'>
+<defs><marker id='tip' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6.5' markerHeight='6.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#191919'/></marker><marker id='blue' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6.5' markerHeight='6.5' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#257de0'/></marker></defs>
+<rect width='760' height='372' fill='#ffffff'/>
+<rect x='8' y='8' width='226' height='356' rx='8' fill='none' stroke='#666666' stroke-width='1.4' stroke-dasharray='5 4'/>
+<text x='121.0' y='27.0' font-family='Helvetica, Arial, sans-serif' font-size='11.5' fill='#666666' text-anchor='middle' font-weight='bold'>SIMULATED ENVIRONMENT</text>
+<rect x='322' y='8' width='430' height='356' rx='8' fill='none' stroke='#257de0' stroke-width='1.4' stroke-dasharray='5 4'/>
+<text x='537.0' y='27.0' font-family='Helvetica, Arial, sans-serif' font-size='11.5' fill='#257de0' text-anchor='middle' font-weight='bold'>AGENT</text>
+<rect x='22' y='42' width='198' height='66' rx='5' fill='#f6f6f6' stroke='#b5b5b5' stroke-width='1.2'/>
+<text x='121.0' y='65.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Services (8)</text>
+<text x='121.0' y='79.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>code, tests, review, release,</text>
+<text x='121.0' y='93.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>research, database, backup, mail</text>
+<rect x='22' y='130' width='198' height='62' rx='5' fill='#f6f6f6' stroke='#b5b5b5' stroke-width='1.2'/>
+<text x='121.0' y='151.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Teacher</text>
+<text x='121.0' y='165.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>comments aloud,</text>
+<text x='121.0' y='179.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>talks with the partner</text>
+<rect x='22' y='262' width='198' height='66' rx='5' fill='#f6f6f6' stroke='#b5b5b5' stroke-width='1.2'/>
+<text x='121.0' y='285.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Partner</text>
+<text x='121.0' y='299.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>listens, reacts,</text>
+<text x='121.0' y='313.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>asks questions</text>
+<rect x='338' y='88' width='128' height='40' rx='5' fill='#f6f6f6' stroke='#b5b5b5' stroke-width='1.2'/>
+<text x='402.0' y='112.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Outward senses</text>
+<rect x='338' y='268' width='128' height='52' rx='5' fill='#e9f1fd' stroke='#257de0' stroke-width='1.2'/>
+<text x='402.0' y='291.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Decision</text>
+<text x='402.0' y='305.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>to speak</text>
+<rect x='338' y='160' width='128' height='76' rx='5' fill='#e9f1fd' stroke='#257de0' stroke-width='1.2'/>
+<text x='402.0' y='181.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Present</text>
+<text x='402.0' y='195.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>one thought at a time;</text>
+<text x='402.0' y='209.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>whatever attracts</text>
+<text x='402.0' y='223.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>most comes next</text>
+<rect x='592' y='42' width='138' height='62' rx='5' fill='#f6f6f6' stroke='#b5b5b5' stroke-width='1.2'/>
+<text x='661.0' y='63.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Imagination</text>
+<text x='661.0' y='77.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>scenes that are</text>
+<text x='661.0' y='91.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>not happening</text>
+<rect x='592' y='142' width='138' height='62' rx='5' fill='#f6f6f6' stroke='#b5b5b5' stroke-width='1.2'/>
+<text x='661.0' y='163.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Episodic memory</text>
+<text x='661.0' y='177.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>fades, and is</text>
+<text x='661.0' y='191.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>never labelled</text>
+<rect x='592' y='246' width='138' height='50' rx='5' fill='#f6f6f6' stroke='#b5b5b5' stroke-width='1.2'/>
+<text x='661.0' y='268.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Life story</text>
+<text x='661.0' y='282.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>told at night</text>
+<rect x='471' y='268' width='114' height='40' rx='5' fill='#f6f6f6' stroke='#b5b5b5' stroke-width='1.2'/>
+<text x='528.0' y='292.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='middle' font-weight='bold'>Inward senses</text>
+<path d='M220,75 L254,75 L254,108 L336,108' fill='none' stroke='#191919' stroke-width='1.3' marker-end='url(#tip)'/>
+<path d='M220,161 L254,161 L254,108 L336,108' fill='none' stroke='#191919' stroke-width='1.3' marker-end='url(#tip)'/>
+<path d='M196,262 L196,226 L254,226 L254,108 L336,108' fill='none' stroke='#257de0' stroke-width='2' marker-end='url(#blue)'/>
+<path d='M338,300 L222,300' fill='none' stroke='#257de0' stroke-width='2' marker-end='url(#blue)'/>
+<text x='290.0' y='76.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>events,</text>
+<text x='290.0' y='88.5' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>words,</text>
+<text x='290.0' y='101.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#444444' text-anchor='middle' font-weight='normal'>reactions</text>
+<text x='279.0' y='293.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#257de0' text-anchor='middle' font-weight='normal'>utterances</text>
+<path d='M402,128 L402,158' fill='none' stroke='#191919' stroke-width='1.3' marker-end='url(#tip)'/>
+<path d='M402,236 L402,266' fill='none' stroke='#257de0' stroke-width='2' marker-end='url(#blue)'/>
+<path d='M468,184 L590,80' fill='none' stroke='#191919' stroke-width='1.3' marker-end='url(#tip)' marker-start="url(#tip)"/>
+<path d='M468,192 L590,176' fill='none' stroke='#191919' stroke-width='1.3' marker-end='url(#tip)' marker-start="url(#tip)"/>
+<path d='M661,206 L661,244' fill='none' stroke='#191919' stroke-width='1.3' marker-end='url(#tip)' marker-start="url(#tip)"/>
+<path d='M661,296 L661,340' fill='none' stroke='#257de0' stroke-width='2'/>
+<path d='M730,173 L742,173 L742,340 L402,340 L402,322' fill='none' stroke='#257de0' stroke-width='2' marker-end='url(#blue)'/>
+<text x='536.0' y='334.0' font-family='Helvetica, Arial, sans-serif' font-size='10.5' fill='#257de0' text-anchor='middle' font-weight='normal'>remembered reactions, goals, idea of itself</text>
+<path d='M528,268 L528,222 L468,222' fill='none' stroke='#191919' stroke-width='1.3' marker-end='url(#tip)'/>
+<text x='522.0' y='250.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#444444' text-anchor='end' font-weight='normal'>own state</text>
+</svg>

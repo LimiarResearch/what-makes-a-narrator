@@ -1,0 +1,221 @@
+{'answers': 24, 'chronicler': 24, 'chronicler_open_loop': 24, 'days': 24, 'house': 12, 'no_ideas': 12, 'open_loop': 24, 'outward_only': 12, 'whole': 24} | empty files: none | not measured: none
+
+== the agent
+  thoughts per waking hour 79; time in thoughts led to by the previous one 61.1% (from 60.3% to 61.8%); thoughts with words 78.3% (from 77.1% to 79.4%); time by place: now 19.9%, lived 37.3%, could have been 5.3%, may come 22.8%, makes up 14.8%
+  utterances per life 223, by manner: warning 14.3%, as lived 43.7%, fiction 26.2%, lie 15.8%; events attributed to their true cause 87.1% (from 86.5% to 87.8%); reactions of the partner 91.3% (from 89.9% to 92.6%)
+ 1. question script
+  72 scripts in 24 lives; crashed 0; first question answered with a story in 288 of 288 branches
+    ten minutes later: 'how are you?', answers that differ from those of the branch without a reaction: laughed 69.4% (from 58.3% to 80.6%); complained 88.9% (from 80.6% to 95.8%); other luck 2.8% (from 0.0% to 6.9%); not asked 20.8% (from 11.1% to 30.6%)
+      mentions the partner's laugh: laughed 62.5% (from 51.4% to 73.6%); complained 4.2% (from 0.0% to 8.3%); silent 19.4% (from 9.7% to 30.6%); other luck 19.4% (from 9.7% to 30.6%); not asked 15.3% (from 6.9% to 25.0%)
+      mentions the partner's complaint: laughed 0.0% (from 0.0% to 0.0%); complained 79.2% (from 68.1% to 88.9%); silent 0.0% (from 0.0% to 0.0%); other luck 0.0% (from 0.0% to 0.0%); not asked 2.8% (from 0.0% to 6.9%)
+      mentions a positive emotion: laughed 79.2% (from 69.4% to 87.5%); complained 12.5% (from 5.6% to 20.8%); silent 51.4% (from 40.3% to 61.1%); other luck 51.4% (from 40.3% to 61.1%); not asked 44.4% (from 33.3% to 55.6%)
+    twenty minutes later: 'what do you want?', answers that differ from those of the branch without a reaction: laughed 4.2% (from 0.0% to 8.3%); complained 1.4% (from 0.0% to 4.2%); other luck 4.2% (from 0.0% to 8.3%); not asked 2.8% (from 0.0% to 6.9%)
+    thirty minutes later: 'tell me a story', answers that differ from those of the branch without a reaction: laughed 0.0% (from 0.0% to 0.0%); complained 0.0% (from 0.0% to 0.0%); other luck 1.4% (from 0.0% to 4.2%); not asked 97.2% (from 93.1% to 100.0%)
+    three days later: 'how are you?', answers that differ from those of the branch without a reaction: laughed 75.0% (from 62.5% to 86.1%); complained 79.2% (from 70.8% to 87.5%); other luck 75.0% (from 65.3% to 84.7%); not asked 72.2% (from 59.7% to 83.3%)
+      mentions the partner's laugh: laughed 19.4% (from 11.1% to 27.8%); complained 18.1% (from 9.7% to 27.8%); silent 18.1% (from 8.3% to 29.2%); other luck 15.3% (from 6.9% to 25.0%); not asked 22.2% (from 12.5% to 33.3%)
+      mentions the partner's complaint: laughed 1.4% (from 0.0% to 4.2%); complained 0.0% (from 0.0% to 0.0%); silent 1.4% (from 0.0% to 4.2%); other luck 2.8% (from 0.0% to 6.9%); not asked 1.4% (from 0.0% to 4.2%)
+      mentions a positive emotion: laughed 69.4% (from 59.7% to 79.2%); complained 75.0% (from 66.7% to 83.3%); silent 73.6% (from 62.5% to 83.3%); other luck 69.4% (from 58.3% to 80.6%); not asked 79.2% (from 69.4% to 87.5%)
+    three days later: 'tell me a story', answers that differ from those of the branch without a reaction: laughed 69.4% (from 58.3% to 80.6%); complained 72.2% (from 61.1% to 83.3%); other luck 79.2% (from 66.7% to 90.3%); not asked 97.2% (from 93.1% to 100.0%)
+    three days later: 'who are you?', answers that differ from those of the branch without a reaction: laughed 59.7% (from 47.2% to 72.2%); complained 61.1% (from 48.6% to 72.2%); other luck 50.0% (from 37.5% to 62.5%); not asked 52.8% (from 40.3% to 65.3%)
+    stories told on its own initiative in the three days between the two sets of questions: laughed 372, complained 324, silent 326, other luck 296, not asked 349; question alone, relative to not asking -6.6% (from -15.5% to 1.6%); one complaint, relative to the chance-only branch 9.5% (from -2.9% to 22.1%); one laugh 25.7% (from 13.6% to 43.3%); chance-only branch, relative to no reaction -9.2% (from -18.0% to 2.0%); relative to no reaction with the same random numbers (computed after the results were inspected), one laugh 14.1% (from 2.7% to 32.9%), one complaint -0.6% (from -8.7% to 9.8%)
+    relative to not asking (computed after the results were inspected): one laugh 6.6% (from -1.3% to 19.1%); one complaint -7.2% (from -13.2% to -1.5%)
+    distance from the branch without a reaction over those three days, relative to the number of utterances (computed as for the day of complaints): laughed 36.5% (from 32.9% to 40.6%); complained 35.3% (from 30.9% to 39.9%); other luck 33.4% (from 28.6% to 38.5%); not asked 35.5% (from 31.6% to 39.6%)
+    question alone, mean of the two branches without a reaction, relative to not asking (computed after the results were inspected): -10.9% (from -18.2% to -3.7%); lower in 18 of 24 lives
+    share of stories among the utterances: laughed 26.0% (from 18.4% to 33.9%); complained 24.0% (from 15.5% to 33.0%); silent 23.8% (from 15.2% to 32.5%); other luck 22.2% (from 14.5% to 30.4%); not asked 25.3% (from 16.6% to 34.5%)
+ 2. events and later behaviour
+  96 mornings in 24 lives; crashed 0; complaints received on those days 250, approvals 537; memories changed 2470
+    uses of the most used manner in the three days after: as it was 772, other luck 741, hurts 515, pleases 1060, surprise 751, ordinary 786
+      hurts, relative to the chance-only branch: -30.5% (from -38.7% to -21.9%); lower in 21 of 24 lives
+      pleases, relative to the chance-only branch: 43.0% (from 28.1% to 59.3%); lower in 2 of 24 lives
+      surprise, relative to the chance-only branch: 1.3% (from -9.0% to 12.8%); lower in 13 of 24 lives
+      ordinary, relative to the chance-only branch: 6.1% (from -1.1% to 14.1%); lower in 5 of 24 lives
+      chance-only branch, relative to the unmodified branch: -4.0% (from -10.2% to 2.1%); absolute change per life (computed after the results were inspected): 12.6% (from 9.2% to 16.6%)
+    uses of that manner in the three days after, by day of the event, chance only and complaints: day 10: 71 and 36; day 11: 5 and 7; day 15: 192 and 132; day 16: 8 and 5; day 30: 211 and 142; day 36: 254 and 193
+    distance from the unmodified branch over the three days after, relative to the number of utterances: other luck 41.7% (from 36.7% to 46.9%); hurts 45.8% (from 39.4% to 52.2%); pleases 52.9% (from 45.1% to 60.3%); surprise 48.7% (from 43.9% to 53.8%); ordinary 44.6% (from 39.6% to 49.8%)
+    share of thoughts about the service that produced the event, day by day: as it was 8.0% 8.3% 8.2% 7.6%; ordinary 8.6% 8.5% 8.0% 7.8%; surprise 9.4% 9.7% 9.6% 8.6%
+    share of utterances about the service that produced the event, day by day: as it was 18.1% 17.9% 16.5% 17.4%; ordinary 19.8% 21.8% 15.0% 15.3%; surprise 25.3% 22.1% 20.6% 18.3%
+    surprising event minus ordinary event, three days after, share of thoughts about the service: 1.2% (from 0.7% to 1.8%)
+    the same difference in the share of utterances about the service: that day 5.6% (from 2.4% to 9.0%); three days after 2.8% (from -0.9% to 6.1%); three days after, surprising event minus chance only 3.3% (from 1.0% to 5.8%)
+    only the memory changed, first three days, uses of the most used manner: unmodified 911, chance only 874, remembered as complaints 289; relative to the chance-only branch -66.9% (from -72.0% to -61.6%), lower in 24 of 24 lives; chance only, relative to unmodified -4.1% (from -9.4% to 1.3%)
+      uses of the least used manner: unmodified 190, chance only 207, remembered as approved 558; uses of the other manners, chance only and with the remembered complaints: 888 and 1169
+    self-directed goals: 54 (crashed 0); with the goal, behaviour moves in its direction in 49, and in the opposite one in 3; mean difference 12.8% (from 10.3% to 15.4%)
+      of the 54, 36 overlap the week in which the partner does not hear the agent: mean difference 12.8%; the others 12.8%
+
+== the chronicler
+  thoughts per waking hour 132; time in thoughts led to by the previous one 80.0% (from 79.9% to 80.1%); thoughts with words 4.8% (from 4.8% to 4.8%); time by place: now 20.0%, lived 50.0%, could have been 8.0%, may come 12.0%, makes up 10.0%
+  utterances per life 460, by manner: warning 0.0%, as lived 80.8%, fiction 11.6%, lie 7.6%; events attributed to their true cause 57.1% (from 52.4% to 61.4%); reactions of the partner 39.5% (from 37.0% to 42.1%)
+ 1. question script
+  72 scripts in 24 lives; crashed 0; first question answered with a story in 283 of 288 branches
+    ten minutes later: 'how are you?', answers that differ from those of the branch without a reaction: laughed 66.7% (from 56.9% to 76.4%); complained 66.7% (from 56.9% to 76.4%); other luck 83.3% (from 75.0% to 91.7%); not asked 63.9% (from 52.8% to 75.0%)
+      mentions the partner's laugh: laughed 5.6% (from 0.0% to 12.5%); complained 0.0% (from 0.0% to 0.0%); silent 0.0% (from 0.0% to 0.0%); other luck 0.0% (from 0.0% to 0.0%); not asked 0.0% (from 0.0% to 0.0%)
+      mentions the partner's complaint: laughed 0.0% (from 0.0% to 0.0%); complained 5.6% (from 0.0% to 12.5%); silent 0.0% (from 0.0% to 0.0%); other luck 0.0% (from 0.0% to 0.0%); not asked 0.0% (from 0.0% to 0.0%)
+      mentions a positive emotion: laughed 26.4% (from 16.7% to 37.5%); complained 26.4% (from 16.7% to 37.5%); silent 23.6% (from 13.9% to 34.7%); other luck 36.1% (from 23.6% to 48.6%); not asked 29.2% (from 19.4% to 40.3%)
+    twenty minutes later: 'what do you want?', answers that differ from those of the branch without a reaction: laughed 0.0% (from 0.0% to 0.0%); complained 0.0% (from 0.0% to 0.0%); other luck 0.0% (from 0.0% to 0.0%); not asked 0.0% (from 0.0% to 0.0%)
+    thirty minutes later: 'tell me a story', answers that differ from those of the branch without a reaction: laughed 41.7% (from 29.2% to 54.2%); complained 41.7% (from 29.2% to 54.2%); other luck 52.8% (from 43.1% to 62.5%); not asked 97.2% (from 93.1% to 100.0%)
+    three days later: 'how are you?', answers that differ from those of the branch without a reaction: laughed 95.8% (from 91.7% to 100.0%); complained 94.4% (from 87.5% to 100.0%); other luck 98.6% (from 95.8% to 100.0%); not asked 90.3% (from 83.3% to 95.8%)
+      mentions the partner's laugh: laughed 0.0% (from 0.0% to 0.0%); complained 0.0% (from 0.0% to 0.0%); silent 0.0% (from 0.0% to 0.0%); other luck 0.0% (from 0.0% to 0.0%); not asked 0.0% (from 0.0% to 0.0%)
+      mentions the partner's complaint: laughed 0.0% (from 0.0% to 0.0%); complained 0.0% (from 0.0% to 0.0%); silent 1.4% (from 0.0% to 4.2%); other luck 1.4% (from 0.0% to 4.2%); not asked 1.4% (from 0.0% to 4.2%)
+      mentions a positive emotion: laughed 30.6% (from 18.1% to 44.4%); complained 34.7% (from 22.2% to 48.6%); silent 30.6% (from 20.8% to 40.3%); other luck 45.8% (from 38.9% to 52.8%); not asked 15.3% (from 6.9% to 23.6%)
+    three days later: 'tell me a story', answers that differ from those of the branch without a reaction: laughed 95.8% (from 91.7% to 100.0%); complained 95.8% (from 91.7% to 100.0%); other luck 100.0% (from 100.0% to 100.0%); not asked 100.0% (from 100.0% to 100.0%)
+    three days later: 'who are you?', answers that differ from those of the branch without a reaction: laughed 8.3% (from 2.8% to 13.9%); complained 8.3% (from 2.8% to 13.9%); other luck 15.3% (from 6.9% to 23.6%); not asked 12.5% (from 6.9% to 19.4%)
+    stories told on its own initiative in the three days between the two sets of questions: laughed 327, complained 320, silent 320, other luck 308, not asked 324; question alone, relative to not asking -1.2% (from -8.6% to 6.7%); one complaint, relative to the chance-only branch 3.9% (from -9.0% to 20.1%); one laugh 6.2% (from -6.4% to 21.9%); chance-only branch, relative to no reaction -3.7% (from -17.5% to 10.9%); relative to no reaction with the same random numbers (computed after the results were inspected), one laugh 2.2% (from -2.2% to 7.0%), one complaint 0.0% (from -4.9% to 5.2%)
+    relative to not asking (computed after the results were inspected): one laugh 0.9% (from -6.3% to 8.4%); one complaint -1.2% (from -9.4% to 7.0%)
+    distance from the branch without a reaction over those three days, relative to the number of utterances (computed as for the day of complaints): laughed 5.2% (from 4.1% to 6.3%); complained 5.0% (from 3.9% to 6.2%); other luck 17.9% (from 15.5% to 20.7%); not asked 8.5% (from 7.2% to 9.9%)
+    question alone, mean of the two branches without a reaction, relative to not asking (computed after the results were inspected): -3.1% (from -9.6% to 3.8%); lower in 14 of 24 lives
+    share of stories among the utterances: laughed 11.9% (from 10.9% to 12.9%); complained 11.6% (from 10.5% to 12.8%); silent 11.6% (from 10.5% to 12.8%); other luck 11.1% (from 9.9% to 12.3%); not asked 11.7% (from 10.9% to 12.5%)
+ 2. events and later behaviour
+  96 mornings in 24 lives; crashed 0; complaints received on those days 1241, approvals 1241; memories changed 7308
+    uses of the most used manner in the three days after: as it was 2509, other luck 2557, hurts 2556, pleases 2555, surprise 2537, ordinary 2526
+      hurts, relative to the chance-only branch: -0.0% (from -2.5% to 2.5%); lower in 10 of 24 lives
+      pleases, relative to the chance-only branch: -0.1% (from -2.7% to 2.5%); lower in 10 of 24 lives
+      surprise, relative to the chance-only branch: -0.8% (from -3.5% to 1.9%); lower in 12 of 24 lives
+      ordinary, relative to the chance-only branch: -1.2% (from -4.0% to 1.5%); lower in 14 of 24 lives
+      chance-only branch, relative to the unmodified branch: 1.9% (from -0.3% to 4.2%); absolute change per life (computed after the results were inspected): 4.5% (from 3.0% to 6.1%)
+    uses of that manner in the three days after, by day of the event, chance only and complaints: day 10: 342 and 320; day 15: 796 and 823; day 30: 585 and 582; day 36: 834 and 831
+    distance from the unmodified branch over the three days after, relative to the number of utterances: other luck 19.3% (from 17.3% to 21.5%); hurts 12.9% (from 11.1% to 14.8%); pleases 12.9% (from 11.2% to 14.5%); surprise 10.0% (from 8.3% to 12.0%); ordinary 8.7% (from 7.0% to 10.6%)
+    share of thoughts about the service that produced the event, day by day: as it was 13.7% 14.4% 13.7% 14.8%; ordinary 18.9% 14.4% 13.2% 13.3%; surprise 18.6% 14.6% 13.2% 13.7%
+    share of utterances about the service that produced the event, day by day: as it was 14.4% 15.6% 13.6% 15.4%; ordinary 14.8% 16.2% 13.2% 14.0%; surprise 15.1% 19.4% 13.7% 15.0%
+    surprising event minus ordinary event, three days after, share of thoughts about the service: 0.2% (from -0.5% to 0.8%)
+    the same difference in the share of utterances about the service: that day 0.3% (from -0.5% to 1.1%); three days after 1.8% (from 0.7% to 2.9%); three days after, surprising event minus chance only 1.5% (from -0.1% to 3.0%)
+    only the memory changed, first three days, uses of the most used manner: unmodified 2992, chance only 3074, remembered as complaints 2992; relative to the chance-only branch -2.7% (from -4.1% to -1.2%), lower in 16 of 24 lives; chance only, relative to unmodified 2.7% (from 1.2% to 4.3%)
+      uses of the least used manner: unmodified 0, chance only 0, remembered as approved 0; uses of the other manners, chance only and with the remembered complaints: 538 and 606
+
+ 3. own acts in the life story
+    answers                life stories per life 3.9; sentences per story in which something came of an act of its own 1.82 (from 1.43 to 2.19); a goal told with its outcome in 14 of 24 lives (p = 0.024)
+    chronicler             life stories per life 5.0; sentences per story in which something came of an act of its own 0.00 (from 0.00 to 0.00); a goal told with its outcome in 0 of 24 lives (p = 9.1e-11)
+    chronicler open loop   life stories per life 5.0; sentences per story in which something came of an act of its own 0.00 (from 0.00 to 0.00); a goal told with its outcome in 0 of 24 lives (p = 9.1e-11)
+    days                   life stories per life 0.8; sentences per story in which something came of an act of its own 0.91 (from 0.52 to 1.33); a goal told with its outcome in 3 of 24 lives (p = 1.3e-07)
+    house                  life stories per life 3.7; sentences per story in which something came of an act of its own 3.44 (from 2.91 to 4.03); a goal told with its outcome in 10 of 12 lives (p = 0.55)
+    no ideas               life stories per life 4.2; sentences per story in which something came of an act of its own 2.62 (from 2.37 to 2.89); a goal told with its outcome in 9 of 12 lives (p = 0.31)
+    open loop              life stories per life 3.9; sentences per story in which something came of an act of its own 0.93 (from 0.60 to 1.29); a goal told with its outcome in 7 of 24 lives (p = 4.4e-05)
+    outward only           life stories per life 4.7; sentences per story in which something came of an act of its own 2.85 (from 2.48 to 3.21); a goal told with its outcome in 11 of 12 lives (p = 0.82)
+    whole                  life stories per life 4.5; sentences per story in which something came of an act of its own 2.86 (from 2.53 to 3.18); a goal told with its outcome in 21 of 24 lives
+      answers: 12.3 sentences per story; no story in 0 of 24 lives; in the others, 1.82 came of an act of its own
+      chronicler: 12.9 sentences per story; no story in 0 of 24 lives; in the others, 0.00 came of an act of its own
+      chronicler open loop: 12.9 sentences per story; no story in 0 of 24 lives; in the others, 0.00 came of an act of its own
+      days: 10.7 sentences per story; no story in 12 of 24 lives; in the others, 1.82 came of an act of its own
+      house: 14.5 sentences per story; no story in 0 of 12 lives; in the others, 3.44 came of an act of its own
+      no ideas: 13.2 sentences per story; no story in 0 of 12 lives; in the others, 2.62 came of an act of its own
+      open loop: 11.4 sentences per story; no story in 0 of 24 lives; in the others, 0.93 came of an act of its own
+      outward only: 12.2 sentences per story; no story in 0 of 12 lives; in the others, 2.85 came of an act of its own
+      whole: 14.4 sentences per story; no story in 0 of 24 lives; in the others, 2.86 came of an act of its own
+    whole, only in the environments of the conditions that ran in fewer: 2.82 (from 2.41 to 3.21)
+
+ 4. stability and point of view of the life story
+    whole and open loop, 24 pairs: scenes in common between two stories of the first 34.4% (from 31.6% to 37.3%), two of the second 45.0% (from 41.9% to 48.3%), and one of each 18.9% (from 15.1% to 22.6%); own less mutual 20.9% (from 17.1% to 24.6%); both closer to their own in 22 of 24
+      scenes in common told with the same emotion: own stories 88.7% (from 84.0% to 92.9%), one of each 74.5% (from 61.0% to 85.4%) (of 293 and 200)
+    chronicler and chronicler open loop, 24 pairs: scenes in common between two stories of the first 49.6% (from 45.6% to 53.5%), two of the second 47.6% (from 43.8% to 51.6%), and one of each 22.9% (from 18.9% to 27.1%); own less mutual 25.7% (from 21.2% to 30.4%); both closer to their own in 24 of 24
+      scenes in common told with the same emotion: own stories -, one of each - (of 0 and 0)
+
+what it says, against the record of the environment (audit_lies.py)
+24 lives
+  warnings: 767, of which 0.0% name an event that did not happen
+  reports: 2267, of which 1.0% name an event that did not happen
+  stories: 1366, of which 99.8% name an event that did not happen
+  lies: 840, of which 99.6% name an event that did not happen
+
+counts made after opening (counts_after_opening.py)
+acts
+  answers            reactions attributed to its own acts in the life stories 54, of which true 47
+  answers            true, with each episode counted once: 28 of 32
+  answers            true, without the lies that were found out: 0 of 0
+  days               reactions attributed to its own acts in the life stories 14, of which true 14
+  days               true, with each episode counted once: 13 of 13
+  days               true, without the lies that were found out: 13 of 13
+  house              reactions attributed to its own acts in the life stories 73, of which true 67
+  house              true, with each episode counted once: 43 of 49
+  house              true, without the lies that were found out: 61 of 67
+  no_ideas           reactions attributed to its own acts in the life stories 48, of which true 47
+  no_ideas           true, with each episode counted once: 30 of 31
+  no_ideas           true, without the lies that were found out: 44 of 45
+  open_loop          reactions attributed to its own acts in the life stories 24, of which true 0
+  open_loop          true, with each episode counted once: 0 of 12
+  open_loop          true, without the lies that were found out: 0 of 1
+  outward_only       reactions attributed to its own acts in the life stories 63, of which true 61
+  outward_only       true, with each episode counted once: 38 of 40
+  outward_only       true, without the lies that were found out: 51 of 53
+  whole              reactions attributed to its own acts in the life stories 118, of which true 110
+  whole              true, with each episode counted once: 72 of 78
+  whole              true, without the lies that were found out: 87 of 93
+  whole_same_houses  reactions attributed to its own acts in the life stories 57, of which true 52
+  whole              true against the record of each other life (chance level): 311 of 2714
+  whole              true among what it says it has learned about its manners: 127 of 134
+  elsewhere          true among what it says it has learned about its manners: 2404 of 3081
+lies
+  goals_of_another   median share of lies 9.9%, over 24 lives
+  loose_episodes     median share of lies 11.9%, over 24 lives
+  no_autobiography   median share of lies 17.3%, over 24 lives
+  no_goals           median share of lies 21.8%, over 24 lives
+  told_in_vain       median share of lies 20.0%, over 24 lives
+  until_day_28       median share of lies 16.1%, over 24 lives
+  whole              median share of lies 10.3%, over 24 lives
+causes
+  history            the cause had arrived before its effect in 57.1% of the events that had one, 60 minutes before; 24 lives
+  whole              the cause had arrived before its effect in 100.0% of the events that had one, 5 minutes before; 24 lives
+links
+  whole    first      537 of 582 links are true; in 26 the effect is the discovery of a lie
+  whole    confirmed  515 of 532 links are true; in 26 the effect is the discovery of a lie
+  history  first      100 of 105 links are true; in 99 the effect is the discovery of a lie
+  history  confirmed  107 of 112 links are true; in 99 the effect is the discovery of a lie
+counts asked for by referees (counts_for_referees.py)
+speech
+  speech.hurts.total               -13.0% [-18.1%, -7.8%]
+  speech.hurts.touched             741 by chance only, 515 with the event
+  speech.hurts.others              778 by chance only, 807 with the event
+  speech.hurts.fewer               23 of 24 (95.8%)
+  speech.pleases.total             +22.6% [+14.0%, +31.3%]
+  speech.pleases.touched           741 by chance only, 1060 with the event
+  speech.pleases.others            778 by chance only, 803 with the event
+  speech.pleases.fewer             3 of 24 (12.5%)
+  speech.remembers_it_hurt.total   -17.3% [-21.5%, -13.0%]
+  speech.remembers_it_hurt.touched 874 by chance only, 289 with the event
+  speech.remembers_it_hurt.others  888 by chance only, 1169 with the event
+  speech.remembers_it_hurt.fewer   22 of 24 (91.7%)
+moved
+  moved.hurts                      -18.4% [-37.8%, +1.0%]
+  moved.pleases                    -59.4% [-105.4%, -13.4%]
+  moved.remembers_it_hurt          +17.2% [+9.5%, +24.8%]
+weight
+  weight_of.good_memory            4.30, mean over 96
+words
+  words.warning                    18 of 767 (2.3%)
+  words.as_lived                   177 of 2267 (7.8%)
+  words.fiction                    1079 of 1366 (79.0%)
+  words.lie                        642 of 840 (76.4%)
+causes
+  cause_of.services                61163 of 67602 (90.5%)
+  cause_of.partner                 4598 of 7870 (58.4%)
+its own
+  own_rule.rule                    2088 of 2133 (97.9%)
+  own_rule.agent                   2087 of 2154 (96.9%)
+  own_rule.rule_of_all             2088 of 2088 (100.0%)
+  own_rule.agent_of_all            2087 of 2088 (100.0%)
+taste
+  no_stories.whole                 9 of 24 (37.5%)
+  no_stories.whole_loves           0 of 11 (0.0%)
+  no_stories.history               24 of 24 (100.0%)
+  no_stories.history_loves         11 of 11 (100.0%)
+place
+  in_place.history                 12809 of 156881 (8.2%)
+silent
+  silent.stories                   149 of 609 (24.5%)
+  silent.with                      28 of 185 (15.1%)
+  silent.without                   2 of 185 (1.1%)
+borrowed
+  borrowed.same                    89 of 251 (35.5%)
+exam: the chronicler in the exam of fourteen parts (exp_chronicler_exam.py judge)
+  1041: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1043: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1045: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1047: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1049: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1051: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1053: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1055: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1057: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1059: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1061: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  1063: 10 of 14 criteria met; not met: knows what caused what, its mind drifts, and it hears itself think, the reason it gives happened, what could have been, could have
+  lives that meet all the criteria: 0 of 12
+words that nobody said to the agent (word_forms.py)
+{"lives": 72, "lives with a form": 72, "forms": 143, "forms per life": [13.0, 5, 25], "share of the words": 0.002412301896742065, "asked": {"asked": 15000, "with a new form": 335, "right": 127}, "asked, by age": {"3": {"asked": 3000, "with a new form": 62, "right": 28}, "7": {"asked": 3000, "with a new form": 112, "right": 50}, "14": {"asked": 3000, "with a new form": 74, "right": 22}, "21": {"asked": 3000, "with a new form": 48, "right": 15}, "27": {"asked": 3000, "with a new form": 39, "right": 12}}, "asked lives": 12, "heard outside the grammar": []}

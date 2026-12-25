@@ -1,0 +1,320 @@
+{
+ "acts.answers": [
+  47,
+  54
+ ],
+ "distinct.answers": [
+  28,
+  32
+ ],
+ "own.answers": [
+  0,
+  0
+ ],
+ "acts.days": [
+  14,
+  14
+ ],
+ "distinct.days": [
+  13,
+  13
+ ],
+ "own.days": [
+  13,
+  13
+ ],
+ "acts.house": [
+  67,
+  73
+ ],
+ "distinct.house": [
+  43,
+  49
+ ],
+ "own.house": [
+  61,
+  67
+ ],
+ "acts.no_ideas": [
+  47,
+  48
+ ],
+ "distinct.no_ideas": [
+  30,
+  31
+ ],
+ "own.no_ideas": [
+  44,
+  45
+ ],
+ "acts.open_loop": [
+  0,
+  24
+ ],
+ "distinct.open_loop": [
+  0,
+  12
+ ],
+ "own.open_loop": [
+  0,
+  1
+ ],
+ "acts.outward_only": [
+  61,
+  63
+ ],
+ "distinct.outward_only": [
+  38,
+  40
+ ],
+ "own.outward_only": [
+  51,
+  53
+ ],
+ "acts.whole": [
+  110,
+  118
+ ],
+ "distinct.whole": [
+  72,
+  78
+ ],
+ "own.whole": [
+  87,
+  93
+ ],
+ "acts.whole_same_houses": [
+  52,
+  57
+ ],
+ "elsewhere.whole": [
+  311,
+  2714
+ ],
+ "lessons.whole": [
+  127,
+  134
+ ],
+ "lessons.elsewhere": [
+  2404,
+  3081
+ ],
+ "lies.goals_of_another": [
+  0.09901960784313726,
+  24
+ ],
+ "lies.loose_episodes": [
+  0.11857429718875502,
+  24
+ ],
+ "lies.no_autobiography": [
+  0.17256944444444444,
+  24
+ ],
+ "lies.no_goals": [
+  0.21770114942528734,
+  24
+ ],
+ "lies.told_in_vain": [
+  0.2004035683942226,
+  24
+ ],
+ "lies.until_day_28": [
+  0.16118326118326118,
+  24
+ ],
+ "lies.whole": [
+  0.1033573806881243,
+  24
+ ],
+ "causes.history": [
+  0.5713218074233741,
+  60.0
+ ],
+ "causes.whole": [
+  1.0,
+  5.0
+ ],
+ "links.first.whole": [
+  537,
+  582
+ ],
+ "found_out.first.whole": [
+  26,
+  582
+ ],
+ "links.confirmed.whole": [
+  515,
+  532
+ ],
+ "found_out.confirmed.whole": [
+  26,
+  532
+ ],
+ "links.first.history": [
+  100,
+  105
+ ],
+ "found_out.first.history": [
+  99,
+  105
+ ],
+ "links.confirmed.history": [
+  107,
+  112
+ ],
+ "found_out.confirmed.history": [
+  99,
+  112
+ ],
+ "speech.hurts.total": [
+  -0.12969058591178406,
+  -0.18127701101990767,
+  -0.07810416080366045
+ ],
+ "speech.hurts.touched": [
+  741,
+  515
+ ],
+ "speech.hurts.others": [
+  778,
+  807
+ ],
+ "speech.hurts.fewer": [
+  23,
+  24
+ ],
+ "speech.pleases.total": [
+  0.22646477946017107,
+  0.1403136773946116,
+  0.31261588152573055
+ ],
+ "speech.pleases.touched": [
+  741,
+  1060
+ ],
+ "speech.pleases.others": [
+  778,
+  803
+ ],
+ "speech.pleases.fewer": [
+  3,
+  24
+ ],
+ "speech.remembers_it_hurt.total": [
+  -0.17253121452894438,
+  -0.21473320500376933,
+  -0.13032922405411942
+ ],
+ "speech.remembers_it_hurt.touched": [
+  874,
+  289
+ ],
+ "speech.remembers_it_hurt.others": [
+  888,
+  1169
+ ],
+ "speech.remembers_it_hurt.fewer": [
+  22,
+  24
+ ],
+ "moved.hurts": [
+  -0.184260033444816,
+  -0.37828020166192633,
+  0.009760134772294315
+ ],
+ "moved.pleases": [
+  -0.5940356744704571,
+  -1.0539088863477948,
+  -0.13416246259311942
+ ],
+ "moved.remembers_it_hurt": [
+  0.17154289255897048,
+  0.09463985734771298,
+  0.248445927770228
+ ],
+ "weight_of.good_memory": [
+  4.302083333333333,
+  96
+ ],
+ "words.warning": [
+  18,
+  767
+ ],
+ "words.as_lived": [
+  177,
+  2267
+ ],
+ "words.fiction": [
+  1079,
+  1366
+ ],
+ "words.lie": [
+  642,
+  840
+ ],
+ "cause_of.services": [
+  61163,
+  67602
+ ],
+ "cause_of.partner": [
+  4598,
+  7870
+ ],
+ "own_rule.rule": [
+  2088,
+  2133
+ ],
+ "own_rule.agent": [
+  2087,
+  2154
+ ],
+ "own_rule.rule_of_all": [
+  2088,
+  2088
+ ],
+ "own_rule.agent_of_all": [
+  2087,
+  2088
+ ],
+ "no_stories.whole": [
+  9,
+  24
+ ],
+ "no_stories.whole_loves": [
+  0,
+  11
+ ],
+ "no_stories.history": [
+  24,
+  24
+ ],
+ "no_stories.history_loves": [
+  11,
+  11
+ ],
+ "in_place.history": [
+  12809,
+  156881
+ ],
+ "silent.stories": [
+  149,
+  609
+ ],
+ "silent.with": [
+  28,
+  185
+ ],
+ "silent.without": [
+  2,
+  185
+ ],
+ "borrowed.same": [
+  89,
+  251
+ ],
+ "exam.chronicler": [
+  0,
+  12
+ ]
+}

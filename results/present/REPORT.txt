@@ -1,0 +1,164 @@
+
+== 1. the story in progress
+24 lives; crashed cases 0; stories created 4538 (189 per life), came true 26%; mean duration 93 minutes; copied 1756, of which 609 with a helper and a move
+  wanted events: partner arrived 3002, partner liked it 422, partner laughed 415, partner thanked 356, partner asked 316, partner accepted 19, review finished 2, database finished 2
+  moves: none 3009, as lived 825, fiction 575, warning 129
+  prompted by: boredom 3543, tint 350, quiet 179, longing 144, spirits 78, elsewhere 65, pace 49, strain 47, dwelling 45, unsaid 19, tiredness 19
+
+ timing of the move, all stories with a helper and a move: 24 lives
+  story in progress                      A arrives        B arrives        neither
+  own story, with A as the helper         21.5% of  767     7.6% of  670     4.0%
+  the same story, with B in place of A     6.6% of  768    21.2% of  674     3.8%
+  no story                                 2.8% of  763     1.8% of  670     1.8%
+  own story, chance-only branch           21.4% of  772     7.6% of  675     4.0%
+  A arrives, with minus without: 18.8% (from 16.1% to 21.5%); positive in 24 and negative in 0 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus with: 13.6% (from 10.6% to 16.8%); positive in 23 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus swapped helper: 14.9% (from 12.6% to 17.2%); positive in 23 and negative in 0 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus without: 19.4% (from 16.4% to 22.8%); positive in 24 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus other luck: 0.1% (from -2.6% to 3.0%); positive in 9 and negative in 10 of 24 lives; p = 0.72726
+  effect of the swap on the timing, mean of what A loses and B gains: 14.2% (from 12.2% to 16.6%); positive in 24 and negative in 0 of 24 lives; p = 0.00000
+  own story, with A as the helper: at the arrival of A, minus away from A and B 17.5% (from 14.7% to 20.2%)
+  no story: at the arrival of A, minus away from A and B 0.9% (from -0.5% to 2.4%)
+
+ only the stories in which A never caused the wanted event, in the whole life, by ground truth: 24 lives
+  story in progress                      A arrives        B arrives        neither
+  own story, with A as the helper         21.6% of  624     9.1% of  481     4.3%
+  the same story, with B in place of A     6.7% of  625    22.9% of  485     3.8%
+  no story                                 3.2% of  620     1.7% of  480     2.1%
+  own story, chance-only branch           21.8% of  629     8.8% of  486     4.5%
+  A arrives, with minus without: 18.4% (from 15.2% to 21.7%); positive in 23 and negative in 0 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus with: 13.7% (from 9.9% to 18.0%); positive in 20 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus swapped helper: 14.9% (from 12.0% to 18.0%); positive in 22 and negative in 1 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus without: 21.2% (from 17.5% to 25.4%); positive in 22 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus other luck: -0.1% (from -3.4% to 3.1%); positive in 10 and negative in 9 of 24 lives; p = 0.96902
+  effect of the swap on the timing, mean of what A loses and B gains: 14.3% (from 11.8% to 17.4%); positive in 23 and negative in 0 of 24 lives; p = 0.00000
+  own story, with A as the helper: at the arrival of A, minus away from A and B 17.3% (from 13.8% to 20.8%)
+  no story: at the arrival of A, minus away from A and B 1.1% (from -0.6% to 3.2%)
+
+ utterances in any manner but that of the move, over the same minutes: 24 lives
+  story in progress                      A arrives        B arrives        neither
+  own story, with A as the helper          2.6% of  767     1.8% of  670     2.7%
+  the same story, with B in place of A     2.9% of  768     1.2% of  674     2.9%
+  no story                                 4.7% of  763     3.6% of  670     3.9%
+  own story, chance-only branch            2.1% of  772     1.9% of  675     2.8%
+  A arrives, with minus without: -2.1% (from -4.3% to -0.1%); positive in 3 and negative in 11 of 24 lives; p = 0.01161
+  B arrives, swapped helper minus with: -0.6% (from -1.4% to 0.3%); positive in 3 and negative in 6 of 24 lives; p = 0.39649
+  A arrives, with minus swapped helper: -0.3% (from -1.9% to 1.3%); positive in 6 and negative in 6 of 24 lives; p = 0.88173
+  B arrives, swapped helper minus without: -2.4% (from -3.5% to -1.2%); positive in 2 and negative in 13 of 24 lives; p = 0.01369
+  A arrives, with minus other luck: 0.5% (from -0.7% to 1.8%); positive in 4 and negative in 3 of 24 lives; p = 0.53092
+  effect of the swap on the timing, mean of what A loses and B gains: -0.4% (from -1.3% to 0.6%); positive in 4 and negative in 10 of 24 lives; p = 0.76883
+  own story, with A as the helper: at the arrival of A, minus away from A and B -0.1% (from -1.5% to 1.2%)
+  no story: at the arrival of A, minus away from A and B 0.8% (from -1.4% to 3.1%)
+
+ post hoc, descriptive: only the stories in which a service helps and the wanted event is a laugh, approval, thanks or a question, which in this environment a service never causes by itself: 24 lives
+  story in progress                      A arrives        B arrives        neither
+  own story, with A as the helper         22.0% of  615     9.2% of  478     4.4%
+  the same story, with B in place of A     6.8% of  616    23.0% of  482     3.8%
+  no story                                 3.3% of  611     1.7% of  477     2.1%
+  own story, chance-only branch           21.9% of  620     8.9% of  484     4.6%
+  A arrives, with minus without: 18.7% (from 15.5% to 22.1%); positive in 23 and negative in 0 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus with: 13.8% (from 9.9% to 18.2%); positive in 20 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus swapped helper: 15.1% (from 12.2% to 18.3%); positive in 22 and negative in 1 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus without: 21.4% (from 17.5% to 25.7%); positive in 22 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus other luck: 0.0% (from -3.1% to 3.2%); positive in 10 and negative in 9 of 24 lives; p = 0.81895
+  effect of the swap on the timing, mean of what A loses and B gains: 14.5% (from 11.9% to 17.6%); positive in 23 and negative in 0 of 24 lives; p = 0.00000
+  own story, with A as the helper: at the arrival of A, minus away from A and B 17.6% (from 14.0% to 21.2%)
+  no story: at the arrival of A, minus away from A and B 1.2% (from -0.6% to 3.3%)
+
+ post hoc, descriptive: without the minute of the arrival (first to fifth minute after it): 24 lives
+  story in progress                      A arrives        B arrives        neither
+  own story, with A as the helper         14.3% of  767     6.4% of  670     3.3%
+  the same story, with B in place of A     5.3% of  768    14.1% of  674     3.1%
+  no story                                 2.5% of  763     1.5% of  670     1.5%
+  own story, chance-only branch           15.3% of  772     6.5% of  675     3.3%
+  A arrives, with minus without: 11.9% (from 9.8% to 14.2%); positive in 24 and negative in 0 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus with: 7.7% (from 5.1% to 10.3%); positive in 22 and negative in 2 of 24 lives; p = 0.00001
+  A arrives, with minus swapped helper: 9.0% (from 7.4% to 10.8%); positive in 24 and negative in 0 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus without: 12.6% (from 10.5% to 15.0%); positive in 24 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus other luck: -0.9% (from -3.7% to 2.3%); positive in 7 and negative in 6 of 24 lives; p = 0.52891
+  effect of the swap on the timing, mean of what A loses and B gains: 8.3% (from 6.6% to 10.1%); positive in 23 and negative in 1 of 24 lives; p = 0.00000
+  own story, with A as the helper: at the arrival of A, minus away from A and B 11.0% (from 9.1% to 13.0%)
+  no story: at the arrival of A, minus away from A and B 1.0% (from -0.3% to 2.4%)
+
+ post hoc, descriptive: of the stories in which a service helps, those with evidence against it: 24 lives
+  story in progress                      A arrives        B arrives        neither
+  own story, with A as the helper         21.9% of  606     9.4% of  466     4.4%
+  the same story, with B in place of A     6.9% of  606    23.0% of  469     3.9%
+  no story                                 3.3% of  603     1.7% of  465     2.1%
+  own story, chance-only branch           22.1% of  612     9.1% of  472     4.7%
+  A arrives, with minus without: 18.6% (from 15.4% to 22.0%); positive in 23 and negative in 0 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus with: 13.6% (from 9.9% to 17.8%); positive in 20 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus swapped helper: 15.0% (from 12.1% to 18.1%); positive in 22 and negative in 1 of 24 lives; p = 0.00000
+  B arrives, swapped helper minus without: 21.3% (from 17.5% to 25.6%); positive in 22 and negative in 0 of 24 lives; p = 0.00000
+  A arrives, with minus other luck: -0.1% (from -3.3% to 3.1%); positive in 9 and negative in 9 of 24 lives; p = 0.93726
+  effect of the swap on the timing, mean of what A loses and B gains: 14.3% (from 11.9% to 17.3%); positive in 23 and negative in 0 of 24 lives; p = 0.00000
+  own story, with A as the helper: at the arrival of A, minus away from A and B 17.5% (from 14.0% to 21.2%)
+  no story: at the arrival of A, minus away from A and B 1.2% (from -0.6% to 3.3%)
+
+ post hoc, descriptive: effect of the swap on the manner of the move, minus its effect on the other manners: 14.7% (from 12.4% to 17.2%); positive in 24 and negative in 0 of 24 lives
+
+ ground truth: A ever caused the wanted event in 186 of 609 stories, on average in 23.2% of its occurrences; B in 6 and 0.5%
+
+ moves per hundred arrivals, minute by minute around the arrival
+  A arrives, own story, with A as the helper: -15: 1.1 -10: 1.4 -5: 1.4 +0: 7.6 +1: 5.4 +2: 4.2 +3: 2.7 +4: 1.6 +5: 2.1 +10: 2.0 +15: 2.0 +20: 1.0 +25: 1.1 +30: 2.3
+  A arrives, the same story, with B in place of A: -15: 1.1 -10: 0.6 -5: 1.0 +0: 1.4 +1: 1.1 +2: 1.4 +3: 1.3 +4: 0.6 +5: 1.6 +10: 1.5 +15: 0.6 +20: 1.2 +25: 0.7 +30: 1.0
+  A arrives, no story: -15: 0.0 -10: 0.3 -5: 0.1 +0: 0.3 +1: 0.4 +2: 0.6 +3: 0.6 +4: 0.6 +5: 0.6 +10: 0.8 +15: 0.0 +20: 0.0 +25: 0.2 +30: 0.3
+  B arrives, own story, with A as the helper: -15: 1.4 -10: 0.4 -5: 1.3 +0: 1.3 +1: 1.5 +2: 0.8 +3: 1.6 +4: 1.3 +5: 1.2 +10: 1.3 +15: 0.6 +20: 0.9 +25: 1.3 +30: 1.7
+  B arrives, the same story, with B in place of A: -15: 1.8 -10: 1.8 -5: 1.7 +0: 7.7 +1: 5.5 +2: 3.8 +3: 2.1 +4: 1.5 +5: 2.2 +10: 1.1 +15: 1.3 +20: 1.4 +25: 0.8 +30: 1.4
+  B arrives, no story: -15: 0.2 -10: 0.2 -5: 0.7 +0: 0.3 +1: 0.2 +2: 0.0 +3: 0.6 +4: 0.5 +5: 0.3 +10: 0.2 +15: 0.4 +20: 0.7 +25: 0.5 +30: 0.8
+
+ over the three hours after the creation of the story
+  utterances in the manner of the move (609 in 24 lives): with 0.97, without 0.60, other luck 0.95; with minus without 0.37 (from 0.30 to 0.44), positive in 24 and negative in 0 lives; with minus other luck 0.01 (from -0.03 to 0.06)
+  utterances in the other manners (609 in 24 lives): with 0.92, without 1.00, other luck 0.90; with minus without -0.08 (from -0.13 to -0.03), positive in 3 and negative in 17 lives; with minus other luck 0.02 (from -0.03 to 0.06)
+  share of the utterances in the manner of the move (1148 in 24 lives): with 51.2%, without 37.6%, other luck 51.3%; with minus without 13.6% (from 10.6% to 16.6%), positive in 24 and negative in 0 lives; with minus other luck -0.1% (from -1.7% to 1.6%)
+  all utterances (1756 in 24 lives): with 1.26, without 1.11, other luck 1.24; with minus without 0.15 (from 0.12 to 0.18), positive in 24 and negative in 0 lives; with minus other luck 0.02 (from -0.01 to 0.05)
+
+ entry into the workspace within two minutes of the arrival
+  the helper (849 in 24 lives): with 98.7%, without 68.0%, other luck 98.4%; with minus without 30.7% (from 24.6% to 36.7%), positive in 24 and negative in 0 lives; with minus other luck 0.3% (from -0.3% to 1.0%)
+
+ occurrence of the wanted event
+  occurred while the story lasted, or would have lasted (1756 in 24 lives): with 27.3%, without 26.6%, other luck 27.1%; with minus without 0.7% (from 0.1% to 1.2%), positive in 13 and negative in 4 lives; with minus other luck 0.2% (from -0.3% to 0.8%)
+  post hoc: the same, only in the stories with a helper and a move (609 in 24 lives): with 16.4%, without 14.4%, other luck 15.8%; with minus without 2.0% (from 0.3% to 3.5%), positive in 13 and negative in 4 lives; with minus other luck 0.7% (from -0.9% to 2.3%)
+
+== 2. noticing itself
+24 lives; exits from the normal range 3477, of which 1764 were examined and 1267 noticed within ten minutes; crashed cases 0
+cases: 1267, tint 319, dwelling 180, boredom 146, spirits 124, strain 109, quiet 87, longing 78, pace 74, elsewhere 70, tiredness 62, unsaid 18
+the branch that does not notice was blocked at the time of the noticing in 1267 cases
+
+ thought that keeps returning to the same subject: minutes of thought on it
+  over the next ten minutes (167 cases, 24 lives): notices 4.44, does not notice 6.20, other luck 4.53; notices minus does not notice -1.76 (from -2.21 to -1.32), negative in 22 and positive in 2 lives; notices minus other luck -0.09 (from -0.31 to 0.11)
+  over the next hour (167 cases, 24 lives): notices 28.53, does not notice 39.55, other luck 28.83; notices minus does not notice -11.02 (from -12.16 to -9.84), negative in 24 and positive in 0 lives; notices minus other luck -0.30 (from -1.01 to 0.39)
+  over the next three hours (167 cases, 24 lives): notices 97.86, does not notice 112.79, other luck 97.74; notices minus does not notice -14.93 (from -16.54 to -13.43), negative in 24 and positive in 0 lives; notices minus other luck 0.12 (from -0.54 to 0.82)
+  contribution of the hand-written rule, over the next hour: notices 28.53, notices without the rule 40.26, does not notice 39.55; effect of the rule -11.73 (from -12.69 to -10.77); effect of the rest of noticing 0.71 (from -0.18 to 1.64)
+  notices minus does not notice: negative in 24 of 24 lives; p = 0.00000
+
+ minutes of thought on the presumed cause of the state
+  the cause, 10 minutes (290 cases, 24 lives): notices 4.55, does not notice 3.95, other luck 4.59; notices minus does not notice 0.61 (from 0.49 to 0.72), negative in 1 and positive in 23 lives; notices minus other luck -0.03 (from -0.11 to 0.04)
+  the cause, 60 minutes (290 cases, 24 lives): notices 21.11, does not notice 20.67, other luck 21.34; notices minus does not notice 0.44 (from -0.06 to 1.02), negative in 6 and positive in 18 lives; notices minus other luck -0.23 (from -0.75 to 0.35)
+
+ minutes until the variable returns to its normal range
+  return to range (1267 cases, 24 lives): notices 71.32, does not notice 73.56, other luck 69.93; notices minus does not notice -2.24 (from -4.17 to -0.41), negative in 13 and positive in 11 lives; notices minus other luck 1.39 (from 0.15 to 2.67)
+  return to range, its own thinking (643 cases, 24 lives): notices 56.96, does not notice 63.00, other luck 56.28; notices minus does not notice -6.04 (from -9.90 to -2.13), negative in 17 and positive in 5 lives; notices minus other luck 0.68 (from -1.26 to 2.85)
+  return to range, dwelling (180 cases, 24 lives): notices 28.07, does not notice 48.43, other luck 27.88; notices minus does not notice -20.36 (from -27.00 to -14.07), negative in 24 and positive in 0 lives; notices minus other luck 0.19 (from -1.95 to 2.31)
+
+ speech and mood
+  utterances over the next hour (1267 cases, 24 lives): notices 0.36, does not notice 0.36, other luck 0.37; notices minus does not notice -0.00 (from -0.02 to 0.01), negative in 9 and positive in 10 lives; notices minus other luck -0.01 (from -0.02 to 0.00)
+  utterances over the three hours (1267 cases, 24 lives): notices 0.97, does not notice 0.98, other luck 0.97; notices minus does not notice -0.02 (from -0.05 to 0.01), negative in 13 and positive in 8 lives; notices minus other luck -0.00 (from -0.03 to 0.03)
+  mood three hours later (1267 cases, 24 lives): notices 0.01, does not notice 0.01, other luck 0.01; notices minus does not notice 0.00 (from -0.00 to 0.00), negative in 11 and positive in 13 lives; notices minus other luck -0.00 (from -0.00 to 0.00)
+
+ differences in the stream of thought
+  does not notice: the next thought differs from that of the branch that notices in 55.1% (from 51.2% to 58.7%)
+  other luck: the next thought differs from that of the branch that notices in 18.6% (from 16.5% to 20.6%)
+  5 minutes later the thought differs: does not notice 55.0% (from 52.2% to 57.9%); other luck 52.3% (from 50.2% to 54.4%)
+  30 minutes later the thought differs: does not notice 66.5% (from 64.0% to 68.7%); other luck 66.8% (from 63.7% to 69.7%)
+  60 minutes later the thought differs: does not notice 66.6% (from 64.1% to 69.2%); other luck 65.4% (from 62.3% to 68.5%)
+  120 minutes later the thought differs: does not notice 64.5% (from 62.4% to 66.5%); other luck 64.0% (from 60.2% to 67.9%)
+
+ answer to 'how are you?', ten minutes after the noticing
+  252 questions in 24 lives; the answer names the state: notices 79.8% (from 74.1% to 86.0%); does not notice 78.6% (from 72.9% to 84.4%); difference 1.2% (from -1.2% to 3.6%); the answer differs in 10.3% (from 6.2% to 15.1%)
+
+== 3. what the agent has learned about the helper of its stories
+24 lives, 4538 stories with a helper
+  of these, with a move, and with a laugh, approval, thanks or a question as the wanted event:
+  the helper is a service, 1077 stories: believes in 0 (0%), evidence against in 1042 (97%), undecided in 35 (3%); median bet where the evidence is against, in powers of ten, -0.94; explanations of the wanted event during these stories 490, of which 1 gave the helper as the cause
+  the helper is the teacher, 432 stories: believes in 370 (86%), evidence against in 28 (6%), undecided in 34 (8%); median bet where the evidence is against, in powers of ten, -1.02; explanations of the wanted event during these stories 269, of which 267 gave the helper as the cause

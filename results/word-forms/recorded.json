@@ -1,0 +1,5497 @@
+{
+ "lives": {
+  "1161": {
+   "record": "four-comparisons/raw/whole_1161.json.gz",
+   "words": 276811,
+   "forms": {
+    "avisiu": {
+     "times": 1,
+     "first day": 40
+    },
+    "avisuei": {
+     "times": 58,
+     "first day": 32
+    },
+    "começau": {
+     "times": 16,
+     "first day": 4
+    },
+    "começei": {
+     "times": 8,
+     "first day": 20
+    },
+    "demaisu": {
+     "times": 24,
+     "first day": 4
+    },
+    "descobrer": {
+     "times": 55,
+     "first day": 28
+    },
+    "faleiu": {
+     "times": 8,
+     "first day": 36
+    },
+    "fecheiu": {
+     "times": 10,
+     "first day": 30
+    },
+    "fuiu": {
+     "times": 4,
+     "first day": 33
+    },
+    "históriau": {
+     "times": 3,
+     "first day": 5
+    },
+    "insistou": {
+     "times": 18,
+     "first day": 6
+    },
+    "jáu": {
+     "times": 12,
+     "first day": 4
+    },
+    "pedia": {
+     "times": 1,
+     "first day": 40
+    },
+    "pedí": {
+     "times": 1,
+     "first day": 39
+    }
+   }
+  },
+  "1163": {
+   "record": "four-comparisons/raw/whole_1163.json.gz",
+   "words": 221493,
+   "forms": {
+    "começor": {
+     "times": 2,
+     "first day": 5
+    },
+    "duvidor": {
+     "times": 45,
+     "first day": 3
+    },
+    "históriou": {
+     "times": 13,
+     "first day": 12
+    },
+    "insistei": {
+     "times": 2,
+     "first day": 41
+    },
+    "insisteu": {
+     "times": 8,
+     "first day": 13
+    },
+    "menteu": {
+     "times": 10,
+     "first day": 14
+    },
+    "peder": {
+     "times": 1,
+     "first day": 36
+    },
+    "pedí": {
+     "times": 3,
+     "first day": 41
+    },
+    "reclamor": {
+     "times": 56,
+     "first day": 5
+    },
+    "rí": {
+     "times": 6,
+     "first day": 36
+    },
+    "sabeu": {
+     "times": 7,
+     "first day": 2
+    },
+    "sae": {
+     "times": 4,
+     "first day": 2
+    },
+    "siu": {
+     "times": 264,
+     "first day": 12
+    },
+    "terminor": {
+     "times": 1,
+     "first day": 4
+    },
+    "vergonho": {
+     "times": 1,
+     "first day": 2
+    }
+   }
+  },
+  "1165": {
+   "record": "four-comparisons/raw/whole_1165.json.gz",
+   "words": 256303,
+   "forms": {
+    "avisiu": {
+     "times": 3,
+     "first day": 32
+    },
+    "avisuei": {
+     "times": 6,
+     "first day": 36
+    },
+    "cabeçau": {
+     "times": 16,
+     "first day": 12
+    },
+    "começei": {
+     "times": 9,
+     "first day": 30
+    },
+    "descobrer": {
+     "times": 123,
+     "first day": 33
+    },
+    "descobreu": {
+     "times": 8,
+     "first day": 6
+    },
+    "insisteu": {
+     "times": 9,
+     "first day": 8
+    },
+    "menteu": {
+     "times": 60,
+     "first day": 9
+    },
+    "olhosu": {
+     "times": 3,
+     "first day": 33
+    },
+    "peder": {
+     "times": 30,
+     "first day": 4
+    },
+    "pedí": {
+     "times": 13,
+     "first day": 29
+    },
+    "terminuei": {
+     "times": 2,
+     "first day": 9
+    }
+   }
+  },
+  "1167": {
+   "record": "four-comparisons/raw/whole_1167.json.gz",
+   "words": 247014,
+   "forms": {
+    "acordeiu": {
+     "times": 1,
+     "first day": 6
+    },
+    "agorau": {
+     "times": 3,
+     "first day": 6
+    },
+    "aviseiu": {
+     "times": 5,
+     "first day": 23
+    },
+    "avisiu": {
+     "times": 7,
+     "first day": 39
+    },
+    "cabeçau": {
+     "times": 8,
+     "first day": 7
+    },
+    "carau": {
+     "times": 5,
+     "first day": 33
+    },
+    "começau": {
+     "times": 2,
+     "first day": 9
+    },
+    "descobrer": {
+     "times": 36,
+     "first day": 40
+    },
+    "fecheiu": {
+     "times": 7,
+     "first day": 37
+    },
+    "históriau": {
+     "times": 17,
+     "first day": 10
+    },
+    "insisteu": {
+     "times": 9,
+     "first day": 21
+    },
+    "insistou": {
+     "times": 17,
+     "first day": 14
+    },
+    "jár": {
+     "times": 41,
+     "first day": 7
+    },
+    "pergunteiu": {
+     "times": 7,
+     "first day": 10
+    },
+    "repitou": {
+     "times": 7,
+     "first day": 18
+    },
+    "riur": {
+     "times": 9,
+     "first day": 4
+    },
+    "siu": {
+     "times": 2,
+     "first day": 6
+    }
+   }
+  },
+  "1169": {
+   "record": "four-comparisons/raw/whole_1169.json.gz",
+   "words": 267497,
+   "forms": {
+    "acordeiu": {
+     "times": 16,
+     "first day": 34
+    },
+    "baixeiu": {
+     "times": 6,
+     "first day": 38
+    },
+    "cabeçau": {
+     "times": 9,
+     "first day": 38
+    },
+    "cheguou": {
+     "times": 13,
+     "first day": 2
+    },
+    "começei": {
+     "times": 6,
+     "first day": 32
+    },
+    "contuei": {
+     "times": 36,
+     "first day": 4
+    },
+    "descobrer": {
+     "times": 236,
+     "first day": 36
+    },
+    "históriou": {
+     "times": 10,
+     "first day": 8
+    },
+    "sabiar": {
+     "times": 73,
+     "first day": 11
+    },
+    "sabir": {
+     "times": 8,
+     "first day": 19
+    },
+    "sabiu": {
+     "times": 74,
+     "first day": 9
+    },
+    "saiou": {
+     "times": 2,
+     "first day": 11
+    }
+   }
+  },
+  "1171": {
+   "record": "four-comparisons/raw/whole_1171.json.gz",
+   "words": 300294,
+   "forms": {
+    "acordeiu": {
+     "times": 60,
+     "first day": 18
+    },
+    "bocejeiu": {
+     "times": 30,
+     "first day": 30
+    },
+    "chegau": {
+     "times": 86,
+     "first day": 6
+    },
+    "espelhou": {
+     "times": 60,
+     "first day": 4
+    },
+    "gostau": {
+     "times": 18,
+     "first day": 6
+    },
+    "insistou": {
+     "times": 3,
+     "first day": 24
+    },
+    "jár": {
+     "times": 31,
+     "first day": 3
+    },
+    "olhosu": {
+     "times": 278,
+     "first day": 6
+    },
+    "peder": {
+     "times": 1,
+     "first day": 32
+    },
+    "pedí": {
+     "times": 8,
+     "first day": 14
+    },
+    "perguntour": {
+     "times": 5,
+     "first day": 3
+    },
+    "reclamau": {
+     "times": 38,
+     "first day": 6
+    },
+    "siu": {
+     "times": 61,
+     "first day": 23
+    },
+    "suspireiu": {
+     "times": 12,
+     "first day": 9
+    }
+   }
+  },
+  "1173": {
+   "record": "four-comparisons/raw/whole_1173.json.gz",
+   "words": 235663,
+   "forms": {
+    "começei": {
+     "times": 7,
+     "first day": 31
+    },
+    "contiu": {
+     "times": 5,
+     "first day": 2
+    },
+    "descobrer": {
+     "times": 815,
+     "first day": 3
+    },
+    "fuiu": {
+     "times": 12,
+     "first day": 10
+    },
+    "peder": {
+     "times": 1,
+     "first day": 36
+    },
+    "sabeu": {
+     "times": 13,
+     "first day": 9
+    },
+    "sabiar": {
+     "times": 1,
+     "first day": 32
+    },
+    "sabiau": {
+     "times": 66,
+     "first day": 4
+    },
+    "sabir": {
+     "times": 39,
+     "first day": 12
+    },
+    "sabiu": {
+     "times": 108,
+     "first day": 3
+    },
+    "seiu": {
+     "times": 71,
+     "first day": 8
+    },
+    "siu": {
+     "times": 19,
+     "first day": 6
+    }
+   }
+  },
+  "1175": {
+   "record": "four-comparisons/raw/whole_1175.json.gz",
+   "words": 254046,
+   "forms": {
+    "agradeçou": {
+     "times": 5,
+     "first day": 9
+    },
+    "começei": {
+     "times": 4,
+     "first day": 38
+    },
+    "contuei": {
+     "times": 119,
+     "first day": 18
+    },
+    "descobrer": {
+     "times": 243,
+     "first day": 15
+    },
+    "gostuei": {
+     "times": 3,
+     "first day": 20
+    },
+    "insisteu": {
+     "times": 29,
+     "first day": 10
+    },
+    "insistou": {
+     "times": 10,
+     "first day": 24
+    },
+    "menteu": {
+     "times": 4,
+     "first day": 20
+    },
+    "mintou": {
+     "times": 37,
+     "first day": 11
+    },
+    "repeteu": {
+     "times": 19,
+     "first day": 15
+    },
+    "repitou": {
+     "times": 1,
+     "first day": 24
+    },
+    "siu": {
+     "times": 310,
+     "first day": 8
+    }
+   }
+  },
+  "1177": {
+   "record": "four-comparisons/raw/whole_1177.json.gz",
+   "words": 279110,
+   "forms": {
+    "agradeciu": {
+     "times": 339,
+     "first day": 4
+    },
+    "chegor": {
+     "times": 25,
+     "first day": 4
+    },
+    "coisou": {
+     "times": 4,
+     "first day": 1
+    },
+    "começei": {
+     "times": 2,
+     "first day": 41
+    },
+    "conteiu": {
+     "times": 135,
+     "first day": 6
+    },
+    "descobrer": {
+     "times": 673,
+     "first day": 4
+    },
+    "fecheiu": {
+     "times": 9,
+     "first day": 5
+    },
+    "gostor": {
+     "times": 4,
+     "first day": 4
+    },
+    "insistou": {
+     "times": 52,
+     "first day": 10
+    },
+    "pergunteeu": {
+     "times": 5,
+     "first day": 16
+    },
+    "siu": {
+     "times": 50,
+     "first day": 28
+    }
+   }
+  },
+  "1179": {
+   "record": "four-comparisons/raw/whole_1179.json.gz",
+   "words": 225952,
+   "forms": {
+    "bocejeiu": {
+     "times": 26,
+     "first day": 32
+    },
+    "começei": {
+     "times": 9,
+     "first day": 18
+    },
+    "demaisu": {
+     "times": 19,
+     "first day": 8
+    },
+    "descobrer": {
+     "times": 323,
+     "first day": 9
+    },
+    "históriou": {
+     "times": 19,
+     "first day": 9
+    },
+    "peder": {
+     "times": 1,
+     "first day": 10
+    },
+    "pedia": {
+     "times": 6,
+     "first day": 18
+    },
+    "pedí": {
+     "times": 8,
+     "first day": 38
+    },
+    "siu": {
+     "times": 106,
+     "first day": 10
+    }
+   }
+  },
+  "1181": {
+   "record": "four-comparisons/raw/whole_1181.json.gz",
+   "words": 275480,
+   "forms": {
+    "começei": {
+     "times": 16,
+     "first day": 18
+    },
+    "contuei": {
+     "times": 48,
+     "first day": 6
+    },
+    "descobrer": {
+     "times": 309,
+     "first day": 11
+    },
+    "fecheiu": {
+     "times": 30,
+     "first day": 12
+    },
+    "fuiu": {
+     "times": 38,
+     "first day": 17
+    },
+    "insisteu": {
+     "times": 18,
+     "first day": 15
+    },
+    "insistou": {
+     "times": 31,
+     "first day": 6
+    },
+    "jár": {
+     "times": 2,
+     "first day": 3
+    },
+    "menteu": {
+     "times": 32,
+     "first day": 16
+    },
+    "mintou": {
+     "times": 37,
+     "first day": 11
+    },
+    "peder": {
+     "times": 2,
+     "first day": 14
+    },
+    "saia": {
+     "times": 1,
+     "first day": 22
+    },
+    "siu": {
+     "times": 76,
+     "first day": 6
+    }
+   }
+  },
+  "1183": {
+   "record": "four-comparisons/raw/whole_1183.json.gz",
+   "words": 275691,
+   "forms": {
+    "avisiu": {
+     "times": 23,
+     "first day": 20
+    },
+    "carau": {
+     "times": 10,
+     "first day": 35
+    },
+    "cheguou": {
+     "times": 2,
+     "first day": 11
+    },
+    "demaisu": {
+     "times": 1,
+     "first day": 8
+    },
+    "espelhou": {
+     "times": 69,
+     "first day": 24
+    },
+    "olhosu": {
+     "times": 24,
+     "first day": 33
+    },
+    "peder": {
+     "times": 20,
+     "first day": 10
+    },
+    "pedia": {
+     "times": 29,
+     "first day": 26
+    },
+    "pedí": {
+     "times": 2,
+     "first day": 30
+    },
+    "tudor": {
+     "times": 36,
+     "first day": 7
+    }
+   }
+  },
+  "1185": {
+   "record": "four-comparisons/raw/whole_1185.json.gz",
+   "words": 296439,
+   "forms": {
+    "agradeciu": {
+     "times": 52,
+     "first day": 8
+    },
+    "arregaleiu": {
+     "times": 1,
+     "first day": 40
+    },
+    "baixeiu": {
+     "times": 2,
+     "first day": 40
+    },
+    "começei": {
+     "times": 9,
+     "first day": 38
+    },
+    "descobrer": {
+     "times": 612,
+     "first day": 9
+    },
+    "descubrou": {
+     "times": 63,
+     "first day": 5
+    },
+    "fuiu": {
+     "times": 54,
+     "first day": 28
+    },
+    "insisteu": {
+     "times": 1,
+     "first day": 11
+    },
+    "insistou": {
+     "times": 123,
+     "first day": 14
+    },
+    "menteu": {
+     "times": 5,
+     "first day": 11
+    },
+    "mintou": {
+     "times": 88,
+     "first day": 8
+    },
+    "peder": {
+     "times": 105,
+     "first day": 12
+    },
+    "re": {
+     "times": 6,
+     "first day": 15
+    },
+    "recusau": {
+     "times": 1,
+     "first day": 41
+    },
+    "siu": {
+     "times": 114,
+     "first day": 10
+    }
+   }
+  },
+  "1187": {
+   "record": "four-comparisons/raw/whole_1187.json.gz",
+   "words": 247458,
+   "forms": {
+    "arregaleiu": {
+     "times": 2,
+     "first day": 38
+    },
+    "baixeiu": {
+     "times": 3,
+     "first day": 39
+    },
+    "cabeçau": {
+     "times": 1,
+     "first day": 35
+    },
+    "chegor": {
+     "times": 48,
+     "first day": 2
+    },
+    "começor": {
+     "times": 6,
+     "first day": 5
+    },
+    "descobrer": {
+     "times": 240,
+     "first day": 8
+    },
+    "espelhou": {
+     "times": 18,
+     "first day": 15
+    },
+    "fuiu": {
+     "times": 3,
+     "first day": 38
+    },
+    "gostor": {
+     "times": 27,
+     "first day": 2
+    },
+    "menteu": {
+     "times": 105,
+     "first day": 27
+    },
+    "mintou": {
+     "times": 78,
+     "first day": 37
+    },
+    "olhosu": {
+     "times": 7,
+     "first day": 35
+    },
+    "peder": {
+     "times": 18,
+     "first day": 28
+    },
+    "pedia": {
+     "times": 1,
+     "first day": 31
+    },
+    "pediur": {
+     "times": 6,
+     "first day": 36
+    },
+    "pedí": {
+     "times": 2,
+     "first day": 15
+    },
+    "perguntor": {
+     "times": 11,
+     "first day": 2
+    },
+    "quebror": {
+     "times": 5,
+     "first day": 4
+    },
+    "repeteu": {
+     "times": 10,
+     "first day": 27
+    },
+    "sabiar": {
+     "times": 16,
+     "first day": 5
+    },
+    "sabir": {
+     "times": 2,
+     "first day": 11
+    },
+    "siu": {
+     "times": 37,
+     "first day": 5
+    },
+    "terminor": {
+     "times": 30,
+     "first day": 2
+    },
+    "voltor": {
+     "times": 5,
+     "first day": 6
+    }
+   }
+  },
+  "1189": {
+   "record": "four-comparisons/raw/whole_1189.json.gz",
+   "words": 269999,
+   "forms": {
+    "agradeciu": {
+     "times": 153,
+     "first day": 4
+    },
+    "contau": {
+     "times": 33,
+     "first day": 7
+    },
+    "conteiu": {
+     "times": 20,
+     "first day": 16
+    },
+    "descubrou": {
+     "times": 7,
+     "first day": 16
+    },
+    "espelhou": {
+     "times": 14,
+     "first day": 8
+    },
+    "fuiu": {
+     "times": 1,
+     "first day": 17
+    },
+    "olhosu": {
+     "times": 16,
+     "first day": 8
+    },
+    "peder": {
+     "times": 45,
+     "first day": 23
+    },
+    "pedia": {
+     "times": 1,
+     "first day": 37
+    },
+    "pedí": {
+     "times": 1,
+     "first day": 41
+    },
+    "repitei": {
+     "times": 7,
+     "first day": 36
+    },
+    "repitiu": {
+     "times": 133,
+     "first day": 36
+    }
+   }
+  },
+  "1191": {
+   "record": "four-comparisons/raw/whole_1191.json.gz",
+   "words": 301455,
+   "forms": {
+    "agradecia": {
+     "times": 3,
+     "first day": 15
+    },
+    "agradeçei": {
+     "times": 1,
+     "first day": 18
+    },
+    "aviseiu": {
+     "times": 2,
+     "first day": 36
+    },
+    "avisiu": {
+     "times": 11,
+     "first day": 10
+    },
+    "coisou": {
+     "times": 17,
+     "first day": 7
+    },
+    "começei": {
+     "times": 8,
+     "first day": 32
+    },
+    "descobrer": {
+     "times": 590,
+     "first day": 4
+    },
+    "inventiu": {
+     "times": 2,
+     "first day": 13
+    },
+    "jáu": {
+     "times": 3,
+     "first day": 3
+    },
+    "mentia": {
+     "times": 7,
+     "first day": 19
+    },
+    "peder": {
+     "times": 1,
+     "first day": 22
+    },
+    "pedia": {
+     "times": 24,
+     "first day": 15
+    },
+    "pedí": {
+     "times": 1,
+     "first day": 28
+    },
+    "sabiar": {
+     "times": 8,
+     "first day": 3
+    },
+    "sabiu": {
+     "times": 15,
+     "first day": 4
+    },
+    "siu": {
+     "times": 166,
+     "first day": 14
+    }
+   }
+  },
+  "1193": {
+   "record": "four-comparisons/raw/whole_1193.json.gz",
+   "words": 232489,
+   "forms": {
+    "agradeciu": {
+     "times": 244,
+     "first day": 5
+    },
+    "arregaleiu": {
+     "times": 77,
+     "first day": 16
+    },
+    "conteeu": {
+     "times": 2,
+     "first day": 14
+    },
+    "conteiu": {
+     "times": 15,
+     "first day": 2
+    },
+    "descobrer": {
+     "times": 183,
+     "first day": 10
+    },
+    "fecheiu": {
+     "times": 11,
+     "first day": 29
+    },
+    "insistou": {
+     "times": 2,
+     "first day": 10
+    },
+    "olhosu": {
+     "times": 1,
+     "first day": 12
+    },
+    "peder": {
+     "times": 12,
+     "first day": 10
+    },
+    "sabeu": {
+     "times": 36,
+     "first day": 16
+    },
+    "sabiu": {
+     "times": 99,
+     "first day": 11
+    },
+    "saiur": {
+     "times": 6,
+     "first day": 3
+    },
+    "siu": {
+     "times": 147,
+     "first day": 5
+    }
+   }
+  },
+  "1195": {
+   "record": "four-comparisons/raw/whole_1195.json.gz",
+   "words": 285939,
+   "forms": {
+    "arregaleiu": {
+     "times": 2,
+     "first day": 16
+    },
+    "aviseiu": {
+     "times": 23,
+     "first day": 40
+    },
+    "avisiu": {
+     "times": 23,
+     "first day": 20
+    },
+    "começei": {
+     "times": 2,
+     "first day": 35
+    },
+    "contu": {
+     "times": 1,
+     "first day": 28
+    },
+    "descobrer": {
+     "times": 491,
+     "first day": 8
+    },
+    "descobria": {
+     "times": 5,
+     "first day": 8
+    },
+    "duvidau": {
+     "times": 2,
+     "first day": 7
+    },
+    "históriou": {
+     "times": 2,
+     "first day": 5
+    },
+    "insistou": {
+     "times": 23,
+     "first day": 4
+    },
+    "menteu": {
+     "times": 26,
+     "first day": 10
+    },
+    "pedí": {
+     "times": 3,
+     "first day": 33
+    },
+    "riar": {
+     "times": 4,
+     "first day": 25
+    },
+    "siu": {
+     "times": 98,
+     "first day": 9
+    }
+   }
+  },
+  "1197": {
+   "record": "four-comparisons/raw/whole_1197.json.gz",
+   "words": 224549,
+   "forms": {
+    "baixeiu": {
+     "times": 9,
+     "first day": 36
+    },
+    "calau": {
+     "times": 1,
+     "first day": 3
+    },
+    "cheguar": {
+     "times": 2,
+     "first day": 8
+    },
+    "começei": {
+     "times": 14,
+     "first day": 8
+    },
+    "começuei": {
+     "times": 4,
+     "first day": 6
+    },
+    "descobrer": {
+     "times": 404,
+     "first day": 9
+    },
+    "descobria": {
+     "times": 107,
+     "first day": 9
+    },
+    "insisteu": {
+     "times": 13,
+     "first day": 5
+    },
+    "insistou": {
+     "times": 60,
+     "first day": 25
+    },
+    "menteu": {
+     "times": 2,
+     "first day": 38
+    },
+    "mintou": {
+     "times": 7,
+     "first day": 17
+    },
+    "olhosu": {
+     "times": 60,
+     "first day": 10
+    },
+    "peder": {
+     "times": 1,
+     "first day": 40
+    },
+    "pergunteir": {
+     "times": 7,
+     "first day": 5
+    },
+    "siu": {
+     "times": 281,
+     "first day": 8
+    }
+   }
+  },
+  "1199": {
+   "record": "four-comparisons/raw/whole_1199.json.gz",
+   "words": 201730,
+   "forms": {
+    "descubrou": {
+     "times": 37,
+     "first day": 9
+    },
+    "históriou": {
+     "times": 16,
+     "first day": 11
+    },
+    "insisteu": {
+     "times": 17,
+     "first day": 6
+    },
+    "re": {
+     "times": 3,
+     "first day": 32
+    },
+    "seiu": {
+     "times": 1,
+     "first day": 17
+    },
+    "siu": {
+     "times": 3,
+     "first day": 14
+    }
+   }
+  },
+  "1201": {
+   "record": "four-comparisons/raw/whole_1201.json.gz",
+   "words": 305288,
+   "forms": {
+    "avisiu": {
+     "times": 58,
+     "first day": 15
+    },
+    "descobrer": {
+     "times": 457,
+     "first day": 16
+    },
+    "descubrou": {
+     "times": 4,
+     "first day": 15
+    },
+    "fuiu": {
+     "times": 45,
+     "first day": 20
+    },
+    "gosteer": {
+     "times": 13,
+     "first day": 5
+    },
+    "menteu": {
+     "times": 76,
+     "first day": 6
+    },
+    "peder": {
+     "times": 16,
+     "first day": 25
+    },
+    "pedia": {
+     "times": 1,
+     "first day": 39
+    },
+    "pedí": {
+     "times": 6,
+     "first day": 38
+    },
+    "siu": {
+     "times": 9,
+     "first day": 36
+    }
+   }
+  },
+  "1203": {
+   "record": "four-comparisons/raw/whole_1203.json.gz",
+   "words": 291222,
+   "forms": {
+    "ajudar": {
+     "times": 11,
+     "first day": 8
+    },
+    "carau": {
+     "times": 5,
+     "first day": 7
+    },
+    "chegor": {
+     "times": 16,
+     "first day": 4
+    },
+    "chegueer": {
+     "times": 69,
+     "first day": 6
+    },
+    "coisou": {
+     "times": 1,
+     "first day": 7
+    },
+    "começei": {
+     "times": 4,
+     "first day": 38
+    },
+    "começor": {
+     "times": 1,
+     "first day": 5
+    },
+    "demaisu": {
+     "times": 5,
+     "first day": 7
+    },
+    "descobrer": {
+     "times": 347,
+     "first day": 9
+    },
+    "descobria": {
+     "times": 4,
+     "first day": 9
+    },
+    "descubrar": {
+     "times": 201,
+     "first day": 15
+    },
+    "espelhou": {
+     "times": 21,
+     "first day": 10
+    },
+    "fechor": {
+     "times": 2,
+     "first day": 35
+    },
+    "fuiu": {
+     "times": 1,
+     "first day": 23
+    },
+    "gostor": {
+     "times": 5,
+     "first day": 4
+    },
+    "insisteu": {
+     "times": 1,
+     "first day": 14
+    },
+    "insistou": {
+     "times": 2,
+     "first day": 7
+    },
+    "menteu": {
+     "times": 217,
+     "first day": 6
+    },
+    "peder": {
+     "times": 11,
+     "first day": 10
+    },
+    "perguntor": {
+     "times": 1,
+     "first day": 5
+    },
+    "repeteu": {
+     "times": 17,
+     "first day": 13
+    },
+    "sae": {
+     "times": 1,
+     "first day": 21
+    },
+    "siu": {
+     "times": 13,
+     "first day": 36
+    },
+    "vergonho": {
+     "times": 1,
+     "first day": 7
+    },
+    "voltor": {
+     "times": 7,
+     "first day": 5
+    }
+   }
+  },
+  "1205": {
+   "record": "four-comparisons/raw/whole_1205.json.gz",
+   "words": 289742,
+   "forms": {
+    "agradeciu": {
+     "times": 94,
+     "first day": 5
+    },
+    "agradeçou": {
+     "times": 26,
+     "first day": 10
+    },
+    "cabeçau": {
+     "times": 14,
+     "first day": 12
+    },
+    "contuei": {
+     "times": 107,
+     "first day": 12
+    },
+    "descobrer": {
+     "times": 398,
+     "first day": 12
+    },
+    "descobria": {
+     "times": 56,
+     "first day": 3
+    },
+    "espelhou": {
+     "times": 7,
+     "first day": 18
+    },
+    "pedia": {
+     "times": 3,
+     "first day": 28
+    },
+    "pedí": {
+     "times": 1,
+     "first day": 32
+    },
+    "siu": {
+     "times": 264,
+     "first day": 9
+    },
+    "vergonho": {
+     "times": 2,
+     "first day": 7
+    }
+   }
+  },
+  "1207": {
+   "record": "four-comparisons/raw/whole_1207.json.gz",
+   "words": 299835,
+   "forms": {
+    "agradeciu": {
+     "times": 63,
+     "first day": 6
+    },
+    "ajudar": {
+     "times": 2,
+     "first day": 3
+    },
+    "avisiu": {
+     "times": 3,
+     "first day": 11
+    },
+    "baixeiu": {
+     "times": 36,
+     "first day": 15
+    },
+    "cabeçau": {
+     "times": 14,
+     "first day": 9
+    },
+    "demaisu": {
+     "times": 67,
+     "first day": 12
+    },
+    "descobrer": {
+     "times": 211,
+     "first day": 15
+    },
+    "jár": {
+     "times": 14,
+     "first day": 4
+    },
+    "mintou": {
+     "times": 37,
+     "first day": 32
+    },
+    "peder": {
+     "times": 7,
+     "first day": 4
+    },
+    "pedia": {
+     "times": 10,
+     "first day": 33
+    },
+    "reclamor": {
+     "times": 4,
+     "first day": 12
+    },
+    "repitou": {
+     "times": 3,
+     "first day": 32
+    },
+    "sabir": {
+     "times": 1,
+     "first day": 9
+    },
+    "siu": {
+     "times": 54,
+     "first day": 32
+    },
+    "sorrí": {
+     "times": 1,
+     "first day": 5
+    }
+   }
+  },
+  "1209": {
+   "record": "autobiography/raw/whole_1209.json.gz",
+   "words": 285160,
+   "forms": {
+    "aceiteiu": {
+     "times": 1,
+     "first day": 4
+    },
+    "agradeciu": {
+     "times": 21,
+     "first day": 3
+    },
+    "descobrer": {
+     "times": 26,
+     "first day": 3
+    },
+    "menteu": {
+     "times": 41,
+     "first day": 5
+    },
+    "mintou": {
+     "times": 28,
+     "first day": 10
+    },
+    "peder": {
+     "times": 6,
+     "first day": 8
+    },
+    "pedí": {
+     "times": 3,
+     "first day": 37
+    },
+    "repeteu": {
+     "times": 42,
+     "first day": 10
+    },
+    "repitou": {
+     "times": 2,
+     "first day": 11
+    },
+    "reu": {
+     "times": 31,
+     "first day": 4
+    },
+    "siu": {
+     "times": 67,
+     "first day": 4
+    }
+   }
+  },
+  "1211": {
+   "record": "autobiography/raw/whole_1211.json.gz",
+   "words": 235505,
+   "forms": {
+    "avisiu": {
+     "times": 209,
+     "first day": 9
+    },
+    "avisuei": {
+     "times": 6,
+     "first day": 40
+    },
+    "descobrer": {
+     "times": 66,
+     "first day": 14
+    },
+    "descubrou": {
+     "times": 82,
+     "first day": 19
+    },
+    "históriou": {
+     "times": 39,
+     "first day": 5
+    },
+    "insisteu": {
+     "times": 3,
+     "first day": 32
+    },
+    "insistou": {
+     "times": 137,
+     "first day": 33
+    },
+    "menteu": {
+     "times": 3,
+     "first day": 32
+    },
+    "mintou": {
+     "times": 26,
+     "first day": 33
+    },
+    "repitou": {
+     "times": 1,
+     "first day": 36
+    },
+    "rí": {
+     "times": 4,
+     "first day": 15
+    },
+    "sabiu": {
+     "times": 100,
+     "first day": 3
+    }
+   }
+  },
+  "1213": {
+   "record": "autobiography/raw/whole_1213.json.gz",
+   "words": 279208,
+   "forms": {
+    "agradeciu": {
+     "times": 1,
+     "first day": 7
+    },
+    "arregaleiu": {
+     "times": 20,
+     "first day": 8
+    },
+    "aviseiu": {
+     "times": 55,
+     "first day": 32
+    },
+    "avisuei": {
+     "times": 9,
+     "first day": 15
+    },
+    "baixeiu": {
+     "times": 45,
+     "first day": 8
+    },
+    "começei": {
+     "times": 5,
+     "first day": 23
+    },
+    "descobrer": {
+     "times": 159,
+     "first day": 8
+    },
+    "faleiu": {
+     "times": 1,
+     "first day": 39
+    },
+    "fecheiu": {
+     "times": 14,
+     "first day": 32
+    },
+    "insisteu": {
+     "times": 3,
+     "first day": 19
+    },
+    "insistou": {
+     "times": 4,
+     "first day": 20
+    },
+    "menteu": {
+     "times": 13,
+     "first day": 13
+    },
+    "mintou": {
+     "times": 3,
+     "first day": 28
+    },
+    "peder": {
+     "times": 3,
+     "first day": 36
+    },
+    "repitou": {
+     "times": 7,
+     "first day": 21
+    },
+    "sabiau": {
+     "times": 27,
+     "first day": 3
+    },
+    "siu": {
+     "times": 114,
+     "first day": 25
+    }
+   }
+  },
+  "1215": {
+   "record": "autobiography/raw/whole_1215.json.gz",
+   "words": 288859,
+   "forms": {
+    "baixeiu": {
+     "times": 6,
+     "first day": 13
+    },
+    "começei": {
+     "times": 6,
+     "first day": 32
+    },
+    "descobrer": {
+     "times": 156,
+     "first day": 4
+    },
+    "fecheiu": {
+     "times": 21,
+     "first day": 12
+    },
+    "insisteu": {
+     "times": 28,
+     "first day": 32
+    },
+    "menteu": {
+     "times": 149,
+     "first day": 32
+    },
+    "peder": {
+     "times": 29,
+     "first day": 10
+    },
+    "repeteu": {
+     "times": 1,
+     "first day": 35
+    },
+    "sabiar": {
+     "times": 1,
+     "first day": 32
+    },
+    "sabir": {
+     "times": 116,
+     "first day": 19
+    },
+    "siu": {
+     "times": 187,
+     "first day": 14
+    }
+   }
+  },
+  "1217": {
+   "record": "autobiography/raw/whole_1217.json.gz",
+   "words": 288301,
+   "forms": {
+    "agradecia": {
+     "times": 2,
+     "first day": 16
+    },
+    "cabeçau": {
+     "times": 5,
+     "first day": 7
+    },
+    "começei": {
+     "times": 6,
+     "first day": 32
+    },
+    "descobrer": {
+     "times": 136,
+     "first day": 14
+    },
+    "fuiu": {
+     "times": 10,
+     "first day": 33
+    },
+    "menteu": {
+     "times": 43,
+     "first day": 8
+    },
+    "mentí": {
+     "times": 4,
+     "first day": 12
+    },
+    "morei": {
+     "times": 1,
+     "first day": 38
+    }
+   }
+  },
+  "1219": {
+   "record": "autobiography/raw/whole_1219.json.gz",
+   "words": 221244,
+   "forms": {
+    "aceitau": {
+     "times": 7,
+     "first day": 1
+    },
+    "arregaleiu": {
+     "times": 12,
+     "first day": 6
+    },
+    "chegor": {
+     "times": 25,
+     "first day": 2
+    },
+    "coisou": {
+     "times": 3,
+     "first day": 1
+    },
+    "conteiu": {
+     "times": 15,
+     "first day": 2
+    },
+    "contu": {
+     "times": 22,
+     "first day": 3
+    },
+    "descobrer": {
+     "times": 396,
+     "first day": 12
+    },
+    "fecheiu": {
+     "times": 2,
+     "first day": 40
+    },
+    "fuiu": {
+     "times": 2,
+     "first day": 16
+    },
+    "insisteu": {
+     "times": 18,
+     "first day": 17
+    },
+    "insistu": {
+     "times": 11,
+     "first day": 4
+    },
+    "jáu": {
+     "times": 1,
+     "first day": 3
+    },
+    "menteu": {
+     "times": 32,
+     "first day": 10
+    },
+    "peder": {
+     "times": 2,
+     "first day": 36
+    },
+    "pedí": {
+     "times": 2,
+     "first day": 40
+    },
+    "reclamau": {
+     "times": 1,
+     "first day": 8
+    },
+    "sabir": {
+     "times": 1,
+     "first day": 9
+    },
+    "siu": {
+     "times": 17,
+     "first day": 32
+    }
+   }
+  },
+  "1221": {
+   "record": "autobiography/raw/whole_1221.json.gz",
+   "words": 269026,
+   "forms": {
+    "agradeciu": {
+     "times": 13,
+     "first day": 8
+    },
+    "avisuei": {
+     "times": 7,
+     "first day": 36
+    },
+    "cheguou": {
+     "times": 151,
+     "first day": 1
+    },
+    "contuei": {
+     "times": 200,
+     "first day": 6
+    },
+    "descobrer": {
+     "times": 906,
+     "first day": 5
+    },
+    "descobreu": {
+     "times": 11,
+     "first day": 5
+    },
+    "descobria": {
+     "times": 199,
+     "first day": 10
+    },
+    "descubrou": {
+     "times": 132,
+     "first day": 18
+    },
+    "fuiu": {
+     "times": 20,
+     "first day": 36
+    },
+    "históriou": {
+     "times": 29,
+     "first day": 36
+    },
+    "menteu": {
+     "times": 118,
+     "first day": 4
+    },
+    "peder": {
+     "times": 13,
+     "first day": 18
+    },
+    "siu": {
+     "times": 70,
+     "first day": 8
+    }
+   }
+  },
+  "1223": {
+   "record": "autobiography/raw/whole_1223.json.gz",
+   "words": 299756,
+   "forms": {
+    "agradeçar": {
+     "times": 5,
+     "first day": 36
+    },
+    "avisuei": {
+     "times": 15,
+     "first day": 33
+    },
+    "começei": {
+     "times": 3,
+     "first day": 28
+    },
+    "espelhou": {
+     "times": 54,
+     "first day": 12
+    },
+    "fuiu": {
+     "times": 2,
+     "first day": 40
+    },
+    "mintou": {
+     "times": 2,
+     "first day": 36
+    },
+    "peder": {
+     "times": 8,
+     "first day": 9
+    },
+    "pedia": {
+     "times": 1,
+     "first day": 25
+    },
+    "pedí": {
+     "times": 5,
+     "first day": 28
+    },
+    "siu": {
+     "times": 32,
+     "first day": 9
+    }
+   }
+  },
+  "1225": {
+   "record": "autobiography/raw/whole_1225.json.gz",
+   "words": 246390,
+   "forms": {
+    "começei": {
+     "times": 15,
+     "first day": 26
+    },
+    "descobrer": {
+     "times": 265,
+     "first day": 8
+    },
+    "fuiu": {
+     "times": 33,
+     "first day": 24
+    },
+    "gostour": {
+     "times": 4,
+     "first day": 11
+    },
+    "históriau": {
+     "times": 7,
+     "first day": 4
+    },
+    "insisteu": {
+     "times": 11,
+     "first day": 3
+    },
+    "insistou": {
+     "times": 5,
+     "first day": 4
+    },
+    "mintou": {
+     "times": 17,
+     "first day": 10
+    },
+    "peder": {
+     "times": 16,
+     "first day": 15
+    },
+    "pedí": {
+     "times": 3,
+     "first day": 30
+    },
+    "repeteu": {
+     "times": 14,
+     "first day": 6
+    },
+    "repitou": {
+     "times": 4,
+     "first day": 14
+    },
+    "sabiou": {
+     "times": 13,
+     "first day": 4
+    },
+    "sabiu": {
+     "times": 29,
+     "first day": 3
+    },
+    "siu": {
+     "times": 12,
+     "first day": 36
+    },
+    "sorreu": {
+     "times": 16,
+     "first day": 12
+    }
+   }
+  },
+  "1227": {
+   "record": "autobiography/raw/whole_1227.json.gz",
+   "words": 332263,
+   "forms": {
+    "arregaleiu": {
+     "times": 11,
+     "first day": 28
+    },
+    "começei": {
+     "times": 4,
+     "first day": 37
+    },
+    "descobrer": {
+     "times": 357,
+     "first day": 15
+    },
+    "descobria": {
+     "times": 49,
+     "first day": 14
+    },
+    "peder": {
+     "times": 23,
+     "first day": 11
+    },
+    "pedia": {
+     "times": 3,
+     "first day": 40
+    },
+    "sabeu": {
+     "times": 25,
+     "first day": 4
+    },
+    "sabiu": {
+     "times": 21,
+     "first day": 3
+    },
+    "siu": {
+     "times": 221,
+     "first day": 11
+    },
+    "vergonho": {
+     "times": 2,
+     "first day": 8
+    }
+   }
+  },
+  "1229": {
+   "record": "autobiography/raw/whole_1229.json.gz",
+   "words": 260644,
+   "forms": {
+    "acordeiu": {
+     "times": 48,
+     "first day": 12
+    },
+    "agradeciu": {
+     "times": 9,
+     "first day": 3
+    },
+    "baixeiu": {
+     "times": 7,
+     "first day": 8
+    },
+    "descobrer": {
+     "times": 399,
+     "first day": 9
+    },
+    "insisteu": {
+     "times": 9,
+     "first day": 4
+    },
+    "jár": {
+     "times": 1,
+     "first day": 3
+    },
+    "jáu": {
+     "times": 6,
+     "first day": 3
+    },
+    "menteu": {
+     "times": 16,
+     "first day": 5
+    },
+    "peder": {
+     "times": 1,
+     "first day": 29
+    },
+    "sorreu": {
+     "times": 17,
+     "first day": 33
+    },
+    "suspireiu": {
+     "times": 9,
+     "first day": 12
+    }
+   }
+  },
+  "1231": {
+   "record": "autobiography/raw/whole_1231.json.gz",
+   "words": 282246,
+   "forms": {
+    "ajudou": {
+     "times": 3,
+     "first day": 1
+    },
+    "arregaleiu": {
+     "times": 42,
+     "first day": 5
+    },
+    "cheguar": {
+     "times": 37,
+     "first day": 10
+    },
+    "descobrer": {
+     "times": 94,
+     "first day": 10
+    },
+    "descubrou": {
+     "times": 26,
+     "first day": 40
+    },
+    "insisteu": {
+     "times": 18,
+     "first day": 5
+    },
+    "menteu": {
+     "times": 9,
+     "first day": 5
+    },
+    "peder": {
+     "times": 47,
+     "first day": 10
+    },
+    "recusau": {
+     "times": 1,
+     "first day": 3
+    },
+    "sabiu": {
+     "times": 2,
+     "first day": 2
+    },
+    "siu": {
+     "times": 281,
+     "first day": 4
+    }
+   }
+  },
+  "1233": {
+   "record": "autobiography/raw/whole_1233.json.gz",
+   "words": 304884,
+   "forms": {
+    "ajudar": {
+     "times": 16,
+     "first day": 3
+    },
+    "aviseeu": {
+     "times": 14,
+     "first day": 36
+    },
+    "carau": {
+     "times": 14,
+     "first day": 12
+    },
+    "começei": {
+     "times": 7,
+     "first day": 34
+    },
+    "descobrer": {
+     "times": 437,
+     "first day": 8
+    },
+    "espelhou": {
+     "times": 11,
+     "first day": 12
+    },
+    "históriou": {
+     "times": 2,
+     "first day": 3
+    },
+    "menteu": {
+     "times": 23,
+     "first day": 5
+    },
+    "mintou": {
+     "times": 28,
+     "first day": 8
+    },
+    "peder": {
+     "times": 2,
+     "first day": 28
+    },
+    "pedia": {
+     "times": 3,
+     "first day": 33
+    },
+    "re": {
+     "times": 2,
+     "first day": 31
+    },
+    "sabir": {
+     "times": 7,
+     "first day": 8
+    },
+    "sae": {
+     "times": 1,
+     "first day": 32
+    },
+    "siu": {
+     "times": 21,
+     "first day": 32
+    },
+    "terminor": {
+     "times": 4,
+     "first day": 3
+    },
+    "tudor": {
+     "times": 81,
+     "first day": 4
+    },
+    "tudou": {
+     "times": 28,
+     "first day": 4
+    },
+    "vergonho": {
+     "times": 1,
+     "first day": 4
+    }
+   }
+  },
+  "1235": {
+   "record": "autobiography/raw/whole_1235.json.gz",
+   "words": 220433,
+   "forms": {
+    "agradeçei": {
+     "times": 4,
+     "first day": 40
+    },
+    "arregaleiu": {
+     "times": 13,
+     "first day": 25
+    },
+    "bocejeiu": {
+     "times": 30,
+     "first day": 19
+    },
+    "carau": {
+     "times": 64,
+     "first day": 17
+    },
+    "começei": {
+     "times": 14,
+     "first day": 32
+    },
+    "descobrer": {
+     "times": 229,
+     "first day": 7
+    },
+    "espelhou": {
+     "times": 31,
+     "first day": 11
+    },
+    "fecheiu": {
+     "times": 22,
+     "first day": 18
+    },
+    "fuiu": {
+     "times": 14,
+     "first day": 15
+    },
+    "menteu": {
+     "times": 53,
+     "first day": 7
+    },
+    "olhosu": {
+     "times": 5,
+     "first day": 32
+    },
+    "peder": {
+     "times": 19,
+     "first day": 7
+    },
+    "pedeu": {
+     "times": 22,
+     "first day": 28
+    },
+    "pedia": {
+     "times": 1,
+     "first day": 39
+    },
+    "saiur": {
+     "times": 1,
+     "first day": 5
+    },
+    "siu": {
+     "times": 62,
+     "first day": 4
+    }
+   }
+  },
+  "1237": {
+   "record": "autobiography/raw/whole_1237.json.gz",
+   "words": 226178,
+   "forms": {
+    "agorau": {
+     "times": 21,
+     "first day": 9
+    },
+    "bocejeiu": {
+     "times": 9,
+     "first day": 13
+    },
+    "cabeçau": {
+     "times": 2,
+     "first day": 35
+    },
+    "descobrer": {
+     "times": 109,
+     "first day": 7
+    },
+    "espelhou": {
+     "times": 111,
+     "first day": 14
+    },
+    "fuiu": {
+     "times": 25,
+     "first day": 26
+    },
+    "insisteu": {
+     "times": 7,
+     "first day": 14
+    },
+    "menteu": {
+     "times": 1,
+     "first day": 41
+    },
+    "peder": {
+     "times": 6,
+     "first day": 30
+    },
+    "sabeu": {
+     "times": 2,
+     "first day": 3
+    },
+    "siu": {
+     "times": 4,
+     "first day": 40
+    },
+    "suspireiu": {
+     "times": 50,
+     "first day": 20
+    }
+   }
+  },
+  "1239": {
+   "record": "autobiography/raw/whole_1239.json.gz",
+   "words": 282907,
+   "forms": {
+    "achuei": {
+     "times": 2,
+     "first day": 36
+    },
+    "começei": {
+     "times": 21,
+     "first day": 25
+    },
+    "contau": {
+     "times": 555,
+     "first day": 12
+    },
+    "descobrer": {
+     "times": 326,
+     "first day": 9
+    },
+    "descobria": {
+     "times": 104,
+     "first day": 6
+    },
+    "gosteiu": {
+     "times": 6,
+     "first day": 2
+    },
+    "insisteu": {
+     "times": 4,
+     "first day": 10
+    },
+    "menteu": {
+     "times": 79,
+     "first day": 5
+    },
+    "siu": {
+     "times": 44,
+     "first day": 10
+    },
+    "terminuei": {
+     "times": 7,
+     "first day": 36
+    }
+   }
+  },
+  "1241": {
+   "record": "autobiography/raw/whole_1241.json.gz",
+   "words": 321354,
+   "forms": {
+    "coisou": {
+     "times": 2,
+     "first day": 7
+    },
+    "descobrer": {
+     "times": 196,
+     "first day": 7
+    },
+    "descobria": {
+     "times": 173,
+     "first day": 7
+    },
+    "descubrou": {
+     "times": 2,
+     "first day": 7
+    },
+    "espelhou": {
+     "times": 2,
+     "first day": 10
+    },
+    "fuiu": {
+     "times": 14,
+     "first day": 11
+    },
+    "históriou": {
+     "times": 6,
+     "first day": 5
+    },
+    "inventeiu": {
+     "times": 17,
+     "first day": 17
+    },
+    "mentia": {
+     "times": 10,
+     "first day": 9
+    },
+    "peder": {
+     "times": 40,
+     "first day": 8
+    },
+    "siu": {
+     "times": 51,
+     "first day": 8
+    }
+   }
+  },
+  "1243": {
+   "record": "autobiography/raw/whole_1243.json.gz",
+   "words": 266496,
+   "forms": {
+    "aceitau": {
+     "times": 1,
+     "first day": 11
+    },
+    "avisuei": {
+     "times": 7,
+     "first day": 20
+    },
+    "chegueiu": {
+     "times": 1,
+     "first day": 10
+    },
+    "começei": {
+     "times": 6,
+     "first day": 37
+    },
+    "descobreu": {
+     "times": 73,
+     "first day": 4
+    },
+    "descubrou": {
+     "times": 116,
+     "first day": 6
+    },
+    "fecheiu": {
+     "times": 14,
+     "first day": 8
+    },
+    "insisteu": {
+     "times": 2,
+     "first day": 5
+    },
+    "inventiu": {
+     "times": 32,
+     "first day": 8
+    },
+    "menteu": {
+     "times": 7,
+     "first day": 8
+    },
+    "mintou": {
+     "times": 3,
+     "first day": 40
+    },
+    "peder": {
+     "times": 11,
+     "first day": 21
+    },
+    "pergunteiu": {
+     "times": 15,
+     "first day": 10
+    },
+    "reu": {
+     "times": 2,
+     "first day": 10
+    },
+    "riei": {
+     "times": 6,
+     "first day": 10
+    }
+   }
+  },
+  "1245": {
+   "record": "autobiography/raw/whole_1245.json.gz",
+   "words": 264019,
+   "forms": {
+    "avisu": {
+     "times": 3,
+     "first day": 11
+    },
+    "começau": {
+     "times": 1,
+     "first day": 7
+    },
+    "descobreu": {
+     "times": 28,
+     "first day": 18
+    },
+    "fuiu": {
+     "times": 4,
+     "first day": 33
+    },
+    "gostau": {
+     "times": 181,
+     "first day": 9
+    },
+    "históriou": {
+     "times": 31,
+     "first day": 7
+    },
+    "menteu": {
+     "times": 76,
+     "first day": 8
+    },
+    "peder": {
+     "times": 14,
+     "first day": 31
+    },
+    "pedí": {
+     "times": 1,
+     "first day": 41
+    },
+    "pergunteiu": {
+     "times": 4,
+     "first day": 32
+    },
+    "rí": {
+     "times": 3,
+     "first day": 32
+    },
+    "saíu": {
+     "times": 1,
+     "first day": 33
+    },
+    "siu": {
+     "times": 72,
+     "first day": 16
+    },
+    "sorreu": {
+     "times": 53,
+     "first day": 12
+    },
+    "terminau": {
+     "times": 1,
+     "first day": 7
+    },
+    "volteiu": {
+     "times": 1,
+     "first day": 32
+    }
+   }
+  },
+  "1247": {
+   "record": "autobiography/raw/whole_1247.json.gz",
+   "words": 314565,
+   "forms": {
+    "agradeciu": {
+     "times": 20,
+     "first day": 3
+    },
+    "ajudar": {
+     "times": 4,
+     "first day": 20
+    },
+    "coisou": {
+     "times": 9,
+     "first day": 3
+    },
+    "começei": {
+     "times": 10,
+     "first day": 28
+    },
+    "descobrer": {
+     "times": 560,
+     "first day": 2
+    },
+    "fuiu": {
+     "times": 56,
+     "first day": 12
+    },
+    "insistou": {
+     "times": 4,
+     "first day": 18
+    },
+    "menteu": {
+     "times": 21,
+     "first day": 7
+    },
+    "mintou": {
+     "times": 15,
+     "first day": 8
+    },
+    "peder": {
+     "times": 9,
+     "first day": 15
+    },
+    "sabiu": {
+     "times": 21,
+     "first day": 3
+    },
+    "siu": {
+     "times": 39,
+     "first day": 11
+    },
+    "vergonho": {
+     "times": 1,
+     "first day": 2
+    }
+   }
+  },
+  "1249": {
+   "record": "autobiography/raw/whole_1249.json.gz",
+   "words": 250241,
+   "forms": {
+    "cheguar": {
+     "times": 30,
+     "first day": 2
+    },
+    "começei": {
+     "times": 6,
+     "first day": 26
+    },
+    "descobrer": {
+     "times": 536,
+     "first day": 9
+    },
+    "fuiu": {
+     "times": 1,
+     "first day": 12
+    },
+    "gosteiu": {
+     "times": 2,
+     "first day": 6
+    },
+    "menteu": {
+     "times": 99,
+     "first day": 7
+    },
+    "mintei": {
+     "times": 5,
+     "first day": 14
+    },
+    "mintou": {
+     "times": 67,
+     "first day": 18
+    },
+    "peder": {
+     "times": 4,
+     "first day": 25
+    },
+    "siu": {
+     "times": 105,
+     "first day": 5
+    }
+   }
+  },
+  "1251": {
+   "record": "autobiography/raw/whole_1251.json.gz",
+   "words": 251431,
+   "forms": {
+    "agradeciu": {
+     "times": 135,
+     "first day": 3
+    },
+    "arregaleiu": {
+     "times": 1,
+     "first day": 32
+    },
+    "avisiu": {
+     "times": 38,
+     "first day": 10
+    },
+    "avisuei": {
+     "times": 39,
+     "first day": 8
+    },
+    "descobrer": {
+     "times": 211,
+     "first day": 29
+    },
+    "descubrou": {
+     "times": 93,
+     "first day": 5
+    },
+    "fecheiu": {
+     "times": 1,
+     "first day": 32
+    },
+    "menteu": {
+     "times": 4,
+     "first day": 5
+    },
+    "sabeu": {
+     "times": 1,
+     "first day": 3
+    },
+    "sabir": {
+     "times": 21,
+     "first day": 11
+    },
+    "siu": {
+     "times": 50,
+     "first day": 32
+    },
+    "vergonho": {
+     "times": 1,
+     "first day": 4
+    }
+   }
+  },
+  "1253": {
+   "record": "autobiography/raw/whole_1253.json.gz",
+   "words": 265239,
+   "forms": {
+    "avisuei": {
+     "times": 8,
+     "first day": 33
+    },
+    "começei": {
+     "times": 10,
+     "first day": 17
+    },
+    "descobrer": {
+     "times": 605,
+     "first day": 12
+    },
+    "descobreu": {
+     "times": 26,
+     "first day": 9
+    },
+    "insisteu": {
+     "times": 24,
+     "first day": 7
+    },
+    "menteu": {
+     "times": 85,
+     "first day": 4
+    },
+    "mintou": {
+     "times": 3,
+     "first day": 31
+    },
+    "quebror": {
+     "times": 1,
+     "first day": 10
+    },
+    "reclamor": {
+     "times": 2,
+     "first day": 11
+    },
+    "recusor": {
+     "times": 1,
+     "first day": 10
+    },
+    "sorreu": {
+     "times": 14,
+     "first day": 9
+    },
+    "terminor": {
+     "times": 2,
+     "first day": 10
+    },
+    "tudou": {
+     "times": 84,
+     "first day": 6
+    }
+   }
+  },
+  "1255": {
+   "record": "autobiography/raw/whole_1255.json.gz",
+   "words": 247441,
+   "forms": {
+    "arregaleeu": {
+     "times": 1,
+     "first day": 9
+    },
+    "arregaleiu": {
+     "times": 7,
+     "first day": 15
+    },
+    "aviseiu": {
+     "times": 10,
+     "first day": 28
+    },
+    "chegor": {
+     "times": 23,
+     "first day": 3
+    },
+    "demaisu": {
+     "times": 1,
+     "first day": 36
+    },
+    "descobrer": {
+     "times": 261,
+     "first day": 10
+    },
+    "descobria": {
+     "times": 12,
+     "first day": 9
+    },
+    "fecheiu": {
+     "times": 40,
+     "first day": 11
+    },
+    "gostor": {
+     "times": 20,
+     "first day": 3
+    },
+    "insistou": {
+     "times": 4,
+     "first day": 11
+    },
+    "menteu": {
+     "times": 11,
+     "first day": 21
+    },
+    "mintou": {
+     "times": 7,
+     "first day": 9
+    },
+    "peder": {
+     "times": 9,
+     "first day": 7
+    },
+    "si": {
+     "times": 3,
+     "first day": 31
+    },
+    "siu": {
+     "times": 259,
+     "first day": 9
+    },
+    "sorreu": {
+     "times": 29,
+     "first day": 8
+    },
+    "vergonho": {
+     "times": 4,
+     "first day": 8
+    }
+   }
+  },
+  "1305": {
+   "record": "order-of-life/raw/whole_1305.json.gz",
+   "words": 267123,
+   "forms": {
+    "arregaleiu": {
+     "times": 11,
+     "first day": 36
+    },
+    "baixeiu": {
+     "times": 30,
+     "first day": 32
+    },
+    "contuei": {
+     "times": 82,
+     "first day": 32
+    },
+    "culpo": {
+     "times": 1,
+     "first day": 5
+    },
+    "descobrer": {
+     "times": 700,
+     "first day": 5
+    },
+    "descubrar": {
+     "times": 201,
+     "first day": 16
+    },
+    "fecheiu": {
+     "times": 18,
+     "first day": 33
+    },
+    "fuiu": {
+     "times": 10,
+     "first day": 38
+    },
+    "insisteu": {
+     "times": 4,
+     "first day": 9
+    },
+    "insistou": {
+     "times": 60,
+     "first day": 7
+    },
+    "mintou": {
+     "times": 32,
+     "first day": 4
+    },
+    "peder": {
+     "times": 4,
+     "first day": 18
+    },
+    "pedí": {
+     "times": 7,
+     "first day": 19
+    },
+    "siu": {
+     "times": 31,
+     "first day": 32
+    },
+    "sorreu": {
+     "times": 4,
+     "first day": 20
+    },
+    "terminuei": {
+     "times": 7,
+     "first day": 32
+    }
+   }
+  },
+  "1307": {
+   "record": "order-of-life/raw/whole_1307.json.gz",
+   "words": 249213,
+   "forms": {
+    "agradeciu": {
+     "times": 7,
+     "first day": 9
+    },
+    "descobrer": {
+     "times": 38,
+     "first day": 36
+    },
+    "históriau": {
+     "times": 119,
+     "first day": 11
+    },
+    "peder": {
+     "times": 8,
+     "first day": 36
+    },
+    "pedia": {
+     "times": 9,
+     "first day": 31
+    },
+    "sorreu": {
+     "times": 13,
+     "first day": 23
+    }
+   }
+  },
+  "1309": {
+   "record": "order-of-life/raw/whole_1309.json.gz",
+   "words": 231016,
+   "forms": {
+    "começei": {
+     "times": 3,
+     "first day": 40
+    },
+    "descobrer": {
+     "times": 238,
+     "first day": 11
+    },
+    "descobria": {
+     "times": 5,
+     "first day": 11
+    },
+    "espelhou": {
+     "times": 8,
+     "first day": 22
+    },
+    "insisteu": {
+     "times": 2,
+     "first day": 9
+    },
+    "insistou": {
+     "times": 14,
+     "first day": 11
+    },
+    "menteu": {
+     "times": 8,
+     "first day": 40
+    },
+    "mentia": {
+     "times": 1,
+     "first day": 36
+    },
+    "mintei": {
+     "times": 2,
+     "first day": 34
+    },
+    "mintou": {
+     "times": 21,
+     "first day": 6
+    },
+    "peder": {
+     "times": 65,
+     "first day": 12
+    },
+    "pedia": {
+     "times": 6,
+     "first day": 14
+    },
+    "pedí": {
+     "times": 5,
+     "first day": 35
+    },
+    "siu": {
+     "times": 54,
+     "first day": 13
+    },
+    "vergonho": {
+     "times": 2,
+     "first day": 7
+    }
+   }
+  },
+  "1311": {
+   "record": "order-of-life/raw/whole_1311.json.gz",
+   "words": 283104,
+   "forms": {
+    "avisiu": {
+     "times": 22,
+     "first day": 31
+    },
+    "cabeçau": {
+     "times": 6,
+     "first day": 19
+    },
+    "carau": {
+     "times": 2,
+     "first day": 23
+    },
+    "começei": {
+     "times": 21,
+     "first day": 21
+    },
+    "descobrer": {
+     "times": 228,
+     "first day": 2
+    },
+    "descobreu": {
+     "times": 101,
+     "first day": 6
+    },
+    "descobria": {
+     "times": 76,
+     "first day": 3
+    },
+    "espelhou": {
+     "times": 43,
+     "first day": 12
+    },
+    "menteu": {
+     "times": 13,
+     "first day": 5
+    },
+    "mintou": {
+     "times": 4,
+     "first day": 4
+    },
+    "peder": {
+     "times": 22,
+     "first day": 24
+    },
+    "pedia": {
+     "times": 6,
+     "first day": 29
+    },
+    "repitiu": {
+     "times": 4,
+     "first day": 32
+    },
+    "repitou": {
+     "times": 3,
+     "first day": 33
+    },
+    "siu": {
+     "times": 44,
+     "first day": 5
+    }
+   }
+  },
+  "1313": {
+   "record": "order-of-life/raw/whole_1313.json.gz",
+   "words": 199023,
+   "forms": {
+    "aviseiu": {
+     "times": 8,
+     "first day": 40
+    },
+    "avisuei": {
+     "times": 7,
+     "first day": 40
+    },
+    "cabeçau": {
+     "times": 3,
+     "first day": 11
+    },
+    "começei": {
+     "times": 8,
+     "first day": 34
+    },
+    "descobrer": {
+     "times": 378,
+     "first day": 5
+    },
+    "descobreu": {
+     "times": 145,
+     "first day": 16
+    },
+    "descobria": {
+     "times": 77,
+     "first day": 12
+    },
+    "espelhou": {
+     "times": 22,
+     "first day": 11
+    },
+    "insistou": {
+     "times": 45,
+     "first day": 9
+    },
+    "menteu": {
+     "times": 2,
+     "first day": 34
+    },
+    "mintou": {
+     "times": 7,
+     "first day": 5
+    },
+    "peder": {
+     "times": 12,
+     "first day": 3
+    },
+    "pedí": {
+     "times": 6,
+     "first day": 40
+    },
+    "repeteu": {
+     "times": 8,
+     "first day": 18
+    },
+    "repitou": {
+     "times": 6,
+     "first day": 23
+    },
+    "saiur": {
+     "times": 2,
+     "first day": 11
+    },
+    "siu": {
+     "times": 84,
+     "first day": 4
+    }
+   }
+  },
+  "1315": {
+   "record": "order-of-life/raw/whole_1315.json.gz",
+   "words": 236337,
+   "forms": {
+    "descobreu": {
+     "times": 77,
+     "first day": 10
+    },
+    "descobria": {
+     "times": 33,
+     "first day": 8
+    },
+    "insisteu": {
+     "times": 7,
+     "first day": 13
+    },
+    "insistou": {
+     "times": 15,
+     "first day": 12
+    },
+    "jáu": {
+     "times": 9,
+     "first day": 3
+    },
+    "mintou": {
+     "times": 90,
+     "first day": 19
+    },
+    "olhosu": {
+     "times": 2,
+     "first day": 12
+    },
+    "peder": {
+     "times": 15,
+     "first day": 18
+    },
+    "pedia": {
+     "times": 6,
+     "first day": 20
+    },
+    "pedí": {
+     "times": 3,
+     "first day": 22
+    },
+    "siu": {
+     "times": 36,
+     "first day": 19
+    },
+    "umei": {
+     "times": 1,
+     "first day": 19
+    }
+   }
+  },
+  "1317": {
+   "record": "order-of-life/raw/whole_1317.json.gz",
+   "words": 234254,
+   "forms": {
+    "descubrar": {
+     "times": 21,
+     "first day": 8
+    },
+    "descubrou": {
+     "times": 216,
+     "first day": 9
+    },
+    "peder": {
+     "times": 5,
+     "first day": 12
+    },
+    "pedia": {
+     "times": 1,
+     "first day": 39
+    },
+    "siu": {
+     "times": 19,
+     "first day": 8
+    },
+    "umou": {
+     "times": 11,
+     "first day": 6
+    }
+   }
+  },
+  "1319": {
+   "record": "order-of-life/raw/whole_1319.json.gz",
+   "words": 284568,
+   "forms": {
+    "agradeciu": {
+     "times": 10,
+     "first day": 4
+    },
+    "baixeiu": {
+     "times": 11,
+     "first day": 26
+    },
+    "cabeçau": {
+     "times": 5,
+     "first day": 15
+    },
+    "demaisu": {
+     "times": 26,
+     "first day": 8
+    },
+    "descobrer": {
+     "times": 328,
+     "first day": 11
+    },
+    "espelhou": {
+     "times": 4,
+     "first day": 19
+    },
+    "fuiu": {
+     "times": 57,
+     "first day": 30
+    },
+    "gostee": {
+     "times": 8,
+     "first day": 11
+    },
+    "gosteer": {
+     "times": 3,
+     "first day": 7
+    },
+    "insisteu": {
+     "times": 3,
+     "first day": 32
+    },
+    "insistou": {
+     "times": 34,
+     "first day": 12
+    },
+    "menteu": {
+     "times": 33,
+     "first day": 32
+    },
+    "peder": {
+     "times": 9,
+     "first day": 28
+    },
+    "sabiu": {
+     "times": 8,
+     "first day": 4
+    }
+   }
+  },
+  "1321": {
+   "record": "order-of-life/raw/whole_1321.json.gz",
+   "words": 287060,
+   "forms": {
+    "avisiu": {
+     "times": 2,
+     "first day": 24
+    },
+    "começei": {
+     "times": 9,
+     "first day": 37
+    },
+    "descobrer": {
+     "times": 682,
+     "first day": 3
+    },
+    "fecheiu": {
+     "times": 69,
+     "first day": 32
+    },
+    "históriau": {
+     "times": 17,
+     "first day": 4
+    },
+    "insistou": {
+     "times": 3,
+     "first day": 40
+    },
+    "inventiu": {
+     "times": 5,
+     "first day": 3
+    },
+    "pedia": {
+     "times": 5,
+     "first day": 37
+    },
+    "repitou": {
+     "times": 9,
+     "first day": 32
+    },
+    "rí": {
+     "times": 3,
+     "first day": 40
+    },
+    "sabeu": {
+     "times": 18,
+     "first day": 2
+    },
+    "sabiu": {
+     "times": 23,
+     "first day": 4
+    },
+    "siu": {
+     "times": 10,
+     "first day": 4
+    }
+   }
+  },
+  "1323": {
+   "record": "order-of-life/raw/whole_1323.json.gz",
+   "words": 258891,
+   "forms": {
+    "arregaleiu": {
+     "times": 5,
+     "first day": 32
+    },
+    "baixeiu": {
+     "times": 3,
+     "first day": 24
+    },
+    "descobrer": {
+     "times": 167,
+     "first day": 15
+    },
+    "insisteu": {
+     "times": 10,
+     "first day": 10
+    },
+    "insistou": {
+     "times": 14,
+     "first day": 7
+    },
+    "jár": {
+     "times": 2,
+     "first day": 4
+    },
+    "menteu": {
+     "times": 23,
+     "first day": 19
+    },
+    "mintou": {
+     "times": 13,
+     "first day": 25
+    },
+    "peder": {
+     "times": 2,
+     "first day": 24
+    },
+    "pedia": {
+     "times": 10,
+     "first day": 19
+    },
+    "pedí": {
+     "times": 4,
+     "first day": 24
+    },
+    "repeteu": {
+     "times": 2,
+     "first day": 34
+    }
+   }
+  },
+  "1325": {
+   "record": "order-of-life/raw/whole_1325.json.gz",
+   "words": 260275,
+   "forms": {
+    "arregaleiu": {
+     "times": 12,
+     "first day": 28
+    },
+    "avis": {
+     "times": 19,
+     "first day": 40
+    },
+    "espelhou": {
+     "times": 3,
+     "first day": 16
+    },
+    "faleiu": {
+     "times": 1,
+     "first day": 38
+    },
+    "fecheiu": {
+     "times": 5,
+     "first day": 21
+    },
+    "fuiu": {
+     "times": 4,
+     "first day": 21
+    },
+    "históriau": {
+     "times": 20,
+     "first day": 9
+    },
+    "menteu": {
+     "times": 110,
+     "first day": 10
+    },
+    "peder": {
+     "times": 23,
+     "first day": 3
+    },
+    "pedia": {
+     "times": 3,
+     "first day": 32
+    },
+    "riar": {
+     "times": 2,
+     "first day": 2
+    },
+    "sabir": {
+     "times": 23,
+     "first day": 17
+    },
+    "sabiu": {
+     "times": 176,
+     "first day": 5
+    },
+    "siu": {
+     "times": 82,
+     "first day": 5
+    }
+   }
+  },
+  "1327": {
+   "record": "order-of-life/raw/whole_1327.json.gz",
+   "words": 267293,
+   "forms": {
+    "chegei": {
+     "times": 31,
+     "first day": 2
+    },
+    "começei": {
+     "times": 6,
+     "first day": 28
+    },
+    "contau": {
+     "times": 864,
+     "first day": 10
+    },
+    "contu": {
+     "times": 1991,
+     "first day": 19
+    },
+    "descobrer": {
+     "times": 456,
+     "first day": 15
+    },
+    "descobria": {
+     "times": 22,
+     "first day": 14
+    },
+    "espelhou": {
+     "times": 15,
+     "first day": 16
+    },
+    "fuiu": {
+     "times": 18,
+     "first day": 26
+    },
+    "insisteu": {
+     "times": 61,
+     "first day": 4
+    },
+    "insistou": {
+     "times": 7,
+     "first day": 27
+    },
+    "menteu": {
+     "times": 7,
+     "first day": 11
+    },
+    "mintei": {
+     "times": 2,
+     "first day": 31
+    },
+    "mintou": {
+     "times": 41,
+     "first day": 26
+    },
+    "peder": {
+     "times": 30,
+     "first day": 29
+    },
+    "perguntau": {
+     "times": 35,
+     "first day": 2
+    },
+    "repeteu": {
+     "times": 7,
+     "first day": 14
+    },
+    "vergonho": {
+     "times": 1,
+     "first day": 7
+    }
+   }
+  },
+  "1329": {
+   "record": "order-of-life/raw/whole_1329.json.gz",
+   "words": 257849,
+   "forms": {
+    "ajudar": {
+     "times": 5,
+     "first day": 4
+    },
+    "cheguou": {
+     "times": 6,
+     "first day": 9
+    },
+    "descobrer": {
+     "times": 52,
+     "first day": 7
+    },
+    "descobria": {
+     "times": 21,
+     "first day": 7
+    },
+    "faleiu": {
+     "times": 3,
+     "first day": 25
+    },
+    "insistou": {
+     "times": 75,
+     "first day": 14
+    },
+    "peder": {
+     "times": 26,
+     "first day": 8
+    },
+    "pergunteiu": {
+     "times": 11,
+     "first day": 3
+    },
+    "repeteu": {
+     "times": 3,
+     "first day": 4
+    },
+    "sabeu": {
+     "times": 4,
+     "first day": 1
+    },
+    "sabir": {
+     "times": 26,
+     "first day": 8
+    },
+    "seiu": {
+     "times": 7,
+     "first day": 7
+    },
+    "siu": {
+     "times": 16,
+     "first day": 12
+    },
+    "terminau": {
+     "times": 38,
+     "first day": 1
+    }
+   }
+  },
+  "1331": {
+   "record": "order-of-life/raw/whole_1331.json.gz",
+   "words": 257623,
+   "forms": {
+    "agradeciu": {
+     "times": 2,
+     "first day": 2
+    },
+    "baixeiu": {
+     "times": 2,
+     "first day": 41
+    },
+    "cabeçau": {
+     "times": 34,
+     "first day": 9
+    },
+    "começei": {
+     "times": 6,
+     "first day": 36
+    },
+    "descobrer": {
+     "times": 71,
+     "first day": 8
+    },
+    "históriau": {
+     "times": 98,
+     "first day": 9
+    },
+    "insisteu": {
+     "times": 3,
+     "first day": 9
+    },
+    "insistou": {
+     "times": 3,
+     "first day": 32
+    },
+    "olhosu": {
+     "times": 4,
+     "first day": 40
+    },
+    "peder": {
+     "times": 41,
+     "first day": 18
+    },
+    "pedí": {
+     "times": 11,
+     "first day": 16
+    },
+    "ria": {
+     "times": 1,
+     "first day": 28
+    },
+    "riar": {
+     "times": 4,
+     "first day": 40
+    },
+    "riur": {
+     "times": 15,
+     "first day": 11
+    },
+    "siu": {
+     "times": 253,
+     "first day": 9
+    },
+    "vergonho": {
+     "times": 2,
+     "first day": 3
+    }
+   }
+  },
+  "1333": {
+   "record": "order-of-life/raw/whole_1333.json.gz",
+   "words": 285386,
+   "forms": {
+    "avisiu": {
+     "times": 14,
+     "first day": 11
+    },
+    "carau": {
+     "times": 22,
+     "first day": 10
+    },
+    "começei": {
+     "times": 9,
+     "first day": 6
+    },
+    "menteu": {
+     "times": 9,
+     "first day": 5
+    },
+    "sabeu": {
+     "times": 1,
+     "first day": 3
+    },
+    "sabir": {
+     "times": 8,
+     "first day": 14
+    },
+    "siu": {
+     "times": 327,
+     "first day": 7
+    },
+    "tudou": {
+     "times": 1,
+     "first day": 3
+    }
+   }
+  },
+  "1335": {
+   "record": "order-of-life/raw/whole_1335.json.gz",
+   "words": 281020,
+   "forms": {
+    "descobrer": {
+     "times": 214,
+     "first day": 29
+    },
+    "peder": {
+     "times": 1,
+     "first day": 40
+    },
+    "sabiar": {
+     "times": 1,
+     "first day": 23
+    },
+    "sabir": {
+     "times": 71,
+     "first day": 7
+    },
+    "sabiu": {
+     "times": 9,
+     "first day": 1
+    },
+    "siu": {
+     "times": 179,
+     "first day": 15
+    }
+   }
+  },
+  "1337": {
+   "record": "order-of-life/raw/whole_1337.json.gz",
+   "words": 259249,
+   "forms": {
+    "aviseiu": {
+     "times": 4,
+     "first day": 38
+    },
+    "descobrer": {
+     "times": 31,
+     "first day": 15
+    },
+    "mintou": {
+     "times": 2,
+     "first day": 32
+    },
+    "peder": {
+     "times": 19,
+     "first day": 17
+    },
+    "siu": {
+     "times": 155,
+     "first day": 5
+    }
+   }
+  },
+  "1339": {
+   "record": "order-of-life/raw/whole_1339.json.gz",
+   "words": 267005,
+   "forms": {
+    "agradecir": {
+     "times": 2,
+     "first day": 6
+    },
+    "chegau": {
+     "times": 1,
+     "first day": 25
+    },
+    "coisou": {
+     "times": 5,
+     "first day": 7
+    },
+    "começau": {
+     "times": 9,
+     "first day": 24
+    },
+    "descobrer": {
+     "times": 309,
+     "first day": 17
+    },
+    "descobria": {
+     "times": 6,
+     "first day": 5
+    },
+    "insisteu": {
+     "times": 14,
+     "first day": 16
+    },
+    "menteu": {
+     "times": 27,
+     "first day": 16
+    },
+    "riar": {
+     "times": 7,
+     "first day": 33
+    },
+    "sabeu": {
+     "times": 1,
+     "first day": 3
+    },
+    "sabiau": {
+     "times": 2,
+     "first day": 25
+    }
+   }
+  },
+  "1341": {
+   "record": "order-of-life/raw/whole_1341.json.gz",
+   "words": 276862,
+   "forms": {
+    "agradeciu": {
+     "times": 1,
+     "first day": 3
+    },
+    "avisiu": {
+     "times": 51,
+     "first day": 33
+    },
+    "começei": {
+     "times": 8,
+     "first day": 38
+    },
+    "demaisu": {
+     "times": 2,
+     "first day": 12
+    },
+    "descobrer": {
+     "times": 148,
+     "first day": 8
+    },
+    "descobreu": {
+     "times": 27,
+     "first day": 5
+    },
+    "descobria": {
+     "times": 4,
+     "first day": 18
+    },
+    "espelhou": {
+     "times": 8,
+     "first day": 13
+    },
+    "fuiu": {
+     "times": 26,
+     "first day": 31
+    },
+    "insisteu": {
+     "times": 26,
+     "first day": 17
+    },
+    "menteu": {
+     "times": 27,
+     "first day": 16
+    },
+    "olhosu": {
+     "times": 6,
+     "first day": 13
+    },
+    "peder": {
+     "times": 9,
+     "first day": 9
+    },
+    "pedia": {
+     "times": 1,
+     "first day": 21
+    },
+    "riou": {
+     "times": 23,
+     "first day": 4
+    },
+    "sabir": {
+     "times": 2,
+     "first day": 12
+    },
+    "siu": {
+     "times": 13,
+     "first day": 20
+    },
+    "tudou": {
+     "times": 29,
+     "first day": 8
+    }
+   }
+  },
+  "1343": {
+   "record": "order-of-life/raw/whole_1343.json.gz",
+   "words": 286952,
+   "forms": {
+    "agradeciu": {
+     "times": 24,
+     "first day": 5
+    },
+    "ajudou": {
+     "times": 3,
+     "first day": 2
+    },
+    "chegor": {
+     "times": 115,
+     "first day": 5
+    },
+    "começei": {
+     "times": 5,
+     "first day": 31
+    },
+    "contiu": {
+     "times": 17,
+     "first day": 4
+    },
+    "gostor": {
+     "times": 11,
+     "first day": 4
+    },
+    "menteu": {
+     "times": 23,
+     "first day": 6
+    },
+    "peder": {
+     "times": 2,
+     "first day": 37
+    },
+    "pedia": {
+     "times": 5,
+     "first day": 17
+    },
+    "sabiar": {
+     "times": 2,
+     "first day": 40
+    },
+    "sabir": {
+     "times": 16,
+     "first day": 5
+    },
+    "siu": {
+     "times": 178,
+     "first day": 4
+    }
+   }
+  },
+  "1345": {
+   "record": "order-of-life/raw/whole_1345.json.gz",
+   "words": 237407,
+   "forms": {
+    "agradeciu": {
+     "times": 68,
+     "first day": 11
+    },
+    "ajudou": {
+     "times": 1,
+     "first day": 11
+    },
+    "avisu": {
+     "times": 2,
+     "first day": 32
+    },
+    "baixeiu": {
+     "times": 47,
+     "first day": 13
+    },
+    "bocejeiu": {
+     "times": 36,
+     "first day": 32
+    },
+    "cabeçau": {
+     "times": 37,
+     "first day": 25
+    },
+    "começau": {
+     "times": 1,
+     "first day": 7
+    },
+    "descobrer": {
+     "times": 600,
+     "first day": 8
+    },
+    "descubru": {
+     "times": 7,
+     "first day": 40
+    },
+    "insistou": {
+     "times": 3,
+     "first day": 5
+    },
+    "mintei": {
+     "times": 4,
+     "first day": 27
+    },
+    "olhosu": {
+     "times": 2,
+     "first day": 39
+    },
+    "quebrau": {
+     "times": 1,
+     "first day": 7
+    },
+    "re": {
+     "times": 1,
+     "first day": 12
+    },
+    "reclamau": {
+     "times": 3,
+     "first day": 6
+    },
+    "sabeu": {
+     "times": 4,
+     "first day": 6
+    },
+    "siu": {
+     "times": 14,
+     "first day": 4
+    },
+    "terminau": {
+     "times": 1,
+     "first day": 7
+    },
+    "vergonho": {
+     "times": 2,
+     "first day": 7
+    },
+    "voltau": {
+     "times": 1,
+     "first day": 7
+    }
+   }
+  },
+  "1347": {
+   "record": "order-of-life/raw/whole_1347.json.gz",
+   "words": 233459,
+   "forms": {
+    "arregaleiu": {
+     "times": 24,
+     "first day": 32
+    },
+    "baixeiu": {
+     "times": 9,
+     "first day": 32
+    },
+    "bocejeiu": {
+     "times": 5,
+     "first day": 40
+    },
+    "cabeçau": {
+     "times": 6,
+     "first day": 38
+    },
+    "carau": {
+     "times": 8,
+     "first day": 38
+    },
+    "descobrer": {
+     "times": 105,
+     "first day": 5
+    },
+    "duvidau": {
+     "times": 59,
+     "first day": 5
+    },
+    "menteu": {
+     "times": 7,
+     "first day": 9
+    },
+    "siu": {
+     "times": 8,
+     "first day": 32
+    }
+   }
+  },
+  "1349": {
+   "record": "order-of-life/raw/whole_1349.json.gz",
+   "words": 275950,
+   "forms": {
+    "agradeçu": {
+     "times": 28,
+     "first day": 2
+    },
+    "avisu": {
+     "times": 104,
+     "first day": 32
+    },
+    "coisou": {
+     "times": 9,
+     "first day": 8
+    },
+    "descobrer": {
+     "times": 176,
+     "first day": 28
+    },
+    "descobreu": {
+     "times": 3,
+     "first day": 4
+    },
+    "insisteu": {
+     "times": 17,
+     "first day": 23
+    },
+    "insistou": {
+     "times": 9,
+     "first day": 6
+    },
+    "menteu": {
+     "times": 73,
+     "first day": 16
+    },
+    "mintou": {
+     "times": 49,
+     "first day": 8
+    },
+    "peder": {
+     "times": 1,
+     "first day": 29
+    },
+    "pedí": {
+     "times": 1,
+     "first day": 24
+    },
+    "rí": {
+     "times": 3,
+     "first day": 10
+    },
+    "sabeu": {
+     "times": 52,
+     "first day": 3
+    },
+    "sabir": {
+     "times": 21,
+     "first day": 3
+    },
+    "seiu": {
+     "times": 1,
+     "first day": 3
+    }
+   }
+  },
+  "1351": {
+   "record": "order-of-life/raw/whole_1351.json.gz",
+   "words": 257806,
+   "forms": {
+    "arregaleiu": {
+     "times": 4,
+     "first day": 40
+    },
+    "coisou": {
+     "times": 2,
+     "first day": 8
+    },
+    "culpo": {
+     "times": 1,
+     "first day": 8
+    },
+    "descobrer": {
+     "times": 456,
+     "first day": 8
+    },
+    "insistou": {
+     "times": 2,
+     "first day": 9
+    },
+    "menteu": {
+     "times": 4,
+     "first day": 11
+    },
+    "mintei": {
+     "times": 18,
+     "first day": 22
+    },
+    "mintiu": {
+     "times": 2,
+     "first day": 10
+    },
+    "mintou": {
+     "times": 3,
+     "first day": 9
+    },
+    "recusau": {
+     "times": 1,
+     "first day": 3
+    },
+    "recuseiu": {
+     "times": 8,
+     "first day": 4
+    },
+    "siu": {
+     "times": 455,
+     "first day": 9
+    }
+   }
+  }
+ },
+ "forms": {
+  "descobrer": {
+   "times": 18553,
+   "lives": 59,
+   "first": {
+    "day": 2,
+    "life": "1247",
+    "sentence": "eu estou com medo de você descobrer tudo"
+   }
+  },
+  "siu": {
+   "times": 5740,
+   "lives": 56,
+   "first": {
+    "day": 4,
+    "life": "1209",
+    "sentence": "eu imaginei que ela mentiu e aí o teste siu cala"
+   }
+  },
+  "peder": {
+   "times": 828,
+   "lives": 53,
+   "first": {
+    "day": 3,
+    "life": "1313",
+    "sentence": "eu estou com medo de a publicação peder ajuda"
+   }
+  },
+  "menteu": {
+   "times": 1786,
+   "lives": 44,
+   "first": {
+    "day": 4,
+    "life": "1221",
+    "sentence": "eu imaginei que o teste menteu e aí o código gostou"
+   }
+  },
+  "começei": {
+   "times": 286,
+   "lives": 35,
+   "first": {
+    "day": 6,
+    "life": "1333",
+    "sentence": "eu imaginei que o código terminou e aí eu começei e aí eu terminei"
+   }
+  },
+  "insisteu": {
+   "times": 379,
+   "lives": 30,
+   "first": {
+    "day": 3,
+    "life": "1225",
+    "sentence": "eu imaginei que o banco insisteu e aí a pesquisa já sabiu"
+   }
+  },
+  "insistou": {
+   "times": 779,
+   "lives": 29,
+   "first": {
+    "day": 4,
+    "life": "1195",
+    "sentence": "eu imaginei que a pesquisa insistou e aí a revisão se calou"
+   }
+  },
+  "mintou": {
+   "times": 745,
+   "lives": 27,
+   "first": {
+    "day": 4,
+    "life": "1305",
+    "sentence": "eu imaginei que o correio mintou e aí o teste se calou"
+   }
+  },
+  "fuiu": {
+   "times": 454,
+   "lives": 24,
+   "first": {
+    "day": 10,
+    "life": "1173",
+    "sentence": "eu imaginei que ela confuso e aí você fuiu ao espelho"
+   }
+  },
+  "pedí": {
+   "times": 100,
+   "lives": 24,
+   "first": {
+    "day": 14,
+    "life": "1171",
+    "sentence": "eu imaginei que o banco começou e aí eu pedí ajuda"
+   }
+  },
+  "pedia": {
+   "times": 136,
+   "lives": 23,
+   "first": {
+    "day": 14,
+    "life": "1309",
+    "sentence": "eu imaginei que a publicação pediu ajuda e aí eu pedia ajuda"
+   }
+  },
+  "agradeciu": {
+   "times": 1256,
+   "lives": 18,
+   "first": {
+    "day": 2,
+    "life": "1331",
+    "sentence": "você agradeciu agora"
+   }
+  },
+  "espelhou": {
+   "times": 501,
+   "lives": 18,
+   "first": {
+    "day": 4,
+    "life": "1171",
+    "sentence": "eu imaginei que o teste terminou e aí a publicação terminou e aí a publicação fui ao espelhou"
+   }
+  },
+  "descobria": {
+   "times": 953,
+   "lives": 17,
+   "first": {
+    "day": 3,
+    "life": "1205",
+    "sentence": "eu vou te contar que você descobria tudo e aí eu contei e aí você descobria tudo"
+   }
+  },
+  "arregaleiu": {
+   "times": 244,
+   "lives": 16,
+   "first": {
+    "day": 5,
+    "life": "1231",
+    "sentence": "eu imaginei que o correio contou e aí você riu e aí você arregaleiu os olhos"
+   }
+  },
+  "sabir": {
+   "times": 362,
+   "lives": 15,
+   "first": {
+    "day": 3,
+    "life": "1349",
+    "sentence": "eu estou com medo de você já sabir"
+   }
+  },
+  "fecheiu": {
+   "times": 273,
+   "lives": 15,
+   "first": {
+    "day": 5,
+    "life": "1177",
+    "sentence": "eu imaginei que ela contou e aí você fecheiu a cara"
+   }
+  },
+  "avisiu": {
+   "times": 465,
+   "lives": 14,
+   "first": {
+    "day": 9,
+    "life": "1211",
+    "sentence": "eu imaginei que o código avisiu e aí começou e aí a publicação terminou"
+   }
+  },
+  "baixeiu": {
+   "times": 216,
+   "lives": 14,
+   "first": {
+    "day": 8,
+    "life": "1213",
+    "sentence": "eu sonhei que o espelho baixeiu a cabeça agora e aí você aceitou e aí a publicação voltou"
+   }
+  },
+  "cabeçau": {
+   "times": 160,
+   "lives": 14,
+   "first": {
+    "day": 7,
+    "life": "1167",
+    "sentence": "eu imaginei que ela contou e aí você baixei a cabeçau"
+   }
+  },
+  "sabiu": {
+   "times": 685,
+   "lives": 13,
+   "first": {
+    "day": 1,
+    "life": "1335",
+    "sentence": "eu estou espantado porque você já sabiu"
+   }
+  },
+  "olhosu": {
+   "times": 408,
+   "lives": 12,
+   "first": {
+    "day": 6,
+    "life": "1171",
+    "sentence": "eu imaginei que o banco quebrou e aí o código arregalei os olhosu"
+   }
+  },
+  "sabeu": {
+   "times": 164,
+   "lives": 12,
+   "first": {
+    "day": 1,
+    "life": "1329",
+    "sentence": "você ainda não já sabeu"
+   }
+  },
+  "vergonho": {
+   "times": 20,
+   "lives": 12,
+   "first": {
+    "day": 2,
+    "life": "1163",
+    "sentence": "eu estou vergonho porque você já sabeu"
+   }
+  },
+  "descubrou": {
+   "times": 778,
+   "lives": 11,
+   "first": {
+    "day": 5,
+    "life": "1185",
+    "sentence": "eu imaginei que você chegou e aí eu contei e aí você descubrou tudo"
+   }
+  },
+  "descobreu": {
+   "times": 499,
+   "lives": 10,
+   "first": {
+    "day": 4,
+    "life": "1243",
+    "sentence": "eu te contei que o código voltou , mas você descobreu tudo"
+   }
+  },
+  "históriou": {
+   "times": 167,
+   "lives": 10,
+   "first": {
+    "day": 3,
+    "life": "1233",
+    "sentence": "eu imaginei que ela uma históriou e aí o teste calou"
+   }
+  },
+  "avisuei": {
+   "times": 162,
+   "lives": 10,
+   "first": {
+    "day": 8,
+    "life": "1251",
+    "sentence": "eu imaginei que ela contou e aí eu avisuei e aí você agradeciu"
+   }
+  },
+  "repeteu": {
+   "times": 123,
+   "lives": 10,
+   "first": {
+    "day": 4,
+    "life": "1329",
+    "sentence": "eu imaginei que ela repeteu e aí a pesquisa se calou"
+   }
+  },
+  "repitou": {
+   "times": 43,
+   "lives": 10,
+   "first": {
+    "day": 11,
+    "life": "1209",
+    "sentence": "eu imaginei que a publicação repitou e aí a revisão já sabia"
+   }
+  },
+  "coisou": {
+   "times": 52,
+   "lives": 9,
+   "first": {
+    "day": 1,
+    "life": "1177",
+    "sentence": "a pesquisa coisou"
+   }
+  },
+  "demaisu": {
+   "times": 145,
+   "lives": 8,
+   "first": {
+    "day": 4,
+    "life": "1161",
+    "sentence": "eu imaginei que a pesquisa demaisu e aí a cópia calou"
+   }
+  },
+  "carau": {
+   "times": 130,
+   "lives": 8,
+   "first": {
+    "day": 7,
+    "life": "1203",
+    "sentence": "eu imaginei que você aceitou e aí a revisão fechei a carau"
+   }
+  },
+  "históriau": {
+   "times": 281,
+   "lives": 7,
+   "first": {
+    "day": 4,
+    "life": "1225",
+    "sentence": "eu imaginei que o banco invento uma históriau e aí a pesquisa riu"
+   }
+  },
+  "sorreu": {
+   "times": 146,
+   "lives": 7,
+   "first": {
+    "day": 8,
+    "life": "1255",
+    "sentence": "eu imaginei que ela contou e aí você sorreu"
+   }
+  },
+  "aviseiu": {
+   "times": 107,
+   "lives": 7,
+   "first": {
+    "day": 23,
+    "life": "1167",
+    "sentence": "eu imaginei que o código aviseiu e aí a publicação agradeceu"
+   }
+  },
+  "sabiar": {
+   "times": 102,
+   "lives": 7,
+   "first": {
+    "day": 3,
+    "life": "1191",
+    "sentence": "eu tive medo de você já sabiar"
+   }
+  },
+  "contuei": {
+   "times": 592,
+   "lives": 6,
+   "first": {
+    "day": 4,
+    "life": "1169",
+    "sentence": "eu imaginei que você chegou e aí eu contuei e aí você descobriu tudo"
+   }
+  },
+  "chegor": {
+   "times": 252,
+   "lives": 6,
+   "first": {
+    "day": 2,
+    "life": "1187",
+    "sentence": "eu torci para você chegor"
+   }
+  },
+  "bocejeiu": {
+   "times": 136,
+   "lives": 6,
+   "first": {
+    "day": 13,
+    "life": "1237",
+    "sentence": "eu imaginei que você riu e aí bocejeiu"
+   }
+  },
+  "jár": {
+   "times": 91,
+   "lives": 6,
+   "first": {
+    "day": 3,
+    "life": "1171",
+    "sentence": "eu estou com medo de você jár"
+   }
+  },
+  "gostor": {
+   "times": 67,
+   "lives": 5,
+   "first": {
+    "day": 2,
+    "life": "1187",
+    "sentence": "eu torci para você gostor"
+   }
+  },
+  "ajudar": {
+   "times": 38,
+   "lives": 5,
+   "first": {
+    "day": 3,
+    "life": "1207",
+    "sentence": "eu torci para a revisão pediu ajudar"
+   }
+  },
+  "jáu": {
+   "times": 31,
+   "lives": 5,
+   "first": {
+    "day": 3,
+    "life": "1191",
+    "sentence": "você jáu"
+   }
+  },
+  "mintei": {
+   "times": 31,
+   "lives": 5,
+   "first": {
+    "day": 14,
+    "life": "1249",
+    "sentence": "eu imaginei que o banco menteu e aí eu mintei"
+   }
+  },
+  "começau": {
+   "times": 29,
+   "lives": 5,
+   "first": {
+    "day": 4,
+    "life": "1161",
+    "sentence": "eu vou te contar que a revisão começau"
+   }
+  },
+  "rí": {
+   "times": 19,
+   "lives": 5,
+   "first": {
+    "day": 10,
+    "life": "1349",
+    "sentence": "eu imaginei que ela riu e aí eu rí"
+   }
+  },
+  "conteiu": {
+   "times": 185,
+   "lives": 4,
+   "first": {
+    "day": 2,
+    "life": "1193",
+    "sentence": "ela conteiu , por isso eu estou feliz"
+   }
+  },
+  "cheguou": {
+   "times": 172,
+   "lives": 4,
+   "first": {
+    "day": 1,
+    "life": "1221",
+    "sentence": "eu vou te contar que você cheguou e depois o correio pediu ajuda"
+   }
+  },
+  "tudou": {
+   "times": 142,
+   "lives": 4,
+   "first": {
+    "day": 3,
+    "life": "1333",
+    "sentence": "olha , você descobre tudou"
+   }
+  },
+  "acordeiu": {
+   "times": 125,
+   "lives": 4,
+   "first": {
+    "day": 6,
+    "life": "1167",
+    "sentence": "eu imaginei que ela contou e aí você acordeiu"
+   }
+  },
+  "seiu": {
+   "times": 80,
+   "lives": 4,
+   "first": {
+    "day": 3,
+    "life": "1349",
+    "sentence": "eu estou cansado porque você já seiu"
+   }
+  },
+  "pergunteiu": {
+   "times": 37,
+   "lives": 4,
+   "first": {
+    "day": 3,
+    "life": "1329",
+    "sentence": "eu imaginei que você saiu e aí pergunteiu"
+   }
+  },
+  "terminor": {
+   "times": 37,
+   "lives": 4,
+   "first": {
+    "day": 2,
+    "life": "1187",
+    "sentence": "eu torci para a revisão terminor"
+   }
+  },
+  "riar": {
+   "times": 17,
+   "lives": 4,
+   "first": {
+    "day": 2,
+    "life": "1325",
+    "sentence": "eu estou torcendo para você riar"
+   }
+  },
+  "faleiu": {
+   "times": 13,
+   "lives": 4,
+   "first": {
+    "day": 25,
+    "life": "1329",
+    "sentence": "eu imaginei que a pesquisa faleiu demais e aí ela se calou"
+   }
+  },
+  "re": {
+   "times": 12,
+   "lives": 4,
+   "first": {
+    "day": 12,
+    "life": "1345",
+    "sentence": "e se você re"
+   }
+  },
+  "contu": {
+   "times": 2014,
+   "lives": 3,
+   "first": {
+    "day": 3,
+    "life": "1219",
+    "sentence": "ela contu agora"
+   }
+  },
+  "contau": {
+   "times": 1452,
+   "lives": 3,
+   "first": {
+    "day": 7,
+    "life": "1189",
+    "sentence": "eu te avisei que ela contau , mas você já sabia"
+   }
+  },
+  "descubrar": {
+   "times": 423,
+   "lives": 3,
+   "first": {
+    "day": 8,
+    "life": "1317",
+    "sentence": "eu estou com medo de você descubrar tudo"
+   }
+  },
+  "avisu": {
+   "times": 109,
+   "lives": 3,
+   "first": {
+    "day": 11,
+    "life": "1245",
+    "sentence": "eu imaginei que o código avisu e aí o teste agradeceu"
+   }
+  },
+  "sabiau": {
+   "times": 95,
+   "lives": 3,
+   "first": {
+    "day": 3,
+    "life": "1213",
+    "sentence": "eu te contei que a pesquisa pediu ajuda , mas você já sabiau"
+   }
+  },
+  "suspireiu": {
+   "times": 71,
+   "lives": 3,
+   "first": {
+    "day": 9,
+    "life": "1171",
+    "sentence": "eu imaginei que ela contou e aí você suspireiu"
+   }
+  },
+  "cheguar": {
+   "times": 69,
+   "lives": 3,
+   "first": {
+    "day": 2,
+    "life": "1249",
+    "sentence": "eu estou torcendo para você cheguar"
+   }
+  },
+  "reclamor": {
+   "times": 62,
+   "lives": 3,
+   "first": {
+    "day": 5,
+    "life": "1163",
+    "sentence": "eu estou com medo de você reclamor"
+   }
+  },
+  "reclamau": {
+   "times": 42,
+   "lives": 3,
+   "first": {
+    "day": 6,
+    "life": "1171",
+    "sentence": "eu imaginei que você perguntou e reclamau"
+   }
+  },
+  "terminau": {
+   "times": 40,
+   "lives": 3,
+   "first": {
+    "day": 1,
+    "life": "1329",
+    "sentence": "o teste ainda não terminau"
+   }
+  },
+  "inventiu": {
+   "times": 39,
+   "lives": 3,
+   "first": {
+    "day": 3,
+    "life": "1321",
+    "sentence": "eu imaginei que o código inventiu e aí a publicação riu"
+   }
+  },
+  "mentia": {
+   "times": 18,
+   "lives": 3,
+   "first": {
+    "day": 9,
+    "life": "1241",
+    "sentence": "eu imaginei que o correio mentia e aí ela siu cala"
+   }
+  },
+  "terminuei": {
+   "times": 16,
+   "lives": 3,
+   "first": {
+    "day": 9,
+    "life": "1165",
+    "sentence": "eu imaginei que o correio voltou e aí eu terminuei e aí você perguntou"
+   }
+  },
+  "começor": {
+   "times": 9,
+   "lives": 3,
+   "first": {
+    "day": 5,
+    "life": "1163",
+    "sentence": "eu estou com medo de o código começor"
+   }
+  },
+  "saiur": {
+   "times": 9,
+   "lives": 3,
+   "first": {
+    "day": 3,
+    "life": "1193",
+    "sentence": "eu tive medo de você saiur"
+   }
+  },
+  "ajudou": {
+   "times": 7,
+   "lives": 3,
+   "first": {
+    "day": 1,
+    "life": "1231",
+    "sentence": "o código pede ajudou"
+   }
+  },
+  "sae": {
+   "times": 6,
+   "lives": 3,
+   "first": {
+    "day": 2,
+    "life": "1163",
+    "sentence": "eu aposto que você sae"
+   }
+  },
+  "recusau": {
+   "times": 3,
+   "lives": 3,
+   "first": {
+    "day": 3,
+    "life": "1231",
+    "sentence": "olha , você recusau"
+   }
+  },
+  "gostau": {
+   "times": 199,
+   "lives": 2,
+   "first": {
+    "day": 6,
+    "life": "1171",
+    "sentence": "eu imaginei que você saiu e gostau"
+   }
+  },
+  "repitiu": {
+   "times": 137,
+   "lives": 2,
+   "first": {
+    "day": 32,
+    "life": "1311",
+    "sentence": "eu imaginei que a revisão repitiu e aí o código se calou"
+   }
+  },
+  "tudor": {
+   "times": 117,
+   "lives": 2,
+   "first": {
+    "day": 4,
+    "life": "1233",
+    "sentence": "eu estou com medo de você descobre tudor saber"
+   }
+  },
+  "chegau": {
+   "times": 87,
+   "lives": 2,
+   "first": {
+    "day": 6,
+    "life": "1171",
+    "sentence": "outro dia você saiu e chegau"
+   }
+  },
+  "duvidau": {
+   "times": 61,
+   "lives": 2,
+   "first": {
+    "day": 5,
+    "life": "1347",
+    "sentence": "eu imaginei que você duvidau e depois agradeceu"
+   }
+  },
+  "reu": {
+   "times": 33,
+   "lives": 2,
+   "first": {
+    "day": 4,
+    "life": "1209",
+    "sentence": "eu imaginei que você reu e aí reclamou"
+   }
+  },
+  "agradeçou": {
+   "times": 31,
+   "lives": 2,
+   "first": {
+    "day": 9,
+    "life": "1175",
+    "sentence": "foi a primeira vez que você agradeçou"
+   }
+  },
+  "agorau": {
+   "times": 24,
+   "lives": 2,
+   "first": {
+    "day": 6,
+    "life": "1167",
+    "sentence": "eu imaginei que ela contou e aí você baixei a cabeça agorau"
+   }
+  },
+  "riur": {
+   "times": 24,
+   "lives": 2,
+   "first": {
+    "day": 4,
+    "life": "1167",
+    "sentence": "eu torci para você riur"
+   }
+  },
+  "contiu": {
+   "times": 22,
+   "lives": 2,
+   "first": {
+    "day": 2,
+    "life": "1173",
+    "sentence": "olha , ela contiu"
+   }
+  },
+  "gosteer": {
+   "times": 16,
+   "lives": 2,
+   "first": {
+    "day": 5,
+    "life": "1201",
+    "sentence": "eu torci para você gosteer"
+   }
+  },
+  "perguntor": {
+   "times": 12,
+   "lives": 2,
+   "first": {
+    "day": 2,
+    "life": "1187",
+    "sentence": "eu torci para você perguntor"
+   }
+  },
+  "voltor": {
+   "times": 12,
+   "lives": 2,
+   "first": {
+    "day": 5,
+    "life": "1203",
+    "sentence": "eu estou torcendo para o código voltor"
+   }
+  },
+  "aceitau": {
+   "times": 8,
+   "lives": 2,
+   "first": {
+    "day": 1,
+    "life": "1219",
+    "sentence": "você ficou espantado quando o aceitau"
+   }
+  },
+  "gosteiu": {
+   "times": 8,
+   "lives": 2,
+   "first": {
+    "day": 2,
+    "life": "1239",
+    "sentence": "você gosteiu agora"
+   }
+  },
+  "quebror": {
+   "times": 6,
+   "lives": 2,
+   "first": {
+    "day": 4,
+    "life": "1187",
+    "sentence": "eu torci para o teste quebror"
+   }
+  },
+  "agradecia": {
+   "times": 5,
+   "lives": 2,
+   "first": {
+    "day": 15,
+    "life": "1191",
+    "sentence": "eu imaginei que o código agradeceu e aí eu agradecia"
+   }
+  },
+  "agradeçei": {
+   "times": 5,
+   "lives": 2,
+   "first": {
+    "day": 18,
+    "life": "1191",
+    "sentence": "eu imaginei que o código agradeceu e aí eu agradeçei"
+   }
+  },
+  "culpo": {
+   "times": 2,
+   "lives": 2,
+   "first": {
+    "day": 5,
+    "life": "1305",
+    "sentence": "eu estou com culpo porque você reclamou"
+   }
+  },
+  "chegueer": {
+   "times": 69,
+   "lives": 1,
+   "first": {
+    "day": 6,
+    "life": "1203",
+    "sentence": "eu estou torcendo para você chegueer"
+   }
+  },
+  "duvidor": {
+   "times": 45,
+   "lives": 1,
+   "first": {
+    "day": 3,
+    "life": "1163",
+    "sentence": "eu estou com medo de você duvidor"
+   }
+  },
+  "perguntau": {
+   "times": 35,
+   "lives": 1,
+   "first": {
+    "day": 2,
+    "life": "1327",
+    "sentence": "eu imaginei que você já sabia e aí perguntau"
+   }
+  },
+  "chegei": {
+   "times": 31,
+   "lives": 1,
+   "first": {
+    "day": 2,
+    "life": "1327",
+    "sentence": "eu imaginei que o correio chegou e aí eu chegei"
+   }
+  },
+  "agradeçu": {
+   "times": 28,
+   "lives": 1,
+   "first": {
+    "day": 2,
+    "life": "1349",
+    "sentence": "ontem você agradeçu"
+   }
+  },
+  "riou": {
+   "times": 23,
+   "lives": 1,
+   "first": {
+    "day": 4,
+    "life": "1341",
+    "sentence": "olha , você riou"
+   }
+  },
+  "pedeu": {
+   "times": 22,
+   "lives": 1,
+   "first": {
+    "day": 28,
+    "life": "1235",
+    "sentence": "a revisão ainda não pedeu ajuda"
+   }
+  },
+  "avis": {
+   "times": 19,
+   "lives": 1,
+   "first": {
+    "day": 40,
+    "life": "1325",
+    "sentence": "eu sonhei que você já sabia e aí eu avis e aí você reclamou"
+   }
+  },
+  "inventeiu": {
+   "times": 17,
+   "lives": 1,
+   "first": {
+    "day": 17,
+    "life": "1241",
+    "sentence": "eu imaginei que a revisão inventeiu uma história e aí a publicação se calou"
+   }
+  },
+  "aviseeu": {
+   "times": 14,
+   "lives": 1,
+   "first": {
+    "day": 36,
+    "life": "1233",
+    "sentence": "eu imaginei que ela aviseeu e aí a revisão agradeceu"
+   }
+  },
+  "sabiou": {
+   "times": 13,
+   "lives": 1,
+   "first": {
+    "day": 4,
+    "life": "1225",
+    "sentence": "eu te avisei que ela contou , mas você já sabiou"
+   }
+  },
+  "insistu": {
+   "times": 11,
+   "lives": 1,
+   "first": {
+    "day": 4,
+    "life": "1219",
+    "sentence": "eu imaginei que a cópia insistu e aí o teste se calou"
+   }
+  },
+  "umou": {
+   "times": 11,
+   "lives": 1,
+   "first": {
+    "day": 6,
+    "life": "1317",
+    "sentence": "eu imaginei que o correio umou e aí o teste riu"
+   }
+  },
+  "gostee": {
+   "times": 8,
+   "lives": 1,
+   "first": {
+    "day": 11,
+    "life": "1319",
+    "sentence": "e se você gostee"
+   }
+  },
+  "recuseiu": {
+   "times": 8,
+   "lives": 1,
+   "first": {
+    "day": 4,
+    "life": "1351",
+    "sentence": "eu imaginei que você recuseiu e depois perguntou"
+   }
+  },
+  "descubru": {
+   "times": 7,
+   "lives": 1,
+   "first": {
+    "day": 40,
+    "life": "1345",
+    "sentence": "eu imaginei que você voltou e aí descubru tudo"
+   }
+  },
+  "pergunteir": {
+   "times": 7,
+   "lives": 1,
+   "first": {
+    "day": 5,
+    "life": "1197",
+    "sentence": "eu torci para você pergunteir"
+   }
+  },
+  "repitei": {
+   "times": 7,
+   "lives": 1,
+   "first": {
+    "day": 36,
+    "life": "1189",
+    "sentence": "eu imaginei que ela repitiu e aí eu repitei"
+   }
+  },
+  "pediur": {
+   "times": 6,
+   "lives": 1,
+   "first": {
+    "day": 36,
+    "life": "1187",
+    "sentence": "eu tive medo de o correio pediur ajuda"
+   }
+  },
+  "riei": {
+   "times": 6,
+   "lives": 1,
+   "first": {
+    "day": 10,
+    "life": "1243",
+    "sentence": "eu imaginei que a revisão riu e aí eu riei"
+   }
+  },
+  "agradeçar": {
+   "times": 5,
+   "lives": 1,
+   "first": {
+    "day": 36,
+    "life": "1223",
+    "sentence": "eu estou torcendo para você agradeçar"
+   }
+  },
+  "pergunteeu": {
+   "times": 5,
+   "lives": 1,
+   "first": {
+    "day": 16,
+    "life": "1177",
+    "sentence": "ontem você pergunteeu"
+   }
+  },
+  "perguntour": {
+   "times": 5,
+   "lives": 1,
+   "first": {
+    "day": 3,
+    "life": "1171",
+    "sentence": "eu tive medo de você perguntour"
+   }
+  },
+  "começuei": {
+   "times": 4,
+   "lives": 1,
+   "first": {
+    "day": 6,
+    "life": "1197",
+    "sentence": "eu imaginei que você chegou e aí eu começuei e aí eu terminei"
+   }
+  },
+  "gostour": {
+   "times": 4,
+   "lives": 1,
+   "first": {
+    "day": 11,
+    "life": "1225",
+    "sentence": "eu estou torcendo para você gostour"
+   }
+  },
+  "mentí": {
+   "times": 4,
+   "lives": 1,
+   "first": {
+    "day": 12,
+    "life": "1217",
+    "sentence": "eu imaginei que a cópia mentiu e aí eu mentí"
+   }
+  },
+  "gostuei": {
+   "times": 3,
+   "lives": 1,
+   "first": {
+    "day": 20,
+    "life": "1175",
+    "sentence": "eu imaginei que o teste gostou e aí eu gostuei"
+   }
+  },
+  "si": {
+   "times": 3,
+   "lives": 1,
+   "first": {
+    "day": 31,
+    "life": "1255",
+    "sentence": "eu imaginei que o banco siu cala e aí eu si cala"
+   }
+  },
+  "achuei": {
+   "times": 2,
+   "lives": 1,
+   "first": {
+    "day": 36,
+    "life": "1239",
+    "sentence": "eu imaginei que eu começei e aí achuei uma coisa e aí eu terminei"
+   }
+  },
+  "agradecir": {
+   "times": 2,
+   "lives": 1,
+   "first": {
+    "day": 6,
+    "life": "1339",
+    "sentence": "eu torci para você agradecir"
+   }
+  },
+  "conteeu": {
+   "times": 2,
+   "lives": 1,
+   "first": {
+    "day": 14,
+    "life": "1193",
+    "sentence": "eu te avisei que ela conteeu , mas você não disse nada"
+   }
+  },
+  "fechor": {
+   "times": 2,
+   "lives": 1,
+   "first": {
+    "day": 35,
+    "life": "1203",
+    "sentence": "eu tive medo de o espelho fechor a cara"
+   }
+  },
+  "insistei": {
+   "times": 2,
+   "lives": 1,
+   "first": {
+    "day": 41,
+    "life": "1163",
+    "sentence": "eu imaginei que o código insistiu e aí eu insistei"
+   }
+  },
+  "mintiu": {
+   "times": 2,
+   "lives": 1,
+   "first": {
+    "day": 10,
+    "life": "1351",
+    "sentence": "eu imaginei que a cópia mintiu e aí o banco já sabia"
+   }
+  },
+  "saiou": {
+   "times": 2,
+   "lives": 1,
+   "first": {
+    "day": 11,
+    "life": "1169",
+    "sentence": "quando você saiou , você chega"
+   }
+  },
+  "aceiteiu": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 4,
+    "life": "1209",
+    "sentence": "você aceiteiu , mas o código não voltou"
+   }
+  },
+  "arregaleeu": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 9,
+    "life": "1255",
+    "sentence": "eu imaginei que ela contou e aí você arregaleeu os olhos"
+   }
+  },
+  "calau": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 3,
+    "life": "1197",
+    "sentence": "eu vou te contar que o banco calau e aí o correio perguntou"
+   }
+  },
+  "chegueiu": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 10,
+    "life": "1243",
+    "sentence": "um dia eu te disse que você chegueiu , mas era mentira e aí você já sabia"
+   }
+  },
+  "morei": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 38,
+    "life": "1217",
+    "sentence": "eu imaginei que a revisão veio morar aqui e aí eu morei"
+   }
+  },
+  "quebrau": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 7,
+    "life": "1345",
+    "sentence": "foi a primeira vez que a publicação quebrau"
+   }
+  },
+  "recusor": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 10,
+    "life": "1253",
+    "sentence": "eu estou com medo de você recusor"
+   }
+  },
+  "ria": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 28,
+    "life": "1331",
+    "sentence": "e se você ria"
+   }
+  },
+  "saia": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 22,
+    "life": "1181",
+    "sentence": "e se você saia"
+   }
+  },
+  "saíu": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 33,
+    "life": "1245",
+    "sentence": "outro dia você saíu"
+   }
+  },
+  "sorrí": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 5,
+    "life": "1207",
+    "sentence": "eu imaginei que eu sorrí e aí o espelho sorriu"
+   }
+  },
+  "umei": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 19,
+    "life": "1315",
+    "sentence": "eu imaginei que a publicação inventou uma história e aí eu umei história"
+   }
+  },
+  "voltau": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 7,
+    "life": "1345",
+    "sentence": "foi a primeira vez que a revisão voltau"
+   }
+  },
+  "volteiu": {
+   "times": 1,
+   "lives": 1,
+   "first": {
+    "day": 32,
+    "life": "1245",
+    "sentence": "outro dia o correio volteiu"
+   }
+  }
+ }
+}

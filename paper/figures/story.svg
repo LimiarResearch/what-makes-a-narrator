@@ -1,0 +1,64 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 300' role='img' aria-label='When the agent makes the move of its story'>
+<rect width='760' height='300' fill='#ffffff'/>
+<text x='34.0' y='14.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='start' font-weight='normal'>moves per 100 arrivals, in each minute</text>
+<text x='34.0' y='38.0' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#191919' text-anchor='start' font-weight='bold'>When A arrives, the helper that it chose</text>
+<line x1='34.0' y1='246.0' x2='372.0' y2='246.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='28.0' y='250.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>0</text>
+<line x1='34.0' y1='200.0' x2='372.0' y2='200.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='28.0' y='204.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>2</text>
+<line x1='34.0' y1='154.0' x2='372.0' y2='154.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='28.0' y='158.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>4</text>
+<line x1='34.0' y1='108.0' x2='372.0' y2='108.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='28.0' y='112.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>6</text>
+<line x1='34.0' y1='62.0' x2='372.0' y2='62.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='28.0' y='66.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>8</text>
+<line x1='146.7' y1='54' x2='146.7' y2='246' stroke='#191919' stroke-width='1' stroke-dasharray='3 3'/>
+<text x='34.0' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>−15</text>
+<text x='71.6' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>−10</text>
+<text x='109.1' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>−5</text>
+<text x='146.7' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>0</text>
+<text x='184.2' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+5</text>
+<text x='221.8' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+10</text>
+<text x='259.3' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+15</text>
+<text x='296.9' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+20</text>
+<text x='334.4' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+25</text>
+<text x='372.0' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+30</text>
+<text x='203.0' y='283.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>minutes from the arrival</text>
+<polyline points='34.0,246.0 41.5,233.9 49.0,242.1 56.5,246.0 64.0,242.3 71.6,238.7 79.1,231.6 86.6,242.5 94.1,235.7 101.6,235.8 109.1,242.7 116.6,242.7 124.1,236.4 131.6,239.7 139.2,242.9 146.7,240.0 154.2,236.6 161.7,233.0 169.2,232.8 176.7,232.6 184.2,232.3 191.7,235.6 199.2,242.4 206.8,246.0 214.3,234.8 221.8,227.0 229.3,242.1 236.8,238.0 244.3,225.6 251.8,233.6 259.3,246.0 266.8,246.0 274.4,241.6 281.9,246.0 289.4,236.8 296.9,246.0 304.4,231.7 311.9,241.1 319.4,231.1 326.9,246.0 334.4,240.7 342.0,229.8 349.5,246.0 357.0,229.1 364.5,228.9 372.0,240.1' fill='none' stroke='#8a8a8a' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='34.0,221.5 41.5,222.1 49.0,234.5 56.5,212.2 64.0,238.6 71.6,231.5 79.1,213.9 86.6,214.8 94.1,222.0 101.6,222.5 109.1,222.9 116.6,210.4 124.1,217.3 131.6,230.3 139.2,224.5 146.7,213.1 154.2,221.2 161.7,213.9 169.2,216.6 176.7,232.7 184.2,208.6 191.7,221.8 199.2,210.6 206.8,206.2 214.3,216.4 221.8,212.0 229.3,222.8 236.8,210.1 244.3,213.6 251.8,225.5 259.3,233.3 266.8,220.3 274.4,237.3 281.9,219.1 289.4,218.7 296.9,218.0 304.4,241.2 311.9,212.0 319.4,236.1 326.9,220.7 334.4,230.2 342.0,224.5 349.5,235.0 357.0,229.2 364.5,228.9 372.0,222.6' fill='none' stroke='#c2570c' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='34.0,221.4 41.5,210.1 49.0,219.0 56.5,215.9 64.0,220.1 71.6,213.2 79.1,224.6 86.6,225.2 94.1,232.3 101.6,222.4 109.1,213.0 116.6,207.1 124.1,201.3 131.6,233.4 139.2,212.1 146.7,72.1 154.2,121.8 161.7,149.5 169.2,183.8 176.7,209.5 184.2,198.6 191.7,211.6 199.2,221.3 206.8,224.3 214.3,197.8 221.8,200.5 229.3,199.5 236.8,202.0 244.3,209.5 251.8,213.1 259.3,199.5 266.8,224.5 274.4,215.6 281.9,210.1 289.4,218.7 296.9,222.7 304.4,222.2 311.9,216.8 319.4,221.3 326.9,220.7 334.4,219.8 342.0,229.8 349.5,224.0 357.0,223.5 364.5,234.6 372.0,193.2' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<text x='163.2' y='78.1' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#191919' text-anchor='start' font-weight='normal'>story with A</text>
+<text x='406.0' y='38.0' font-family='Helvetica, Arial, sans-serif' font-size='13' fill='#191919' text-anchor='start' font-weight='bold'>When B arrives, drawn by lot</text>
+<line x1='406.0' y1='246.0' x2='744.0' y2='246.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='400.0' y='250.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>0</text>
+<line x1='406.0' y1='200.0' x2='744.0' y2='200.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='400.0' y='204.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>2</text>
+<line x1='406.0' y1='154.0' x2='744.0' y2='154.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='400.0' y='158.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>4</text>
+<line x1='406.0' y1='108.0' x2='744.0' y2='108.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='400.0' y='112.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>6</text>
+<line x1='406.0' y1='62.0' x2='744.0' y2='62.0' stroke='#e4e4e4' stroke-width='1'/>
+<text x='400.0' y='66.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>8</text>
+<line x1='518.7' y1='54' x2='518.7' y2='246' stroke='#191919' stroke-width='1' stroke-dasharray='3 3'/>
+<text x='406.0' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>−15</text>
+<text x='443.6' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>−10</text>
+<text x='481.1' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>−5</text>
+<text x='518.7' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>0</text>
+<text x='556.2' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+5</text>
+<text x='593.8' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+10</text>
+<text x='631.3' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+15</text>
+<text x='668.9' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+20</text>
+<text x='706.4' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+25</text>
+<text x='744.0' y='263.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+30</text>
+<text x='575.0' y='283.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>minutes from the arrival</text>
+<polyline points='406.0,241.3 413.5,232.3 421.0,241.5 428.5,241.6 436.0,241.7 443.6,241.8 451.1,233.8 458.6,222.0 466.1,234.2 473.6,238.2 481.1,230.6 488.6,242.2 496.1,242.3 503.6,231.5 511.2,246.0 518.7,239.1 526.2,242.5 533.7,246.0 541.2,231.1 548.7,234.6 556.2,238.1 563.7,234.0 571.2,233.7 578.8,225.1 586.3,241.8 593.8,241.6 601.3,241.6 608.8,241.5 616.3,236.8 623.8,241.3 631.3,236.4 638.8,231.3 646.4,241.0 653.9,240.9 661.4,230.4 668.9,230.0 676.4,235.1 683.9,240.4 691.4,240.3 698.9,246.0 706.4,234.1 714.0,233.9 721.5,233.7 729.0,239.7 736.5,239.6 744.0,226.5' fill='none' stroke='#8a8a8a' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='406.0,213.2 413.5,223.2 421.0,223.5 428.5,215.2 436.0,203.1 443.6,237.7 451.1,213.4 458.6,190.1 466.1,202.6 473.6,199.3 481.1,215.3 488.6,200.8 496.1,238.6 503.6,224.3 511.2,214.2 518.7,215.1 526.2,210.8 533.7,227.9 541.2,208.8 548.7,215.5 556.2,218.5 563.7,218.0 571.2,221.4 578.8,191.8 586.3,216.3 593.8,215.6 601.3,210.5 608.8,223.5 616.3,232.3 623.8,227.3 631.3,231.6 638.8,231.4 646.4,206.3 653.9,230.8 661.4,225.2 668.9,224.6 676.4,213.2 683.9,218.2 691.4,217.6 698.9,228.5 706.4,216.4 714.0,246.0 721.5,239.8 729.0,233.4 736.5,220.2 744.0,207.0' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='406.0,204.2 413.5,214.4 421.0,205.7 428.5,202.3 436.0,207.7 443.6,204.6 451.1,209.6 458.6,198.4 466.1,226.4 473.6,222.8 481.1,207.9 488.6,223.5 496.1,238.7 503.6,217.2 511.2,232.0 518.7,68.6 526.2,119.4 533.7,159.3 541.2,197.9 548.7,211.8 556.2,195.1 563.7,210.1 571.2,205.1 578.8,221.0 586.3,199.5 593.8,220.0 601.3,228.3 608.8,214.5 616.3,213.9 623.8,231.9 631.3,217.1 638.8,211.8 646.4,216.3 653.9,240.9 661.4,214.8 668.9,214.0 676.4,202.4 683.9,218.3 691.4,223.3 698.9,211.2 706.4,228.3 714.0,215.9 721.5,215.3 729.0,227.1 736.5,194.5 744.0,213.5' fill='none' stroke='#c2570c' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<text x='535.2' y='74.6' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#191919' text-anchor='start' font-weight='normal'>story with B</text>
+<line x1='414' y1='10' x2='432' y2='10' stroke='#257de0' stroke-width='3' stroke-linecap='round'/>
+<text x='438.0' y='14.0' font-family='Helvetica, Arial, sans-serif' font-size='11.5' fill='#191919' text-anchor='start' font-weight='normal'>story with A</text>
+<line x1='526' y1='10' x2='544' y2='10' stroke='#c2570c' stroke-width='3' stroke-linecap='round'/>
+<text x='550.0' y='14.0' font-family='Helvetica, Arial, sans-serif' font-size='11.5' fill='#191919' text-anchor='start' font-weight='normal'>story with B</text>
+<line x1='638' y1='10' x2='656' y2='10' stroke='#8a8a8a' stroke-width='3' stroke-linecap='round'/>
+<text x='662.0' y='14.0' font-family='Helvetica, Arial, sans-serif' font-size='11.5' fill='#191919' text-anchor='start' font-weight='normal'>no story</text>
+</svg>

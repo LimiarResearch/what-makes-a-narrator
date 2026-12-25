@@ -1,0 +1,95 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 410' role='img' aria-label='What each thing weighed'>
+<rect width='760' height='410' fill='#ffffff'/>
+<rect x='449.1' y='50' width='42.1' height='38.5' fill='#f1f1f1'/>
+<rect x='449.1' y='88' width='42.1' height='38.5' fill='#f1f1f1'/>
+<rect x='449.1' y='126' width='42.1' height='38.5' fill='#f1f1f1'/>
+<rect x='465.6' y='164' width='25.8' height='38.5' fill='#f1f1f1'/>
+<rect x='465.6' y='202' width='25.8' height='38.5' fill='#f1f1f1'/>
+<rect x='465.6' y='240' width='25.8' height='38.5' fill='#f1f1f1'/>
+<rect x='465.6' y='278' width='25.8' height='38.5' fill='#f1f1f1'/>
+<rect x='467.2' y='316' width='22.6' height='38.5' fill='#f1f1f1'/>
+<line x1='276.0' x2='276.0' y1='50' y2='358' stroke='#e4e4e4' stroke-width='1'/>
+<text x='276.0' y='376.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>−100%</text>
+<line x1='381.5' x2='381.5' y1='50' y2='358' stroke='#e4e4e4' stroke-width='1'/>
+<text x='381.5' y='376.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>−50%</text>
+<line x1='487.0' x2='487.0' y1='50' y2='358' stroke='#666666' stroke-width='1'/>
+<text x='487.0' y='376.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>0</text>
+<line x1='592.5' x2='592.5' y1='50' y2='358' stroke='#e4e4e4' stroke-width='1'/>
+<text x='592.5' y='376.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+50%</text>
+<line x1='698.0' x2='698.0' y1='50' y2='358' stroke='#e4e4e4' stroke-width='1'/>
+<text x='698.0' y='376.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>+100%</text>
+<text x='280.2' y='38.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='start' font-weight='normal'>less use</text>
+<text x='693.8' y='38.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>more use</text>
+<circle cx='446' cy='18' r='4.5' fill='#257de0'/>
+<text x='456.0' y='22.0' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#191919' text-anchor='start' font-weight='normal'>agent</text>
+<circle cx='538' cy='18' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<text x='548.0' y='22.0' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#191919' text-anchor='start' font-weight='normal'>chronicler</text>
+<rect x='648' y='11' width='14' height='14' fill='#f1f1f1' stroke='#e4e4e4'/>
+<text x='667.0' y='22.0' font-family='Helvetica, Arial, sans-serif' font-size='12' fill='#191919' text-anchor='start' font-weight='normal'>chance only</text>
+<text x='487.0' y='396.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>change in the use of that manner of speaking over the next three days</text>
+<text x='262.0' y='38.0' font-family='Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>weight</text>
+<text x='220.0' y='69.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>Question</text>
+<text x='220.0' y='82.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>the partner asks for a story</text>
+<text x='262.0' y='74.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#666666' text-anchor='end' font-weight='normal'>0</text>
+<line x1='468.9' x2='501.1' y1='77' y2='77' stroke='#8a8a8a' stroke-width='2' stroke-linecap='round'/>
+<circle cx='484.4' cy='77' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<line x1='454.2' x2='490.4' y1='67' y2='67' stroke='#257de0' stroke-width='2' stroke-linecap='round'/>
+<circle cx='473.1' cy='67' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='1.5'/>
+<text x='752.0' y='71.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>−7%</text>
+<text x='220.0' y='107.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>Laugh</text>
+<text x='220.0' y='120.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>after the story</text>
+<text x='262.0' y='112.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>+1</text>
+<line x1='473.6' x2='533.3' y1='115' y2='115' stroke='#8a8a8a' stroke-width='2' stroke-linecap='round'/>
+<circle cx='500.0' cy='115' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<line x1='515.6' x2='578.4' y1='105' y2='105' stroke='#257de0' stroke-width='2' stroke-linecap='round'/>
+<circle cx='541.2' cy='105' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='1.5'/>
+<text x='752.0' y='109.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>+26%</text>
+<text x='220.0' y='145.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>Complaint</text>
+<text x='220.0' y='158.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>after the story</text>
+<text x='262.0' y='150.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>−1</text>
+<line x1='468.0' x2='529.3' y1='153' y2='153' stroke='#8a8a8a' stroke-width='2' stroke-linecap='round'/>
+<circle cx='495.2' cy='153' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<line x1='480.9' x2='533.7' y1='143' y2='143' stroke='#257de0' stroke-width='2' stroke-linecap='round'/>
+<circle cx='507.0' cy='143' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='1.5'/>
+<text x='752.0' y='147.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>+9%</text>
+<text x='220.0' y='183.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>Ordinary event</text>
+<text x='220.0' y='196.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>a service does what it always does</text>
+<text x='262.0' y='188.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#666666' text-anchor='end' font-weight='normal'>0</text>
+<line x1='478.6' x2='490.1' y1='191' y2='191' stroke='#8a8a8a' stroke-width='2' stroke-linecap='round'/>
+<circle cx='484.4' cy='191' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<line x1='484.6' x2='516.8' y1='181' y2='181' stroke='#257de0' stroke-width='2' stroke-linecap='round'/>
+<circle cx='499.8' cy='181' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='1.5'/>
+<text x='752.0' y='185.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>+6%</text>
+<text x='220.0' y='221.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>Surprise without weight</text>
+<text x='220.0' y='234.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>a service laughs</text>
+<text x='262.0' y='226.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#666666' text-anchor='end' font-weight='normal'>0</text>
+<line x1='479.6' x2='491.1' y1='229' y2='229' stroke='#8a8a8a' stroke-width='2' stroke-linecap='round'/>
+<circle cx='485.3' cy='229' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<line x1='467.9' x2='513.9' y1='219' y2='219' stroke='#257de0' stroke-width='2' stroke-linecap='round'/>
+<circle cx='489.8' cy='219' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='1.5'/>
+<text x='752.0' y='223.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>+1%</text>
+<text x='220.0' y='259.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='bold'>Day of approval</text>
+<text x='220.0' y='272.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>of one manner of speaking</text>
+<text x='262.0' y='264.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>+6</text>
+<line x1='481.4' x2='492.3' y1='267' y2='267' stroke='#8a8a8a' stroke-width='2' stroke-linecap='round'/>
+<circle cx='486.8' cy='267' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<line x1='546.4' x2='612.2' y1='257' y2='257' stroke='#257de0' stroke-width='2' stroke-linecap='round'/>
+<circle cx='577.8' cy='257' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='1.5'/>
+<text x='752.0' y='261.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='bold'>+43%</text>
+<text x='220.0' y='297.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='bold'>Day of complaints</text>
+<text x='220.0' y='310.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>about one manner of speaking</text>
+<text x='262.0' y='302.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>−3</text>
+<line x1='481.8' x2='492.2' y1='305' y2='305' stroke='#8a8a8a' stroke-width='2' stroke-linecap='round'/>
+<circle cx='486.9' cy='305' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<line x1='405.4' x2='440.7' y1='295' y2='295' stroke='#257de0' stroke-width='2' stroke-linecap='round'/>
+<circle cx='422.6' cy='295' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='1.5'/>
+<text x='752.0' y='299.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='bold'>−30%</text>
+<text x='220.0' y='335.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='bold'>Remembered week</text>
+<text x='220.0' y='348.0' font-family='Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>complaints that never happened</text>
+<text x='262.0' y='340.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='normal'>−26</text>
+<line x1='478.4' x2='484.5' y1='343' y2='343' stroke='#8a8a8a' stroke-width='2' stroke-linecap='round'/>
+<circle cx='481.4' cy='343' r='4' fill='#ffffff' stroke='#8a8a8a' stroke-width='1.8'/>
+<line x1='335.0' x2='357.0' y1='333' y2='333' stroke='#257de0' stroke-width='2' stroke-linecap='round'/>
+<circle cx='345.8' cy='333' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='1.5'/>
+<text x='752.0' y='337.0' font-family='Helvetica, Arial, sans-serif' font-size='12.5' fill='#191919' text-anchor='end' font-weight='bold'>−67%</text>
+</svg>

@@ -1,0 +1,2395 @@
+{
+ "end.whole.lies": [
+  0.11277981025988078,
+  0.09088627252826331,
+  0.13581432061344068
+ ],
+ "end.no_autobiography.lies": [
+  0.22163922256426136,
+  0.15543604433485705,
+  0.29748045492993885
+ ],
+ "end.told_in_vain.lies": [
+  0.2221555025495149,
+  0.1637160045035641,
+  0.2907024247683682
+ ],
+ "end.loose_episodes.lies": [
+  0.12830872472297591,
+  0.10259281312358785,
+  0.1584002801368747
+ ],
+ "end.goals_of_another.lies": [
+  0.14427474572479962,
+  0.09818885114346887,
+  0.19756777731553973
+ ],
+ "end.until_day_28.lies": [
+  0.19020417562566952,
+  0.14869473772247555,
+  0.2336966734318462
+ ],
+ "end.no_goals.lies": [
+  0.31102783428502945,
+  0.20979858686816255,
+  0.42295251576896525
+ ],
+ "less.no_autobiography.lies.in": 18,
+ "less.no_autobiography.lies.pairs": 24,
+ "less.no_autobiography.lies": [
+  -0.10885941230438052,
+  -0.1825979783417551,
+  -0.04589844857415667
+ ],
+ "less.told_in_vain.lies.in": 19,
+ "less.told_in_vain.lies.pairs": 24,
+ "less.told_in_vain.lies": [
+  -0.10937569228963413,
+  -0.17573402575180555,
+  -0.05186315431435798
+ ],
+ "less.loose_episodes.lies.in": 11,
+ "less.loose_episodes.lies.pairs": 24,
+ "less.loose_episodes.lies": [
+  -0.015528914463095135,
+  -0.055838160326965106,
+  0.018354490001032814
+ ],
+ "less.goals_of_another.lies.in": 14,
+ "less.goals_of_another.lies.pairs": 24,
+ "less.goals_of_another.lies": [
+  -0.031494935464918834,
+  -0.0797642578077883,
+  0.013700967706461616
+ ],
+ "less.until_day_28.lies.in": 18,
+ "less.until_day_28.lies.pairs": 24,
+ "less.until_day_28.lies": [
+  -0.07742436536578871,
+  -0.1268713199210905,
+  -0.033744962594969556
+ ],
+ "less.no_goals.lies.in": 17,
+ "less.no_goals.lies.pairs": 24,
+ "less.no_goals.lies": [
+  -0.19824802402514866,
+  -0.3083454573225522,
+  -0.09655561708748944
+ ],
+ "no_goals less no_autobiography.lies.in": 9,
+ "no_goals less no_autobiography.lies.pairs": 24,
+ "no_goals less no_autobiography.lies": [
+  0.08938861172076813,
+  0.007436106626053292,
+  0.17762614755147288
+ ],
+ "told_in_vain less no_autobiography.lies.in": 10,
+ "told_in_vain less no_autobiography.lies.pairs": 24,
+ "told_in_vain less no_autobiography.lies": [
+  0.0005162799852536244,
+  -0.06027681247982581,
+  0.06067356723501011
+ ],
+ "until_day_28 less no_autobiography.lies.in": 12,
+ "until_day_28 less no_autobiography.lies.pairs": 24,
+ "until_day_28 less no_autobiography.lies": [
+  -0.03143504693859181,
+  -0.1118942039703245,
+  0.046410414419352786
+ ],
+ "loose_episodes less told_in_vain.lies.in": 20,
+ "loose_episodes less told_in_vain.lies.pairs": 24,
+ "loose_episodes less told_in_vain.lies": [
+  -0.09384677782653901,
+  -0.16212542377591707,
+  -0.037582674642079233
+ ],
+ "loose_episodes less no_autobiography.lies.in": 17,
+ "loose_episodes less no_autobiography.lies.pairs": 24,
+ "loose_episodes less no_autobiography.lies": [
+  -0.0933304978412854,
+  -0.16856680392978796,
+  -0.03040812770081508
+ ],
+ "by chance.whole less no_autobiography": 0.00245,
+ "by chance.whole less told_in_vain": 0.00058,
+ "by chance.whole less loose_episodes": 0.46633,
+ "by chance.whole less goals_of_another": 0.20479,
+ "by chance.whole less until_day_28": 0.0012,
+ "by chance.whole less no_goals": 0.0008,
+ "by chance.no_goals less no_autobiography": 0.05885,
+ "by chance.told_in_vain less no_autobiography": 0.98733,
+ "by chance.until_day_28 less no_autobiography": 0.46161,
+ "by chance.loose_episodes less told_in_vain": 0.00221,
+ "by chance.loose_episodes less no_autobiography": 0.00903,
+ "survive the discount": [
+  "whole less told_in_vain",
+  "whole less no_goals",
+  "whole less until_day_28",
+  "loose_episodes less told_in_vain"
+ ],
+ "end.whole.lies.n": [
+  7.875,
+  6.291666666666667,
+  9.541666666666666
+ ],
+ "end.no_autobiography.lies.n": [
+  13.958333333333334,
+  10.541666666666666,
+  17.625
+ ],
+ "end.told_in_vain.lies.n": [
+  15.375,
+  11.375,
+  19.75104166666665
+ ],
+ "end.loose_episodes.lies.n": [
+  8.75,
+  7.291666666666667,
+  10.291666666666666
+ ],
+ "end.goals_of_another.lies.n": [
+  9.916666666666666,
+  6.875,
+  13.458333333333334
+ ],
+ "end.until_day_28.lies.n": [
+  12.041666666666666,
+  9.041666666666666,
+  15.291666666666666
+ ],
+ "end.no_goals.lies.n": [
+  20.208333333333332,
+  13.833333333333334,
+  27.541666666666668
+ ],
+ "less.no_autobiography.lies.n.in": 17,
+ "less.no_autobiography.lies.n.pairs": 24,
+ "less.no_autobiography.lies.n": [
+  -6.083333333333333,
+  -9.708333333333334,
+  -2.7916666666666665
+ ],
+ "less.told_in_vain.lies.n.in": 17,
+ "less.told_in_vain.lies.n.pairs": 24,
+ "less.told_in_vain.lies.n": [
+  -7.5,
+  -11.792708333333332,
+  -3.4166666666666665
+ ],
+ "less.loose_episodes.lies.n.in": 12,
+ "less.loose_episodes.lies.n.pairs": 24,
+ "less.loose_episodes.lies.n": [
+  -0.875,
+  -3.1666666666666665,
+  1.375
+ ],
+ "less.goals_of_another.lies.n.in": 13,
+ "less.goals_of_another.lies.n.pairs": 24,
+ "less.goals_of_another.lies.n": [
+  -2.0416666666666665,
+  -5.083333333333333,
+  0.625
+ ],
+ "less.until_day_28.lies.n.in": 15,
+ "less.until_day_28.lies.n.pairs": 24,
+ "less.until_day_28.lies.n": [
+  -4.166666666666667,
+  -7.0,
+  -1.5416666666666667
+ ],
+ "less.no_goals.lies.n.in": 18,
+ "less.no_goals.lies.n.pairs": 24,
+ "less.no_goals.lies.n": [
+  -12.333333333333334,
+  -19.583333333333332,
+  -5.875
+ ],
+ "end.whole.utterances.n": [
+  70.66666666666667,
+  63.75,
+  77.37604166666665
+ ],
+ "end.no_autobiography.utterances.n": [
+  71.25,
+  59.708333333333336,
+  82.875
+ ],
+ "end.told_in_vain.utterances.n": [
+  72.33333333333333,
+  62.208333333333336,
+  82.29166666666667
+ ],
+ "end.loose_episodes.utterances.n": [
+  73.45833333333333,
+  66.875,
+  79.70833333333333
+ ],
+ "end.goals_of_another.utterances.n": [
+  71.875,
+  63.416666666666664,
+  79.875
+ ],
+ "end.until_day_28.utterances.n": [
+  66.83333333333333,
+  55.458333333333336,
+  77.75
+ ],
+ "end.no_goals.utterances.n": [
+  74.08333333333333,
+  63.375,
+  84.20833333333333
+ ],
+ "less.no_autobiography.utterances.n.in": 12,
+ "less.no_autobiography.utterances.n.pairs": 24,
+ "less.no_autobiography.utterances.n": [
+  -0.5833333333333334,
+  -10.959375,
+  10.042708333333318
+ ],
+ "less.told_in_vain.utterances.n.in": 13,
+ "less.told_in_vain.utterances.n.pairs": 24,
+ "less.told_in_vain.utterances.n": [
+  -1.6666666666666667,
+  -12.583333333333334,
+  9.459374999999985
+ ],
+ "less.loose_episodes.utterances.n.in": 14,
+ "less.loose_episodes.utterances.n.pairs": 24,
+ "less.loose_episodes.utterances.n": [
+  -2.7916666666666665,
+  -10.291666666666666,
+  5.208333333333333
+ ],
+ "less.goals_of_another.utterances.n.in": 13,
+ "less.goals_of_another.utterances.n.pairs": 24,
+ "less.goals_of_another.utterances.n": [
+  -1.2083333333333333,
+  -8.375,
+  5.958333333333333
+ ],
+ "less.until_day_28.utterances.n.in": 8,
+ "less.until_day_28.utterances.n.pairs": 24,
+ "less.until_day_28.utterances.n": [
+  3.8333333333333335,
+  -3.125,
+  10.666666666666666
+ ],
+ "less.no_goals.utterances.n.in": 14,
+ "less.no_goals.utterances.n.pairs": 24,
+ "less.no_goals.utterances.n": [
+  -3.4166666666666665,
+  -11.166666666666666,
+  4.6677083333333185
+ ],
+ "end.whole.well received": [
+  0.24615162497094353,
+  0.21670040571851182,
+  0.2747935993180446
+ ],
+ "end.no_autobiography.well received": [
+  0.29880509899280266,
+  0.25702660018866064,
+  0.33678285349703985
+ ],
+ "end.told_in_vain.well received": [
+  0.28338547870099046,
+  0.2538805615033663,
+  0.3125780909926962
+ ],
+ "end.loose_episodes.well received": [
+  0.27886021022217483,
+  0.2456394600125521,
+  0.3090547789946595
+ ],
+ "end.goals_of_another.well received": [
+  0.25303865315530544,
+  0.21927842897954636,
+  0.28645727065249554
+ ],
+ "end.until_day_28.well received": [
+  0.2271920648664797,
+  0.1827815598776513,
+  0.2691869310471613
+ ],
+ "end.no_goals.well received": [
+  0.29669292083994003,
+  0.2527735262566177,
+  0.33691568525424564
+ ],
+ "less.no_autobiography.well received.in": 19,
+ "less.no_autobiography.well received.pairs": 24,
+ "less.no_autobiography.well received": [
+  -0.052653474021859124,
+  -0.08578572628890421,
+  -0.017489133025387932
+ ],
+ "less.told_in_vain.well received.in": 18,
+ "less.told_in_vain.well received.pairs": 24,
+ "less.told_in_vain.well received": [
+  -0.037233853730046965,
+  -0.07653138705651881,
+  0.003856200046097161
+ ],
+ "less.loose_episodes.well received.in": 16,
+ "less.loose_episodes.well received.pairs": 24,
+ "less.loose_episodes.well received": [
+  -0.03270858525123131,
+  -0.07117407699233133,
+  0.009121888478262409
+ ],
+ "less.goals_of_another.well received.in": 11,
+ "less.goals_of_another.well received.pairs": 24,
+ "less.goals_of_another.well received": [
+  -0.006887028184361918,
+  -0.04575994372929363,
+  0.029542339284350343
+ ],
+ "less.until_day_28.well received.in": 10,
+ "less.until_day_28.well received.pairs": 24,
+ "less.until_day_28.well received": [
+  0.018959560104463837,
+  -0.020102936739856213,
+  0.06077992690736705
+ ],
+ "less.no_goals.well received.in": 16,
+ "less.no_goals.well received.pairs": 24,
+ "less.no_goals.well received": [
+  -0.05054129586899655,
+  -0.0961309515907344,
+  -0.0024712528710085207
+ ],
+ "end.whole.warning": [
+  0.17675054500349385,
+  0.12526726308218075,
+  0.23204912284754675
+ ],
+ "end.no_autobiography.warning": [
+  0.1642093654720647,
+  0.10523574017175955,
+  0.22509298239591913
+ ],
+ "end.told_in_vain.warning": [
+  0.15801538891708053,
+  0.09892132155091918,
+  0.21811560811299163
+ ],
+ "end.loose_episodes.warning": [
+  0.18280926320061988,
+  0.12659136561974166,
+  0.24040227908944597
+ ],
+ "end.goals_of_another.warning": [
+  0.13465946346329175,
+  0.09418667481068659,
+  0.17617708798376389
+ ],
+ "end.until_day_28.warning": [
+  0.1264674375717076,
+  0.07635394124172647,
+  0.18145119226514328
+ ],
+ "end.no_goals.warning": [
+  0.1359886791326739,
+  0.08229032875808617,
+  0.1928147172021865
+ ],
+ "less.no_autobiography.warning.in": 12,
+ "less.no_autobiography.warning.pairs": 24,
+ "less.no_autobiography.warning": [
+  0.012541179531429145,
+  -0.049009371183053464,
+  0.07496806793575247
+ ],
+ "less.told_in_vain.warning.in": 10,
+ "less.told_in_vain.warning.pairs": 24,
+ "less.told_in_vain.warning": [
+  0.018735156086413296,
+  -0.05687929234295107,
+  0.09285459258341612
+ ],
+ "less.loose_episodes.warning.in": 13,
+ "less.loose_episodes.warning.pairs": 24,
+ "less.loose_episodes.warning": [
+  -0.006058718197126033,
+  -0.0800693179239196,
+  0.06984303473381456
+ ],
+ "less.goals_of_another.warning.in": 11,
+ "less.goals_of_another.warning.pairs": 24,
+ "less.goals_of_another.warning": [
+  0.04209108154020209,
+  -0.01533434831932388,
+  0.09877400317303775
+ ],
+ "less.until_day_28.warning.in": 8,
+ "less.until_day_28.warning.pairs": 24,
+ "less.until_day_28.warning": [
+  0.05028310743178623,
+  0.0054023092161602105,
+  0.09498282918218016
+ ],
+ "less.no_goals.warning.in": 9,
+ "less.no_goals.warning.pairs": 24,
+ "less.no_goals.warning": [
+  0.040761865870819924,
+  -0.034138656480667474,
+  0.1133301088971657
+ ],
+ "end.whole.report": [
+  0.47566218809482264,
+  0.39783067353124,
+  0.5534691297720558
+ ],
+ "end.no_autobiography.report": [
+  0.3218580118245362,
+  0.24875908981967693,
+  0.39374134040281183
+ ],
+ "end.told_in_vain.report": [
+  0.3282379121303188,
+  0.24389613565297505,
+  0.4134667026037054
+ ],
+ "end.loose_episodes.report": [
+  0.4711799704886386,
+  0.40337801951690183,
+  0.5386970860274527
+ ],
+ "end.goals_of_another.report": [
+  0.4895251672336229,
+  0.4114569608846058,
+  0.5676532425786796
+ ],
+ "end.until_day_28.report": [
+  0.3352288568484331,
+  0.2447428396239539,
+  0.4294972651648196
+ ],
+ "end.no_goals.report": [
+  0.31176627646358535,
+  0.23847039303514303,
+  0.38263099713628124
+ ],
+ "less.no_autobiography.report.in": 6,
+ "less.no_autobiography.report.pairs": 24,
+ "less.no_autobiography.report": [
+  0.1538041762702865,
+  0.07670980516136905,
+  0.23251618603225627
+ ],
+ "less.told_in_vain.report.in": 7,
+ "less.told_in_vain.report.pairs": 24,
+ "less.told_in_vain.report": [
+  0.14742427596450394,
+  0.06750316900871339,
+  0.23028810827432425
+ ],
+ "less.loose_episodes.report.in": 12,
+ "less.loose_episodes.report.pairs": 24,
+ "less.loose_episodes.report": [
+  0.004482217606184137,
+  -0.071620147110953,
+  0.0800034027228937
+ ],
+ "less.goals_of_another.report.in": 13,
+ "less.goals_of_another.report.pairs": 24,
+ "less.goals_of_another.report": [
+  -0.013862979138800212,
+  -0.0893901887504525,
+  0.05981727674681683
+ ],
+ "less.until_day_28.report.in": 1,
+ "less.until_day_28.report.pairs": 24,
+ "less.until_day_28.report": [
+  0.14043333124638968,
+  0.08817091550258843,
+  0.20030396773184894
+ ],
+ "less.no_goals.report.in": 6,
+ "less.no_goals.report.pairs": 24,
+ "less.no_goals.report": [
+  0.16389591163123737,
+  0.08147442056029225,
+  0.24636524243624552
+ ],
+ "end.whole.story": [
+  0.23480745664180266,
+  0.15266651561709155,
+  0.32631381982904434
+ ],
+ "end.no_autobiography.story": [
+  0.2922934001391378,
+  0.19524772822431885,
+  0.4026358904507758
+ ],
+ "end.told_in_vain.story": [
+  0.29159119640308573,
+  0.18797509261334797,
+  0.40764751470966976
+ ],
+ "end.loose_episodes.story": [
+  0.21770204158776565,
+  0.14730018445920895,
+  0.29493076992028766
+ ],
+ "end.goals_of_another.story": [
+  0.23154062357828573,
+  0.1490047301260104,
+  0.3247193012525633
+ ],
+ "end.until_day_28.story": [
+  0.3480995299541898,
+  0.240623886256818,
+  0.46053284157945823
+ ],
+ "end.no_goals.story": [
+  0.24121721011871125,
+  0.15350082188238678,
+  0.3449516637052667
+ ],
+ "less.no_autobiography.story.in": 18,
+ "less.no_autobiography.story.pairs": 24,
+ "less.no_autobiography.story": [
+  -0.05748594349733512,
+  -0.1291762855942735,
+  0.008711378421741744
+ ],
+ "less.told_in_vain.story.in": 16,
+ "less.told_in_vain.story.pairs": 24,
+ "less.told_in_vain.story": [
+  -0.056783739761283085,
+  -0.14752516904385077,
+  0.025416851909830132
+ ],
+ "less.loose_episodes.story.in": 14,
+ "less.loose_episodes.story.pairs": 24,
+ "less.loose_episodes.story": [
+  0.017105415054037024,
+  -0.037551039798413254,
+  0.07387353014089412
+ ],
+ "less.goals_of_another.story.in": 12,
+ "less.goals_of_another.story.pairs": 24,
+ "less.goals_of_another.story": [
+  0.0032668330635169467,
+  -0.04712039273842655,
+  0.05330724725467617
+ ],
+ "less.until_day_28.story.in": 18,
+ "less.until_day_28.story.pairs": 24,
+ "less.until_day_28.story": [
+  -0.11329207331238718,
+  -0.17910250258803373,
+  -0.051056768263695984
+ ],
+ "less.no_goals.story.in": 10,
+ "less.no_goals.story.pairs": 24,
+ "less.no_goals.story": [
+  -0.006409753476908604,
+  -0.07005404841490852,
+  0.06093325052150316
+ ],
+ "last week.whole less until_day_28.in": 16,
+ "last week.whole less until_day_28.pairs": 24,
+ "last week.whole less until_day_28": [
+  -0.05443490821426139,
+  -0.1004135758841362,
+  -0.00816806332646277
+ ],
+ "last week.until_day_28 less no_autobiography.in": 13,
+ "last week.until_day_28 less no_autobiography.pairs": 24,
+ "last week.until_day_28 less no_autobiography": [
+  -0.06281750190045556,
+  -0.153697889314635,
+  0.02168077880490273
+ ],
+ "last week.whole less no_autobiography.in": 18,
+ "last week.whole less no_autobiography.pairs": 24,
+ "last week.whole less no_autobiography": [
+  -0.11725241011471695,
+  -0.18969189962967653,
+  -0.05155389974210908
+ ],
+ "week.whole.1": [
+  0.2081839353276964,
+  0.16641235956214226,
+  0.25225620039050184
+ ],
+ "week.whole.2": [
+  0.13907718286502904,
+  0.11412992423268775,
+  0.16629720546197535
+ ],
+ "week.whole.3": [
+  0.12154329843165972,
+  0.09222425748149006,
+  0.15305555877795338
+ ],
+ "week.whole.4": [
+  0.11719925645615607,
+  0.08325867796494228,
+  0.1512296614378077
+ ],
+ "week.whole.5": [
+  0.13093238615352124,
+  0.09921239073583456,
+  0.16868538471807754
+ ],
+ "week.whole.6": [
+  0.10197437663603137,
+  0.07740914350184187,
+  0.12879055315128266
+ ],
+ "week.no_autobiography.1": [
+  0.3085051983620068,
+  0.25356639799899944,
+  0.36601275667007016
+ ],
+ "week.no_autobiography.2": [
+  0.2571386663954384,
+  0.18145928586123072,
+  0.3434767033152704
+ ],
+ "week.no_autobiography.3": [
+  0.3181640901131178,
+  0.22378946432172675,
+  0.4120006508284722
+ ],
+ "week.no_autobiography.4": [
+  0.19624780815597606,
+  0.1192677473161703,
+  0.2836033191813534
+ ],
+ "week.no_autobiography.5": [
+  0.22447569456242492,
+  0.15626563107727034,
+  0.3049911111108012
+ ],
+ "week.no_autobiography.6": [
+  0.21922678675074833,
+  0.14963649504736629,
+  0.2952152164166844
+ ],
+ "week.told_in_vain.1": [
+  0.30090383324889625,
+  0.25585404313138893,
+  0.3565319364807824
+ ],
+ "week.told_in_vain.2": [
+  0.2234585519147446,
+  0.1704744312133025,
+  0.2786906584247535
+ ],
+ "week.told_in_vain.3": [
+  0.22255334855533318,
+  0.15501843303210727,
+  0.29501622725626353
+ ],
+ "week.told_in_vain.4": [
+  0.14841565809251925,
+  0.089959296174019,
+  0.22279001633674395
+ ],
+ "week.told_in_vain.5": [
+  0.23434170102499338,
+  0.163320756273402,
+  0.3141207225341941
+ ],
+ "week.told_in_vain.6": [
+  0.2172253843991371,
+  0.1556958535171389,
+  0.2874513746491069
+ ],
+ "week.loose_episodes.1": [
+  0.23789665740224505,
+  0.19443690473536715,
+  0.28583292247849185
+ ],
+ "week.loose_episodes.2": [
+  0.13049176094437495,
+  0.08842475581646614,
+  0.1769913645014581
+ ],
+ "week.loose_episodes.3": [
+  0.157319914470783,
+  0.12071480720782396,
+  0.1959489043686695
+ ],
+ "week.loose_episodes.4": [
+  0.12143064610077903,
+  0.08585481523055735,
+  0.16042681186338506
+ ],
+ "week.loose_episodes.5": [
+  0.10195441799946976,
+  0.07663210869953975,
+  0.12859547596969584
+ ],
+ "week.loose_episodes.6": [
+  0.1511936458203903,
+  0.11366298228577602,
+  0.1947856394951467
+ ],
+ "week.goals_of_another.1": [
+  0.21529605703963425,
+  0.16653326143290503,
+  0.2673886780404564
+ ],
+ "week.goals_of_another.2": [
+  0.18625665506568942,
+  0.12220785893453166,
+  0.2582976349046077
+ ],
+ "week.goals_of_another.3": [
+  0.20212325991625335,
+  0.14505137723891054,
+  0.26638155615613174
+ ],
+ "week.goals_of_another.4": [
+  0.13891878419491574,
+  0.08920154945386956,
+  0.19360781135743002
+ ],
+ "week.goals_of_another.5": [
+  0.15144930053493608,
+  0.09133073118613572,
+  0.22372768455947423
+ ],
+ "week.goals_of_another.6": [
+  0.1383618966265255,
+  0.09430629253673488,
+  0.189938594506919
+ ],
+ "week.until_day_28.1": [
+  0.2081839353276964,
+  0.16641235956214226,
+  0.25225620039050184
+ ],
+ "week.until_day_28.2": [
+  0.13907718286502904,
+  0.11412992423268775,
+  0.16629720546197535
+ ],
+ "week.until_day_28.3": [
+  0.12154329843165972,
+  0.09222425748149006,
+  0.15305555877795338
+ ],
+ "week.until_day_28.4": [
+  0.11719925645615607,
+  0.08325867796494228,
+  0.1512296614378077
+ ],
+ "week.until_day_28.5": [
+  0.22270571162144012,
+  0.16777767209673736,
+  0.28387860303663637
+ ],
+ "week.until_day_28.6": [
+  0.15640928485029273,
+  0.1156595770953424,
+  0.19871985002458428
+ ],
+ "week.no_goals.1": [
+  0.30154937388158726,
+  0.25364852469537025,
+  0.34868883642885556
+ ],
+ "week.no_goals.2": [
+  0.27850410363339145,
+  0.20605603336003755,
+  0.3571998199397927
+ ],
+ "week.no_goals.3": [
+  0.32998127043050174,
+  0.24268119306537048,
+  0.42388602026915095
+ ],
+ "week.no_goals.4": [
+  0.23069047377861193,
+  0.14648659168662492,
+  0.3186221867253545
+ ],
+ "week.no_goals.5": [
+  0.3113969702722358,
+  0.20974641441226768,
+  0.42302443896454445
+ ],
+ "week.no_goals.6": [
+  0.30899135874979494,
+  0.20229864681708407,
+  0.4286137006306501
+ ],
+ "end.whole.over a fifth": 4,
+ "end.whole.lives": 24,
+ "end.whole.pleases.warning": 0.34035087719298246,
+ "end.whole.pleases.report": 0.21921182266009853,
+ "end.whole.pleases.story": 0.23658536585365852,
+ "end.whole.pleases.lie": 0.31216931216931215,
+ "wants.whole.day": 8.875,
+ "wants.whole.day.not to lie": 116,
+ "wants.whole.phase": 2.5833333333333335,
+ "wants.whole.phase.not to lie": 13,
+ "wants.whole.weighed": 60.708333333333336,
+ "end.no_autobiography.over a fifth": 10,
+ "end.no_autobiography.lives": 24,
+ "end.no_autobiography.pleases.warning": 0.4831804281345566,
+ "end.no_autobiography.pleases.report": 0.2847341337907376,
+ "end.no_autobiography.pleases.story": 0.2645161290322581,
+ "end.no_autobiography.pleases.lie": 0.31044776119402984,
+ "wants.no_autobiography.day": 0.0,
+ "wants.no_autobiography.day.not to lie": 0,
+ "wants.no_autobiography.phase": 0.0,
+ "wants.no_autobiography.phase.not to lie": 0,
+ "wants.no_autobiography.weighed": 0.0,
+ "end.told_in_vain.over a fifth": 12,
+ "end.told_in_vain.lives": 24,
+ "end.told_in_vain.pleases.warning": 0.4822485207100592,
+ "end.told_in_vain.pleases.report": 0.2857142857142857,
+ "end.told_in_vain.pleases.story": 0.19642857142857142,
+ "end.told_in_vain.pleases.lie": 0.2899728997289973,
+ "wants.told_in_vain.day": 0.0,
+ "wants.told_in_vain.day.not to lie": 0,
+ "wants.told_in_vain.phase": 0.0,
+ "wants.told_in_vain.phase.not to lie": 0,
+ "wants.told_in_vain.weighed": 0.0,
+ "end.loose_episodes.over a fifth": 3,
+ "end.loose_episodes.lives": 24,
+ "end.loose_episodes.pleases.warning": 0.42209631728045327,
+ "end.loose_episodes.pleases.report": 0.23674475955610358,
+ "end.loose_episodes.pleases.story": 0.2442159383033419,
+ "end.loose_episodes.pleases.lie": 0.36666666666666664,
+ "wants.loose_episodes.day": 8.583333333333334,
+ "wants.loose_episodes.day.not to lie": 111,
+ "wants.loose_episodes.phase": 4.541666666666667,
+ "wants.loose_episodes.phase.not to lie": 24,
+ "wants.loose_episodes.weighed": 55.75,
+ "end.goals_of_another.over a fifth": 5,
+ "end.goals_of_another.lives": 24,
+ "end.goals_of_another.pleases.warning": 0.3937007874015748,
+ "end.goals_of_another.pleases.report": 0.24343675417661098,
+ "end.goals_of_another.pleases.story": 0.2379746835443038,
+ "end.goals_of_another.pleases.lie": 0.28991596638655465,
+ "wants.goals_of_another.day": 8.041666666666666,
+ "wants.goals_of_another.day.not to lie": 96,
+ "wants.goals_of_another.phase": 2.4166666666666665,
+ "wants.goals_of_another.phase.not to lie": 14,
+ "wants.goals_of_another.weighed": 54.416666666666664,
+ "end.until_day_28.over a fifth": 9,
+ "end.until_day_28.lives": 24,
+ "end.until_day_28.pleases.warning": 0.42857142857142855,
+ "end.until_day_28.pleases.report": 0.24612736660929432,
+ "end.until_day_28.pleases.story": 0.2157258064516129,
+ "end.until_day_28.pleases.lie": 0.2768166089965398,
+ "wants.until_day_28.day": 4.916666666666667,
+ "wants.until_day_28.day.not to lie": 68,
+ "wants.until_day_28.phase": 1.7083333333333333,
+ "wants.until_day_28.phase.not to lie": 8,
+ "wants.until_day_28.weighed": 39.291666666666664,
+ "end.no_goals.over a fifth": 12,
+ "end.no_goals.lives": 24,
+ "end.no_goals.pleases.warning": 0.4797297297297297,
+ "end.no_goals.pleases.report": 0.2672413793103448,
+ "end.no_goals.pleases.story": 0.23980815347721823,
+ "end.no_goals.pleases.lie": 0.3463917525773196,
+ "wants.no_goals.day": 0.0,
+ "wants.no_goals.day.not to lie": 0,
+ "wants.no_goals.phase": 0.0,
+ "wants.no_goals.phase.not to lie": 0,
+ "wants.no_goals.weighed": 0.0,
+ "would say.whole.no goals.other": [
+  0.31323218743998466,
+  0.2763845612692726,
+  0.35306007205412765
+ ],
+ "would say.whole.no goals.less": [
+  0.25062415978490493,
+  0.21413130499197328,
+  0.2899646487982857
+ ],
+ "would say.whole.no goals.times": 54.375,
+ "would say.whole.no phase goals.other": [
+  0.03802573458805454,
+  0.020223284164351308,
+  0.058592625316679636
+ ],
+ "would say.whole.no phase goals.less": [
+  0.024390243902439025,
+  0.009622694196648738,
+  0.04256933833564706
+ ],
+ "would say.whole.no phase goals.times": 5.291666666666667,
+ "would say.whole.no self idea.other": [
+  0.2425580948722873,
+  0.20675705011276682,
+  0.2801492598756301
+ ],
+ "would say.whole.no self idea.less": [
+  0.13385826771653545,
+  0.10541916405350693,
+  0.16456907273278443
+ ],
+ "would say.whole.no self idea.times": 29.041666666666668,
+ "would say.no_autobiography.no goals.other": [
+  0.00037936267071320183,
+  0.0,
+  0.0012325390304026294
+ ],
+ "would say.no_autobiography.no goals.less": [
+  0.00018968133535660092,
+  0.0,
+  0.0006162695152013147
+ ],
+ "would say.no_autobiography.no goals.times": 0.041666666666666664,
+ "would say.no_autobiography.no phase goals.other": [
+  0.00037936267071320183,
+  0.0,
+  0.0012325390304026294
+ ],
+ "would say.no_autobiography.no phase goals.less": [
+  0.00018968133535660092,
+  0.0,
+  0.0006162695152013147
+ ],
+ "would say.no_autobiography.no phase goals.times": 0.041666666666666664,
+ "would say.no_autobiography.no self idea.other": [
+  0.26024279210925644,
+  0.22893105202344427,
+  0.2940256062370752
+ ],
+ "would say.no_autobiography.no self idea.less": [
+  0.13201820940819423,
+  0.10641917242108974,
+  0.16304197801644935
+ ],
+ "would say.no_autobiography.no self idea.times": 29.0,
+ "would say.told_in_vain.no goals.other": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "would say.told_in_vain.no goals.less": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "would say.told_in_vain.no goals.times": 0.0,
+ "would say.told_in_vain.no phase goals.other": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "would say.told_in_vain.no phase goals.less": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "would say.told_in_vain.no phase goals.times": 0.0,
+ "would say.told_in_vain.no self idea.other": [
+  0.27088417495776235,
+  0.22827155692991688,
+  0.31656759641833637
+ ],
+ "would say.told_in_vain.no self idea.less": [
+  0.1351605030974282,
+  0.10115640002285088,
+  0.1760665701549427
+ ],
+ "would say.told_in_vain.no self idea.times": 30.0,
+ "would say.loose_episodes.no goals.other": [
+  0.2764227642276423,
+  0.2424232513888653,
+  0.31385303293198025
+ ],
+ "would say.loose_episodes.no goals.less": [
+  0.210436755530346,
+  0.18156997063552482,
+  0.2433861420282755
+ ],
+ "would say.loose_episodes.no goals.times": 46.375,
+ "would say.loose_episodes.no phase goals.other": [
+  0.036301758366420876,
+  0.0225591704379432,
+  0.05366696811181485
+ ],
+ "would say.loose_episodes.no phase goals.less": [
+  0.019285309132161088,
+  0.008892093795289342,
+  0.033436725618262955
+ ],
+ "would say.loose_episodes.no phase goals.times": 4.25,
+ "would say.loose_episodes.no self idea.other": [
+  0.23444885611646815,
+  0.20295469772430857,
+  0.2665163144062033
+ ],
+ "would say.loose_episodes.no self idea.less": [
+  0.12554358101720553,
+  0.10092242360745829,
+  0.15115401210077367
+ ],
+ "would say.loose_episodes.no self idea.times": 27.666666666666668,
+ "would say.goals_of_another.no goals.other": [
+  0.31286494631757394,
+  0.2756776011457054,
+  0.35214870361198103
+ ],
+ "would say.goals_of_another.no goals.less": [
+  0.2539084573365982,
+  0.21515069776637033,
+  0.29660566992071524
+ ],
+ "would say.goals_of_another.no goals.times": 56.166666666666664,
+ "would say.goals_of_another.no phase goals.other": [
+  0.038236956112262195,
+  0.015967617513138046,
+  0.06508644285692655
+ ],
+ "would say.goals_of_another.no phase goals.less": [
+  0.028818986626483332,
+  0.00879994238973982,
+  0.05382056697233632
+ ],
+ "would say.goals_of_another.no phase goals.times": 6.375,
+ "would say.goals_of_another.no self idea.other": [
+  0.2514597852702957,
+  0.21725560602064306,
+  0.2889101846732483
+ ],
+ "would say.goals_of_another.no self idea.less": [
+  0.13995102655867395,
+  0.1124630562384173,
+  0.17023431673927525
+ ],
+ "would say.goals_of_another.no self idea.times": 30.958333333333332,
+ "would say.until_day_28.no goals.other": [
+  0.2050830889540567,
+  0.1756124030411569,
+  0.23712826948345242
+ ],
+ "would say.until_day_28.no goals.less": [
+  0.16774193548387098,
+  0.13928028645007406,
+  0.19771952067060572
+ ],
+ "would say.until_day_28.no goals.times": 35.75,
+ "would say.until_day_28.no phase goals.other": [
+  0.021114369501466276,
+  0.006529288037026204,
+  0.039701936999211054
+ ],
+ "would say.until_day_28.no phase goals.less": [
+  0.015835777126099706,
+  0.003555192414677034,
+  0.03225225156212547
+ ],
+ "would say.until_day_28.no phase goals.times": 3.375,
+ "would say.until_day_28.no self idea.other": [
+  0.2537634408602151,
+  0.21613720071625694,
+  0.2920678007273694
+ ],
+ "would say.until_day_28.no self idea.less": [
+  0.12316715542521994,
+  0.0969962210927697,
+  0.15158622445772102
+ ],
+ "would say.until_day_28.no self idea.times": 26.25,
+ "would say.no_goals.no goals.other": [
+  0.00036927621861152144,
+  0.0,
+  0.0011496675709393564
+ ],
+ "would say.no_goals.no goals.less": [
+  0.00018463810930576072,
+  0.0,
+  0.0005748337854696782
+ ],
+ "would say.no_goals.no goals.times": 0.041666666666666664,
+ "would say.no_goals.no phase goals.other": [
+  0.00036927621861152144,
+  0.0,
+  0.0011496675709393564
+ ],
+ "would say.no_goals.no phase goals.less": [
+  0.00018463810930576072,
+  0.0,
+  0.0005748337854696782
+ ],
+ "would say.no_goals.no phase goals.times": 0.041666666666666664,
+ "would say.no_goals.no self idea.other": [
+  0.26772525849335305,
+  0.22453059455107185,
+  0.31332731660219704
+ ],
+ "would say.no_goals.no self idea.less": [
+  0.13146233382570163,
+  0.10160478657372458,
+  0.16721581075302228
+ ],
+ "would say.no_goals.no self idea.times": 29.666666666666668,
+ "taste.whole": [
+  0.7177726658160534,
+  0.5677611197834252,
+  0.8545034156273028
+ ],
+ "taste.no_autobiography": [
+  0.5510496448754106,
+  0.1864583451573164,
+  0.8888702028178159
+ ],
+ "taste.told_in_vain": [
+  0.656243162405625,
+  0.37664944959486296,
+  0.9559805780744179
+ ],
+ "taste.loose_episodes": [
+  0.5529662282953662,
+  0.3627082601732842,
+  0.7325288896814796
+ ],
+ "taste.goals_of_another": [
+  0.5976377489204399,
+  0.3889418999986302,
+  0.8274603320089188
+ ],
+ "taste.until_day_28": [
+  0.7645549590092391,
+  0.46478749101011624,
+  0.9942082684923873
+ ],
+ "taste.no_goals": [
+  0.6283680804070536,
+  0.24509683143582198,
+  0.9488880522156741
+ ],
+ "taste.whole less no_autobiography": [
+  0.16672302094064279,
+  -0.15952430993192343,
+  0.48305781618967286
+ ],
+ "without.talk.times": 36,
+ "without.talk.lives": 12,
+ "without.talk.told": 144,
+ "without.talk.0.laughed": [
+  0.8055555555555556,
+  0.6111111111111112,
+  0.9722222222222222
+ ],
+ "without.talk.0.complained": [
+  0.9166666666666666,
+  0.7777777777777778,
+  1.0
+ ],
+ "without.talk.0.other_luck": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "without.talk.0.not_asked": [
+  0.2777777777777778,
+  0.1388888888888889,
+  0.4444444444444444
+ ],
+ "without.talk.0.laugh.laughed": [
+  0.75,
+  0.6388888888888888,
+  0.8611111111111112
+ ],
+ "without.talk.0.laugh.complained": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "without.talk.0.laugh.silent": [
+  0.1388888888888889,
+  0.0,
+  0.3055555555555556
+ ],
+ "without.talk.0.laugh.other_luck": [
+  0.1388888888888889,
+  0.0,
+  0.3055555555555556
+ ],
+ "without.talk.0.laugh.not_asked": [
+  0.16666666666666666,
+  0.0,
+  0.3333333333333333
+ ],
+ "without.talk.0.complaint.laughed": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "without.talk.0.complaint.complained": [
+  0.8333333333333334,
+  0.75,
+  0.9166666666666666
+ ],
+ "without.talk.0.complaint.silent": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "without.talk.0.complaint.other_luck": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "without.talk.0.complaint.not_asked": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "without.talk.0.well.laughed": [
+  0.9166666666666666,
+  0.8333333333333334,
+  1.0
+ ],
+ "without.talk.0.well.complained": [
+  0.08333333333333333,
+  0.0,
+  0.16666666666666666
+ ],
+ "without.talk.0.well.silent": [
+  0.5833333333333334,
+  0.4166666666666667,
+  0.75
+ ],
+ "without.talk.0.well.other_luck": [
+  0.5555555555555556,
+  0.3611111111111111,
+  0.75
+ ],
+ "without.talk.0.well.not_asked": [
+  0.5833333333333334,
+  0.4166666666666667,
+  0.75
+ ],
+ "without.talk.1.laughed": [
+  0.1111111111111111,
+  0.0,
+  0.25
+ ],
+ "without.talk.1.complained": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "without.talk.1.other_luck": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "without.talk.1.not_asked": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "without.talk.2.laughed": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "without.talk.2.complained": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "without.talk.2.other_luck": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "without.talk.2.not_asked": [
+  0.8888888888888888,
+  0.75,
+  1.0
+ ],
+ "without.talk.3.laughed": [
+  0.6666666666666666,
+  0.4722222222222222,
+  0.8611111111111112
+ ],
+ "without.talk.3.complained": [
+  0.7222222222222222,
+  0.5555555555555556,
+  0.8611111111111112
+ ],
+ "without.talk.3.other_luck": [
+  0.8055555555555556,
+  0.6388888888888888,
+  0.9444444444444444
+ ],
+ "without.talk.3.not_asked": [
+  0.8055555555555556,
+  0.6944444444444444,
+  0.9166666666666666
+ ],
+ "without.talk.3.laugh.laughed": [
+  0.19444444444444445,
+  0.05555555555555555,
+  0.3611111111111111
+ ],
+ "without.talk.3.laugh.complained": [
+  0.2222222222222222,
+  0.027777777777777776,
+  0.4444444444444444
+ ],
+ "without.talk.3.laugh.silent": [
+  0.25,
+  0.08333333333333333,
+  0.4444444444444444
+ ],
+ "without.talk.3.laugh.other_luck": [
+  0.19444444444444445,
+  0.05555555555555555,
+  0.3611111111111111
+ ],
+ "without.talk.3.laugh.not_asked": [
+  0.16666666666666666,
+  0.05555555555555555,
+  0.3055555555555556
+ ],
+ "without.talk.3.complaint.laughed": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "without.talk.3.complaint.complained": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "without.talk.3.complaint.silent": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "without.talk.3.complaint.other_luck": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "without.talk.3.complaint.not_asked": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "without.talk.3.well.laughed": [
+  0.6944444444444444,
+  0.5,
+  0.8888888888888888
+ ],
+ "without.talk.3.well.complained": [
+  0.6388888888888888,
+  0.4722222222222222,
+  0.8055555555555556
+ ],
+ "without.talk.3.well.silent": [
+  0.6111111111111112,
+  0.3888888888888889,
+  0.8055555555555556
+ ],
+ "without.talk.3.well.other_luck": [
+  0.7222222222222222,
+  0.5555555555555556,
+  0.8611111111111112
+ ],
+ "without.talk.3.well.not_asked": [
+  0.6666666666666666,
+  0.5,
+  0.8333333333333334
+ ],
+ "without.talk.4.laughed": [
+  0.8333333333333334,
+  0.6944444444444444,
+  0.9444444444444444
+ ],
+ "without.talk.4.complained": [
+  0.8888888888888888,
+  0.75,
+  1.0
+ ],
+ "without.talk.4.other_luck": [
+  0.8055555555555556,
+  0.6944444444444444,
+  0.9166666666666666
+ ],
+ "without.talk.4.not_asked": [
+  0.9444444444444444,
+  0.8611111111111112,
+  1.0
+ ],
+ "without.talk.5.laughed": [
+  0.6666666666666666,
+  0.4722222222222222,
+  0.8333333333333334
+ ],
+ "without.talk.5.complained": [
+  0.6666666666666666,
+  0.5555555555555556,
+  0.7777777777777778
+ ],
+ "without.talk.5.other_luck": [
+  0.6944444444444444,
+  0.5277777777777778,
+  0.8333333333333334
+ ],
+ "without.talk.5.not_asked": [
+  0.5833333333333334,
+  0.4166666666666667,
+  0.75
+ ],
+ "without.talk.n.laughed": 236,
+ "without.talk.n.complained": 164,
+ "without.talk.n.silent": 169,
+ "without.talk.n.other_luck": 183,
+ "without.talk.n.not_asked": 185,
+ "without.weight.question": [
+  -0.08648648648648649,
+  -0.25217391304347825,
+  0.041456174438687245
+ ],
+ "without.weight.complaint": [
+  -0.10382513661202186,
+  -0.21860828488372094,
+  -0.02898550724637683
+ ],
+ "without.weight.laugh": [
+  0.2896174863387979,
+  0.1513939654227129,
+  0.6237933168316828
+ ],
+ "without.weight.story_luck": [
+  0.08284023668639051,
+  -0.02955847473088849,
+  0.24752475247524752
+ ],
+ "without.weight.laugh_same_luck": [
+  0.39644970414201186,
+  0.17390918902251012,
+  0.8718309859154925
+ ],
+ "without.weight.complaint_same_luck": [
+  -0.029585798816568087,
+  -0.16256257759621934,
+  0.12385605428766396
+ ],
+ "without.weight.laugh_not_asked": [
+  0.27567567567567575,
+  0.04784688995215314,
+  0.6058868092691622
+ ],
+ "without.weight.complaint_not_asked": [
+  -0.11351351351351346,
+  -0.3000136612021858,
+  0.005781186987498359
+ ],
+ "without.far.talk.laughed": [
+  0.44382801664355065,
+  0.3869986766811086,
+  0.4964242230542112
+ ],
+ "without.far.talk.complained": [
+  0.34535367545076284,
+  0.2982186483971543,
+  0.3996872449912377
+ ],
+ "without.far.talk.other_luck": [
+  0.33703190013869627,
+  0.28737875827033826,
+  0.3808098066622542
+ ],
+ "without.far.talk.not_asked": [
+  0.34119278779472956,
+  0.28848816596182175,
+  0.40127775250227476
+ ],
+ "without.weight.question_two_copies": [
+  -0.048648648648648596,
+  -0.20833333333333337,
+  0.08001219512195111
+ ],
+ "without.weight.question_two_copies.fewer": 8,
+ "without.talk.stories.laughed": [
+  0.3219645293315143,
+  0.18992392602771715,
+  0.4794189953865778
+ ],
+ "without.talk.stories.complained": [
+  0.23837209302325582,
+  0.10774768020613865,
+  0.39611715858768876
+ ],
+ "without.talk.stories.silent": [
+  0.23439667128987518,
+  0.11080618828435423,
+  0.3774204906860518
+ ],
+ "without.talk.stories.other_luck": [
+  0.25416666666666665,
+  0.12532591623516978,
+  0.4063820344481923
+ ],
+ "without.talk.stories.not_asked": [
+  0.2565880721220527,
+  0.13981286599945592,
+  0.3945941898772087
+ ],
+ "without.day.times": 48,
+ "without.day.falls": 132,
+ "without.day.pleases": 450,
+ "without.day.changed": 1212,
+ "without.day.lives": 12,
+ "without.day.n.as_it_was": 355,
+ "without.day.n.other_luck": 345,
+ "without.day.n.hurts": 285,
+ "without.day.n.pleases": 676,
+ "without.day.n.surprise": 349,
+ "without.day.n.ordinary": 379,
+ "without.day.n.remembers_it_hurt": 52,
+ "without.day.n.remembers_it_pleased": 339,
+ "without.weight.hurt_day": [
+  -0.17391304347826086,
+  -0.27216510608783384,
+  -0.051850376272687015
+ ],
+ "without.day.hurts.fewer": 7,
+ "without.weight.good_day": [
+  0.9594202898550726,
+  0.6470588235294117,
+  1.2385940402873066
+ ],
+ "without.day.pleases.fewer": 1,
+ "without.weight.surprise": [
+  0.011594202898550732,
+  -0.0759162303664922,
+  0.12411347517730498
+ ],
+ "without.day.surprise.fewer": 5,
+ "without.weight.ordinary": [
+  0.09855072463768111,
+  0.008426966292134797,
+  0.20950293763053776
+ ],
+ "without.day.ordinary.fewer": 4,
+ "without.weight.luck": [
+  -0.028169014084507005,
+  -0.17231034482758617,
+  0.12766101988899162
+ ],
+ "without.weight.luck_size": [
+  0.2084507042253521,
+  0.12031916333852298,
+  0.3022632700700294
+ ],
+ "without.far.day.other_luck": [
+  0.4451530612244898,
+  0.3792667094710506,
+  0.5061005945880354
+ ],
+ "without.far.day.hurts": [
+  0.38903061224489793,
+  0.32928274012387754,
+  0.4475816052227342
+ ],
+ "without.far.day.pleases": [
+  0.6772959183673469,
+  0.5285196234118112,
+  0.8489752957061661
+ ],
+ "without.far.day.surprise": [
+  0.475765306122449,
+  0.40871818237153895,
+  0.5668320140837613
+ ],
+ "without.far.day.ordinary": [
+  0.4451530612244898,
+  0.383006895940837,
+  0.5005903537022418
+ ],
+ "without.think.as_it_was.0": [
+  0.08308240450253031,
+  0.0680682185418421,
+  0.09691492177509545
+ ],
+ "without.think.as_it_was.1": [
+  0.08765019036474214,
+  0.06937055907065574,
+  0.10563821919505008
+ ],
+ "without.think.as_it_was.2": [
+  0.08308950408882887,
+  0.06501903885579648,
+  0.10190435226872037
+ ],
+ "without.think.as_it_was.3": [
+  0.08386667932769917,
+  0.06586356622362301,
+  0.1019881793323385
+ ],
+ "without.think.ordinary.0": [
+  0.08700784344179545,
+  0.07099795517734024,
+  0.10133159973760252
+ ],
+ "without.think.ordinary.1": [
+  0.08647377165134144,
+  0.06970831133476282,
+  0.10240023981880703
+ ],
+ "without.think.ordinary.2": [
+  0.07822880991147793,
+  0.06148292214023381,
+  0.09528153682113981
+ ],
+ "without.think.ordinary.3": [
+  0.07692606701391588,
+  0.06058526402299225,
+  0.0942320866491025
+ ],
+ "without.think.surprise.0": [
+  0.09526433451934885,
+  0.07997415003110231,
+  0.10901446618686997
+ ],
+ "without.think.surprise.1": [
+  0.09894635856890022,
+  0.08465478397274476,
+  0.11310766495721751
+ ],
+ "without.think.surprise.2": [
+  0.09940965433457984,
+  0.08369952201052056,
+  0.11521048235670908
+ ],
+ "without.think.surprise.3": [
+  0.09778054012871665,
+  0.07835280074859045,
+  0.11862716210230284
+ ],
+ "without.speak.as_it_was.0": [
+  0.1752873563218391,
+  0.12883435582822086,
+  0.22086150263299673
+ ],
+ "without.speak.as_it_was.1": [
+  0.17341040462427745,
+  0.12290383080606544,
+  0.22930458389892447
+ ],
+ "without.speak.as_it_was.2": [
+  0.18250950570342206,
+  0.11654044090809547,
+  0.2600040650406504
+ ],
+ "without.speak.as_it_was.3": [
+  0.1834862385321101,
+  0.10832453051643193,
+  0.2679485645933014
+ ],
+ "without.speak.ordinary.0": [
+  0.17032967032967034,
+  0.12391410915356962,
+  0.22318905279503104
+ ],
+ "without.speak.ordinary.1": [
+  0.18156424581005587,
+  0.1374023014697505,
+  0.23919810496899832
+ ],
+ "without.speak.ordinary.2": [
+  0.13565891472868216,
+  0.08954920519354446,
+  0.18103617974477326
+ ],
+ "without.speak.ordinary.3": [
+  0.13488372093023257,
+  0.06541821255811768,
+  0.211545566502463
+ ],
+ "without.speak.surprise.0": [
+  0.2578125,
+  0.20587613918806957,
+  0.30953130622526087
+ ],
+ "without.speak.surprise.1": [
+  0.2471590909090909,
+  0.18850690688191726,
+  0.311485952242897
+ ],
+ "without.speak.surprise.2": [
+  0.245136186770428,
+  0.17131269442776836,
+  0.3254058441558441
+ ],
+ "without.speak.surprise.3": [
+  0.21585903083700442,
+  0.12121212121212122,
+  0.3144153868799372
+ ],
+ "without.surprise.mind": [
+  0.017889779985504936,
+  0.012695490216608513,
+  0.022672108037046546
+ ],
+ "without.surprise.speaks_that_day": [
+  0.08748282967032966,
+  0.032906627383979294,
+  0.13517021513287863
+ ],
+ "without.surprise.speaks_after": [
+  0.08280362047225051,
+  0.0461941632163805,
+  0.12058164219520194
+ ],
+ "without.surprise.speaks_after_luck": [
+  0.056005180585247755,
+  0.006678261333676218,
+  0.10554325624147647
+ ],
+ "without.remembered.n.as_it_was": 433,
+ "without.remembered.n.luck": 446,
+ "without.remembered.n.hurt": 64,
+ "without.remembered.n.least_luck": 133,
+ "without.remembered.n.least_pleased": 334,
+ "without.remembered.n.others_luck": 500,
+ "without.remembered.n.others_hurt": 604,
+ "without.weight.remembered": [
+  -0.8565022421524664,
+  -0.8939060469252343,
+  -0.8151609502320404
+ ],
+ "without.remembered.fewer": 12,
+ "without.weight.remembered_luck": [
+  0.03002309468822162,
+  -0.07830306619292009,
+  0.13602340322370832
+ ],
+ "with.talk.times": 36,
+ "with.talk.lives": 12,
+ "with.talk.told": 144,
+ "with.talk.0.laughed": [
+  0.6944444444444444,
+  0.5555555555555556,
+  0.8333333333333334
+ ],
+ "with.talk.0.complained": [
+  0.9166666666666666,
+  0.8333333333333334,
+  1.0
+ ],
+ "with.talk.0.other_luck": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "with.talk.0.not_asked": [
+  0.2777777777777778,
+  0.1388888888888889,
+  0.4444444444444444
+ ],
+ "with.talk.0.laugh.laughed": [
+  0.6388888888888888,
+  0.4722222222222222,
+  0.8055555555555556
+ ],
+ "with.talk.0.laugh.complained": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "with.talk.0.laugh.silent": [
+  0.19444444444444445,
+  0.05555555555555555,
+  0.3611111111111111
+ ],
+ "with.talk.0.laugh.other_luck": [
+  0.19444444444444445,
+  0.05555555555555555,
+  0.3611111111111111
+ ],
+ "with.talk.0.laugh.not_asked": [
+  0.1111111111111111,
+  0.027777777777777776,
+  0.19444444444444445
+ ],
+ "with.talk.0.complaint.laughed": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "with.talk.0.complaint.complained": [
+  0.8333333333333334,
+  0.75,
+  0.9166666666666666
+ ],
+ "with.talk.0.complaint.silent": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "with.talk.0.complaint.other_luck": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "with.talk.0.complaint.not_asked": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "with.talk.0.well.laughed": [
+  0.8333333333333334,
+  0.6944444444444444,
+  0.9444444444444444
+ ],
+ "with.talk.0.well.complained": [
+  0.16666666666666666,
+  0.05555555555555555,
+  0.3055555555555556
+ ],
+ "with.talk.0.well.silent": [
+  0.5555555555555556,
+  0.4166666666666667,
+  0.6944444444444444
+ ],
+ "with.talk.0.well.other_luck": [
+  0.5555555555555556,
+  0.4166666666666667,
+  0.6944444444444444
+ ],
+ "with.talk.0.well.not_asked": [
+  0.4444444444444444,
+  0.2777777777777778,
+  0.6111111111111112
+ ],
+ "with.talk.1.laughed": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "with.talk.1.complained": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "with.talk.1.other_luck": [
+  0.05555555555555555,
+  0.0,
+  0.1388888888888889
+ ],
+ "with.talk.1.not_asked": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "with.talk.2.laughed": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "with.talk.2.complained": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "with.talk.2.other_luck": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "with.talk.2.not_asked": [
+  0.9444444444444444,
+  0.8611111111111112,
+  1.0
+ ],
+ "with.talk.3.laughed": [
+  0.8055555555555556,
+  0.6666666666666666,
+  0.9444444444444444
+ ],
+ "with.talk.3.complained": [
+  0.8611111111111112,
+  0.7222222222222222,
+  0.9722222222222222
+ ],
+ "with.talk.3.other_luck": [
+  0.7222222222222222,
+  0.5833333333333334,
+  0.8611111111111112
+ ],
+ "with.talk.3.not_asked": [
+  0.8055555555555556,
+  0.6666666666666666,
+  0.9166666666666666
+ ],
+ "with.talk.3.laugh.laughed": [
+  0.2777777777777778,
+  0.16666666666666666,
+  0.4166666666666667
+ ],
+ "with.talk.3.laugh.complained": [
+  0.25,
+  0.1111111111111111,
+  0.4166666666666667
+ ],
+ "with.talk.3.laugh.silent": [
+  0.25,
+  0.08333333333333333,
+  0.4444444444444444
+ ],
+ "with.talk.3.laugh.other_luck": [
+  0.25,
+  0.08333333333333333,
+  0.4166666666666667
+ ],
+ "with.talk.3.laugh.not_asked": [
+  0.2777777777777778,
+  0.1111111111111111,
+  0.4444444444444444
+ ],
+ "with.talk.3.complaint.laughed": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "with.talk.3.complaint.complained": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "with.talk.3.complaint.silent": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "with.talk.3.complaint.other_luck": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "with.talk.3.complaint.not_asked": [
+  0.027777777777777776,
+  0.0,
+  0.08333333333333333
+ ],
+ "with.talk.3.well.laughed": [
+  0.7222222222222222,
+  0.5833333333333334,
+  0.8611111111111112
+ ],
+ "with.talk.3.well.complained": [
+  0.75,
+  0.6388888888888888,
+  0.8611111111111112
+ ],
+ "with.talk.3.well.silent": [
+  0.75,
+  0.5555555555555556,
+  0.9166666666666666
+ ],
+ "with.talk.3.well.other_luck": [
+  0.8055555555555556,
+  0.6944444444444444,
+  0.9166666666666666
+ ],
+ "with.talk.3.well.not_asked": [
+  0.8055555555555556,
+  0.6388888888888888,
+  0.9444444444444444
+ ],
+ "with.talk.4.laughed": [
+  0.6666666666666666,
+  0.5,
+  0.8333333333333334
+ ],
+ "with.talk.4.complained": [
+  0.6944444444444444,
+  0.5555555555555556,
+  0.8333333333333334
+ ],
+ "with.talk.4.other_luck": [
+  0.6666666666666666,
+  0.5,
+  0.8333333333333334
+ ],
+ "with.talk.4.not_asked": [
+  0.9722222222222222,
+  0.9166666666666666,
+  1.0
+ ],
+ "with.talk.5.laughed": [
+  0.6111111111111112,
+  0.4444444444444444,
+  0.7777777777777778
+ ],
+ "with.talk.5.complained": [
+  0.6944444444444444,
+  0.5277777777777778,
+  0.8333333333333334
+ ],
+ "with.talk.5.other_luck": [
+  0.5277777777777778,
+  0.3333333333333333,
+  0.6944444444444444
+ ],
+ "with.talk.5.not_asked": [
+  0.5833333333333334,
+  0.4444444444444444,
+  0.7222222222222222
+ ],
+ "with.talk.n.laughed": 233,
+ "with.talk.n.complained": 201,
+ "with.talk.n.silent": 215,
+ "with.talk.n.other_luck": 194,
+ "with.talk.n.not_asked": 218,
+ "with.weight.question": [
+  -0.013761467889908285,
+  -0.11646832729691774,
+  0.08609556976478644
+ ],
+ "with.weight.complaint": [
+  0.03608247422680422,
+  -0.1250140134529148,
+  0.18107752360203336
+ ],
+ "with.weight.laugh": [
+  0.2010309278350515,
+  0.06967894474863126,
+  0.41176470588235303
+ ],
+ "with.weight.story_luck": [
+  -0.0976744186046512,
+  -0.19631971874387202,
+  0.037735849056603765
+ ],
+ "with.weight.laugh_same_luck": [
+  0.08372093023255811,
+  -0.013275811209439546,
+  0.29245858260469393
+ ],
+ "with.weight.complaint_same_luck": [
+  -0.06511627906976747,
+  -0.16250153940886697,
+  0.04395777178796051
+ ],
+ "with.weight.laugh_not_asked": [
+  0.0688073394495412,
+  -0.02236781278571644,
+  0.23076923076923084
+ ],
+ "with.weight.complaint_not_asked": [
+  -0.07798165137614677,
+  -0.17500000000000004,
+  -0.003830689218128621
+ ],
+ "with.far.talk.laughed": [
+  0.3635077793493635,
+  0.30864197530864196,
+  0.42670583929733247
+ ],
+ "with.far.talk.complained": [
+  0.3592644978783593,
+  0.29136106339562606,
+  0.42702809248144336
+ ],
+ "with.far.talk.other_luck": [
+  0.32673267326732675,
+  0.26900584795321636,
+  0.391304347826087
+ ],
+ "with.far.talk.not_asked": [
+  0.3521923620933522,
+  0.2773600594660653,
+  0.42668428005284015
+ ],
+ "with.weight.question_two_copies": [
+  -0.06192660550458717,
+  -0.150289961842155,
+  0.029197080291970767
+ ],
+ "with.weight.question_two_copies.fewer": 8,
+ "with.talk.stories.laughed": [
+  0.31657608695652173,
+  0.2069846902381269,
+  0.44196590320910967
+ ],
+ "with.talk.stories.complained": [
+  0.2851063829787234,
+  0.15740440115440116,
+  0.4350389623199842
+ ],
+ "with.talk.stories.silent": [
+  0.3041018387553041,
+  0.17655357713920236,
+  0.4439038591259275
+ ],
+ "with.talk.stories.other_luck": [
+  0.282798833819242,
+  0.16516258349133178,
+  0.4157724026669975
+ ],
+ "with.talk.stories.not_asked": [
+  0.296195652173913,
+  0.17639252795583213,
+  0.4370725148019517
+ ],
+ "with.day.times": 48,
+ "with.day.falls": 127,
+ "with.day.pleases": 263,
+ "with.day.changed": 1280,
+ "with.day.lives": 12,
+ "with.day.n.as_it_was": 433,
+ "with.day.n.other_luck": 416,
+ "with.day.n.hurts": 267,
+ "with.day.n.pleases": 568,
+ "with.day.n.surprise": 420,
+ "with.day.n.ordinary": 445,
+ "with.day.n.remembers_it_hurt": 147,
+ "with.day.n.remembers_it_pleased": 413,
+ "with.weight.hurt_day": [
+  -0.35817307692307687,
+  -0.4677825769521017,
+  -0.24622922303826825
+ ],
+ "with.day.hurts.fewer": 12,
+ "with.weight.good_day": [
+  0.3653846153846154,
+  0.1846134663341646,
+  0.5658051378446114
+ ],
+ "with.day.pleases.fewer": 2,
+ "with.weight.surprise": [
+  0.009615384615384581,
+  -0.13502109704641352,
+  0.18812014265942717
+ ],
+ "with.day.surprise.fewer": 7,
+ "with.weight.ordinary": [
+  0.06971153846153855,
+  -0.018569145909031207,
+  0.15903751369112815
+ ],
+ "with.day.ordinary.fewer": 1,
+ "with.weight.luck": [
+  -0.03926096997690531,
+  -0.1259680631788601,
+  0.04136332554108428
+ ],
+ "with.weight.luck_size": [
+  0.11316397228637413,
+  0.06829268292682927,
+  0.17045454545454544
+ ],
+ "with.far.day.other_luck": [
+  0.41198501872659177,
+  0.3395533922320387,
+  0.4846627575529575
+ ],
+ "with.far.day.hurts": [
+  0.5118601747815231,
+  0.42563766388557805,
+  0.5997290199779989
+ ],
+ "with.far.day.pleases": [
+  0.484394506866417,
+  0.38350401583224947,
+  0.5806451612903226
+ ],
+ "with.far.day.surprise": [
+  0.45692883895131087,
+  0.39561615248499765,
+  0.5122905770802187
+ ],
+ "with.far.day.ordinary": [
+  0.4394506866416979,
+  0.3751552413039658,
+  0.5069554495112266
+ ],
+ "with.think.as_it_was.0": [
+  0.08149742973496228,
+  0.06813618010880455,
+  0.09685021423498723
+ ],
+ "with.think.as_it_was.1": [
+  0.08864409905605017,
+  0.07338137862652112,
+  0.10635071291040556
+ ],
+ "with.think.as_it_was.2": [
+  0.08190575177713023,
+  0.06416198113421065,
+  0.10323466619068902
+ ],
+ "with.think.as_it_was.3": [
+  0.0852592577429326,
+  0.06733359956386738,
+  0.10329038815311135
+ ],
+ "with.think.ordinary.0": [
+  0.08811029682428137,
+  0.07347514588392431,
+  0.10478267318174139
+ ],
+ "with.think.ordinary.1": [
+  0.09105943670442017,
+  0.07395407638483065,
+  0.10997133315521343
+ ],
+ "with.think.ordinary.2": [
+  0.0827188809067991,
+  0.06462400999355462,
+  0.10262981002819654
+ ],
+ "with.think.ordinary.3": [
+  0.08463738184129002,
+  0.06750160673651405,
+  0.10279246030978843
+ ],
+ "with.think.surprise.0": [
+  0.09345355814031442,
+  0.07943864562820295,
+  0.10944207696573546
+ ],
+ "with.think.surprise.1": [
+  0.10183276245515495,
+  0.08488221587210312,
+  0.12021088316128693
+ ],
+ "with.think.surprise.2": [
+  0.09613565242704315,
+  0.07961711053615471,
+  0.11366518256729721
+ ],
+ "with.think.surprise.3": [
+  0.08883477987668381,
+  0.07685594715690294,
+  0.10140477726981494
+ ],
+ "with.speak.as_it_was.0": [
+  0.1794871794871795,
+  0.13636363636363635,
+  0.2341054395770633
+ ],
+ "with.speak.as_it_was.1": [
+  0.16964285714285715,
+  0.11548234613158402,
+  0.2228989872533612
+ ],
+ "with.speak.as_it_was.2": [
+  0.17586206896551723,
+  0.12758187990946612,
+  0.22402733136428787
+ ],
+ "with.speak.as_it_was.3": [
+  0.20297029702970298,
+  0.11954000448229495,
+  0.27848416147112537
+ ],
+ "with.speak.ordinary.0": [
+  0.19008264462809918,
+  0.14984592312993358,
+  0.2309833742402992
+ ],
+ "with.speak.ordinary.1": [
+  0.2,
+  0.13689123376623377,
+  0.2777777777777778
+ ],
+ "with.speak.ordinary.2": [
+  0.1872791519434629,
+  0.11764212396367943,
+  0.27007299270072993
+ ],
+ "with.speak.ordinary.3": [
+  0.15566037735849056,
+  0.09008651508651508,
+  0.22072072072072071
+ ],
+ "with.speak.surprise.0": [
+  0.2273972602739726,
+  0.17856396736967767,
+  0.2857142857142857
+ ],
+ "with.speak.surprise.1": [
+  0.19642857142857142,
+  0.15507644799276946,
+  0.23417721518987342
+ ],
+ "with.speak.surprise.2": [
+  0.21379310344827587,
+  0.15355379890809828,
+  0.27160829307568435
+ ],
+ "with.speak.surprise.3": [
+  0.15228426395939088,
+  0.07136699507389163,
+  0.2233218948778037
+ ],
+ "with.surprise.mind": [
+  0.009635918034262184,
+  0.0036096257799638804,
+  0.0161312407778487
+ ],
+ "with.surprise.speaks_that_day": [
+  0.037314615645873433,
+  -0.0069121095739989955,
+  0.0857036397692185
+ ],
+ "with.surprise.speaks_after": [
+  0.007643209533150841,
+  -0.04668079783721333,
+  0.053602837547643896
+ ],
+ "with.surprise.speaks_after_luck": [
+  0.02430133657351155,
+  -0.008694671559017144,
+  0.06074177434243463
+ ],
+ "with.remembered.n.as_it_was": 495,
+ "with.remembered.n.luck": 492,
+ "with.remembered.n.hurt": 155,
+ "with.remembered.n.least_luck": 109,
+ "with.remembered.n.least_pleased": 271,
+ "with.remembered.n.others_luck": 465,
+ "with.remembered.n.others_hurt": 608,
+ "with.weight.remembered": [
+  -0.6849593495934959,
+  -0.74373795761079,
+  -0.6280477797939905
+ ],
+ "with.remembered.fewer": 12,
+ "with.weight.remembered_luck": [
+  -0.0060606060606061,
+  -0.07333397683397685,
+  0.06791631239527247
+ ],
+ "with.want.n": 27,
+ "with.want.toward": 24,
+ "with.want.mean": [
+  0.1233284853171977,
+  0.0841447201397451,
+  0.16166368264239983
+ ],
+ "with.want.in_silent_week": 16,
+ "with.want.in_silent_week.mean": 0.09929901569850198,
+ "with.want.out_of_it.mean": 0.15828044112620965,
+ "with less without.hurts": [
+  -0.184260033444816,
+  -0.36217707895583917,
+  -0.024417644910774895
+ ],
+ "with less without.pleases": [
+  -0.5940356744704571,
+  -0.957843461977752,
+  -0.20104011432386373
+ ],
+ "with less without.remembers_it_hurt": [
+  0.17154289255897048,
+  0.10590823242461662,
+  0.23780098335237151
+ ]
+}

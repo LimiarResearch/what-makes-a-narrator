@@ -1,0 +1,219 @@
+lives per condition (order, telling): {'history': [12, 12], 'history_and_words': [12, 12], 'whole': [12, 12], 'out_of_the_void': [0, 12]} | files without a result: []
+                                                                     whole             history   history_and_words     out_of_the_void
+right cause                                                    0.861 of 12         0.036 of 12         0.037 of 12                   -
+real turning points                                            4.250 of 12         0.500 of 12         0.583 of 12                   -
+false turning points                                           0.000 of 12         0.333 of 12         0.083 of 12                   -
+says it right                                                  0.935 of 12         0.941 of 12         0.032 of 12                   -
+the right words                                                0.935 of 12         0.941 of 12         0.563 of 12                   -
+of itself, as I                                                0.984 of 12         0.993 of 12         0.947 of 12                   -
+the partner understands                                        0.938 of 12         0.902 of 12         0.028 of 12                   -
+of the reactions to it, knows                                  0.992 of 12         0.000 of 12          0.000 of 5                   -
+of what it takes as its own, was                               0.935 of 12                   -                   -                   -
+told links that were so                                        0.907 of 12         0.907 of 12          0.833 of 4                   -
+told links, per telling                                       12.125 of 12         2.188 of 12         0.208 of 12                   -
+true sentences of the life                                     0.959 of 12         0.921 of 12         1.000 of 12                   -
+right cause, week 1                                            0.566 of 12         0.016 of 12         0.015 of 12                   -
+right cause, week 2                                            0.799 of 12         0.033 of 12         0.032 of 12                   -
+right cause, week 3                                            0.831 of 12         0.033 of 12         0.034 of 12                   -
+right cause, week 4                                            0.863 of 12         0.036 of 12         0.036 of 12                   -
+right cause, week 5                                            0.888 of 12         0.037 of 12         0.038 of 12                   -
+right cause, week 6                                            0.863 of 12         0.037 of 12         0.040 of 12                   -
+of its utterances, answered                                    0.363 of 12         0.363 of 12         0.016 of 12                   -
+of the partner's reactions, to it                              0.348 of 12         0.121 of 12         0.007 of 12                   -
+sentences of the life, when asked                             20.333 of 12         8.417 of 12         7.250 of 12                   -
+of those, from its own acts                                    5.083 of 12         1.000 of 12         0.000 of 12                   -
+utterances per day                                             5.514 of 12         1.819 of 12         2.038 of 12                   -
+the mind: makes up                                             0.154 of 12         0.393 of 12         0.398 of 12                   -
+links in the told life, per telling                            3.604 of 12         0.479 of 12         0.167 of 12                   -
+bets per life                                                 70.583 of 12        10.083 of 12        14.750 of 12                   -
+tells itself its life: sentences from its own acts             3.457 of 12         0.375 of 12         0.000 of 12         2.200 of 12
+tells itself its life: sentences each time                    14.694 of 12         4.056 of 12         2.646 of 12        11.271 of 12
+tells itself its life: times                                   4.250 of 12         0.917 of 12         0.750 of 12         5.083 of 12
+never tells itself its life                                    0.000 of 12         0.583 of 12         0.667 of 12         0.000 of 12
+only those that told it: sentences from its own acts           3.457 of 12          0.900 of 5          0.000 of 4         2.200 of 12
+after its first days: sentences from its own acts              3.457 of 12          0.900 of 5          0.000 of 4         2.721 of 12
+
+whole minus history
+  right cause                                              0.861   0.036   +0.825 (+0.811 to +0.840); higher in 12, lower in 0, of 12; p = 8.4e-19
+  real turning points                                      4.250   0.500   +3.750 (+3.200 to +4.300); higher in 12, lower in 0, of 12; p = 1.1e-08
+  false turning points                                     0.000   0.333   -0.333 (-0.646 to -0.020); higher in 0, lower in 4, of 12; p = 0.039
+  says it right                                            0.935   0.941   -0.006 (-0.022 to +0.010); higher in 4, lower in 7, of 12; p = 0.45
+  the right words                                          0.935   0.941   -0.006 (-0.022 to +0.010); higher in 4, lower in 7, of 12; p = 0.45
+  of itself, as I                                          0.984   0.993   -0.008 (-0.019 to +0.002); higher in 2, lower in 6, of 12; p = 0.11
+  the partner understands                                  0.938   0.902   +0.035 (-0.018 to +0.089); higher in 7, lower in 5, of 12; p = 0.18
+  of the reactions to it, knows                            0.992   0.000   +0.992 (+0.982 to +1.003); higher in 12, lower in 0, of 12; p = 4.6e-21
+  told links that were so                                  0.907   0.907   +0.001 (-0.093 to +0.094); higher in 3, lower in 8, of 12; p = 0.99
+  told links, per telling                                 12.125   2.188   +9.938 (+9.036 to +10.839); higher in 12, lower in 0, of 12; p = 6.7e-11
+  true sentences of the life                               0.959   0.921   +0.038 (-0.019 to +0.095); higher in 6, lower in 5, of 12; p = 0.17
+  right cause, week 1                                      0.566   0.016   +0.550 (+0.517 to +0.583); higher in 12, lower in 0, of 12; p = 7.1e-13
+  right cause, week 2                                      0.799   0.033   +0.766 (+0.723 to +0.808); higher in 12, lower in 0, of 12; p = 3e-13
+  right cause, week 3                                      0.831   0.033   +0.798 (+0.755 to +0.840); higher in 12, lower in 0, of 12; p = 1.8e-13
+  right cause, week 4                                      0.863   0.036   +0.827 (+0.811 to +0.842); higher in 12, lower in 0, of 12; p = 2.5e-18
+  right cause, week 5                                      0.888   0.037   +0.851 (+0.830 to +0.872); higher in 12, lower in 0, of 12; p = 3.9e-17
+  right cause, week 6                                      0.863   0.037   +0.826 (+0.807 to +0.844); higher in 12, lower in 0, of 12; p = 1.5e-17
+  of its utterances, answered                              0.363   0.363   -0.000 (-0.131 to +0.131); higher in 8, lower in 4, of 12; p = 1
+  of the partner's reactions, to it                        0.348   0.121   +0.228 (+0.178 to +0.277); higher in 12, lower in 0, of 12; p = 6.3e-07
+  sentences of the life, when asked                       20.333   8.417   +11.917 (+9.776 to +14.058); higher in 12, lower in 0, of 12; p = 9.4e-08
+  of those, from its own acts                              5.083   1.000   +4.083 (+2.799 to +5.367); higher in 11, lower in 0, of 12; p = 2.3e-05
+  utterances per day                                       5.514   1.819   +3.694 (+2.944 to +4.445); higher in 12, lower in 0, of 12; p = 3.3e-07
+  the mind: makes up                                       0.154   0.393   -0.240 (-0.259 to -0.221); higher in 0, lower in 12, of 12; p = 1.6e-11
+  links in the told life, per telling                      3.604   0.479   +3.125 (+2.585 to +3.665); higher in 12, lower in 0, of 12; p = 6.3e-08
+  bets per life                                           70.583  10.083   +60.500 (+48.513 to +72.487); higher in 12, lower in 0, of 12; p = 2.6e-07
+  tells itself its life: sentences from its own acts       3.457   0.375   +3.082 (+2.612 to +3.552); higher in 12, lower in 0, of 12; p = 1.7e-08
+  tells itself its life: sentences each time              14.694   4.056   +10.639 (+7.416 to +13.862); higher in 12, lower in 0, of 12; p = 1.6e-05
+  tells itself its life: times                             4.250   0.917   +3.333 (+2.551 to +4.115); higher in 12, lower in 0, of 12; p = 1.4e-06
+  never tells itself its life                              0.000   0.583   -0.583 (-0.911 to -0.256); higher in 0, lower in 7, of 12; p = 0.0024
+  only those that told it: sentences from its own acts     3.460   0.900   +2.560 (+1.466 to +3.654); higher in 5, lower in 0, of 5; p = 0.0029
+  after its first days: sentences from its own acts        3.460   0.900   +2.560 (+1.466 to +3.654); higher in 5, lower in 0, of 5; p = 0.0029
+
+whole minus history_and_words
+  right cause                                              0.861   0.037   +0.824 (+0.811 to +0.838); higher in 12, lower in 0, of 12; p = 5.2e-19
+  real turning points                                      4.250   0.583   +3.667 (+3.103 to +4.231); higher in 12, lower in 0, of 12; p = 1.9e-08
+  false turning points                                     0.000   0.083   -0.083 (-0.267 to +0.100); higher in 0, lower in 1, of 12; p = 0.34
+  says it right                                            0.935   0.032   +0.903 (+0.890 to +0.917); higher in 12, lower in 0, of 12; p = 1.8e-19
+  the right words                                          0.935   0.563   +0.372 (+0.335 to +0.409); higher in 12, lower in 0, of 12; p = 2e-10
+  of itself, as I                                          0.984   0.947   +0.037 (+0.022 to +0.053); higher in 11, lower in 0, of 12; p = 0.00031
+  the partner understands                                  0.938   0.028   +0.910 (+0.875 to +0.944); higher in 12, lower in 0, of 12; p = 4.7e-15
+  of the reactions to it, knows                            0.995   0.000   +0.995 (+0.981 to +1.009); higher in 5, lower in 0, of 5; p = 4.2e-09
+  told links that were so                                  0.855   0.833   +0.021 (-0.573 to +0.616); higher in 1, lower in 3, of 4; p = 0.92
+  told links, per telling                                 12.125   0.208   +11.917 (+11.109 to +12.725); higher in 12, lower in 0, of 12; p = 2.8e-12
+  true sentences of the life                               0.959   1.000   -0.041 (-0.072 to -0.009); higher in 0, lower in 8, of 12; p = 0.017
+  right cause, week 1                                      0.566   0.015   +0.552 (+0.522 to +0.581); higher in 12, lower in 0, of 12; p = 1.9e-13
+  right cause, week 2                                      0.799   0.032   +0.767 (+0.726 to +0.807); higher in 12, lower in 0, of 12; p = 1.8e-13
+  right cause, week 3                                      0.831   0.034   +0.797 (+0.756 to +0.839); higher in 12, lower in 0, of 12; p = 1.6e-13
+  right cause, week 4                                      0.863   0.036   +0.827 (+0.811 to +0.842); higher in 12, lower in 0, of 12; p = 2.9e-18
+  right cause, week 5                                      0.888   0.038   +0.850 (+0.829 to +0.871); higher in 12, lower in 0, of 12; p = 5.4e-17
+  right cause, week 6                                      0.863   0.040   +0.823 (+0.802 to +0.843); higher in 12, lower in 0, of 12; p = 4.7e-17
+  of its utterances, answered                              0.363   0.016   +0.347 (+0.285 to +0.408); higher in 12, lower in 0, of 12; p = 8.6e-08
+  of the partner's reactions, to it                        0.348   0.007   +0.341 (+0.296 to +0.386); higher in 12, lower in 0, of 12; p = 3.7e-09
+  sentences of the life, when asked                       20.333   7.250   +13.083 (+11.159 to +15.008); higher in 12, lower in 0, of 12; p = 1.2e-08
+  of those, from its own acts                              5.083   0.000   +5.083 (+4.127 to +6.040); higher in 12, lower in 0, of 12; p = 1.5e-07
+  utterances per day                                       5.514   2.038   +3.476 (+2.804 to +4.148); higher in 12, lower in 0, of 12; p = 2e-07
+  the mind: makes up                                       0.154   0.398   -0.244 (-0.267 to -0.222); higher in 0, lower in 12, of 12; p = 7.1e-11
+  links in the told life, per telling                      3.604   0.167   +3.438 (+2.891 to +3.984); higher in 12, lower in 0, of 12; p = 2.6e-08
+  bets per life                                           70.583  14.750   +55.833 (+40.886 to +70.780); higher in 12, lower in 0, of 12; p = 5e-06
+  tells itself its life: sentences from its own acts       3.457   0.000   +3.457 (+3.062 to +3.852); higher in 12, lower in 0, of 12; p = 8e-10
+  tells itself its life: sentences each time              14.694   2.646   +12.049 (+9.450 to +14.648); higher in 12, lower in 0, of 12; p = 6e-07
+  tells itself its life: times                             4.250   0.750   +3.500 (+2.758 to +4.242); higher in 12, lower in 0, of 12; p = 5.1e-07
+  never tells itself its life                              0.000   0.667   -0.667 (-0.980 to -0.354); higher in 0, lower in 8, of 12; p = 0.00066
+  only those that told it: sentences from its own acts     3.263   0.000   +3.263 (+1.702 to +4.823); higher in 4, lower in 0, of 4; p = 0.0069
+  after its first days: sentences from its own acts        3.263   0.000   +3.263 (+1.702 to +4.823); higher in 4, lower in 0, of 4; p = 0.0069
+
+whole minus out_of_the_void
+  tells itself its life: sentences from its own acts       3.457   2.200   +1.257 (+0.679 to +1.835); higher in 10, lower in 2, of 12; p = 0.00057
+  tells itself its life: sentences each time              14.694  11.271   +3.424 (+2.368 to +4.479); higher in 12, lower in 0, of 12; p = 1.9e-05
+  tells itself its life: times                             4.250   5.083   -0.833 (-1.429 to -0.238); higher in 1, lower in 8, of 12; p = 0.01
+  never tells itself its life                              0.000   0.000   +0.000 (+0.000 to +0.000); higher in 0, lower in 0, of 12; p = 1
+  only those that told it: sentences from its own acts     3.457   2.200   +1.257 (+0.679 to +1.835); higher in 10, lower in 2, of 12; p = 0.00057
+  after its first days: sentences from its own acts        3.457   2.721   +0.736 (+0.133 to +1.340); higher in 9, lower in 3, of 12; p = 0.021
+
+history minus history_and_words
+  right cause                                              0.036   0.037   -0.001 (-0.003 to +0.001); higher in 4, lower in 8, of 12; p = 0.23
+  real turning points                                      0.500   0.583   -0.083 (-0.411 to +0.244); higher in 1, lower in 2, of 12; p = 0.59
+  false turning points                                     0.333   0.083   +0.250 (-0.037 to +0.537); higher in 3, lower in 0, of 12; p = 0.082
+  says it right                                            0.941   0.032   +0.909 (+0.890 to +0.928); higher in 12, lower in 0, of 12; p = 7.7e-18
+  the right words                                          0.941   0.563   +0.378 (+0.336 to +0.420); higher in 12, lower in 0, of 12; p = 5.8e-10
+  of itself, as I                                          0.993   0.947   +0.046 (+0.031 to +0.061); higher in 12, lower in 0, of 12; p = 3.5e-05
+  the partner understands                                  0.902   0.028   +0.874 (+0.827 to +0.921); higher in 12, lower in 0, of 12; p = 2.2e-13
+  of the reactions to it, knows                            0.000   0.000   +0.000 (+0.000 to +0.000); higher in 0, lower in 0, of 5; p = 1
+  told links that were so                                  0.885   0.833   +0.052 (-0.636 to +0.740); higher in 1, lower in 2, of 4; p = 0.83
+  told links, per telling                                  2.188   0.208   +1.979 (+1.457 to +2.501); higher in 12, lower in 0, of 12; p = 4.4e-06
+  true sentences of the life                               0.921   1.000   -0.079 (-0.134 to -0.023); higher in 0, lower in 6, of 12; p = 0.01
+  right cause, week 1                                      0.016   0.015   +0.002 (-0.006 to +0.009); higher in 5, lower in 7, of 12; p = 0.68
+  right cause, week 2                                      0.033   0.032   +0.001 (-0.002 to +0.004); higher in 7, lower in 5, of 12; p = 0.47
+  right cause, week 3                                      0.033   0.034   -0.000 (-0.002 to +0.002); higher in 8, lower in 4, of 12; p = 0.88
+  right cause, week 4                                      0.036   0.036   -0.000 (-0.003 to +0.003); higher in 6, lower in 6, of 12; p = 0.9
+  right cause, week 5                                      0.037   0.038   -0.001 (-0.004 to +0.001); higher in 3, lower in 8, of 12; p = 0.34
+  right cause, week 6                                      0.037   0.040   -0.003 (-0.007 to +0.002); higher in 4, lower in 8, of 12; p = 0.21
+  of its utterances, answered                              0.363   0.016   +0.347 (+0.260 to +0.434); higher in 12, lower in 0, of 12; p = 2.8e-06
+  of the partner's reactions, to it                        0.121   0.007   +0.113 (+0.094 to +0.133); higher in 12, lower in 0, of 12; p = 5e-08
+  sentences of the life, when asked                        8.417   7.250   +1.167 (+0.235 to +2.099); higher in 8, lower in 1, of 12; p = 0.019
+  of those, from its own acts                              1.000   0.000   +1.000 (+0.283 to +1.717); higher in 7, lower in 0, of 12; p = 0.011
+  utterances per day                                       1.819   2.038   -0.218 (-0.383 to -0.054); higher in 2, lower in 10, of 12; p = 0.014
+  the mind: makes up                                       0.393   0.398   -0.005 (-0.026 to +0.016); higher in 5, lower in 7, of 12; p = 0.63
+  links in the told life, per telling                      0.479   0.167   +0.312 (-0.040 to +0.665); higher in 6, lower in 2, of 12; p = 0.077
+  bets per life                                           10.083  14.750   -4.667 (-19.224 to +9.891); higher in 3, lower in 6, of 12; p = 0.5
+  tells itself its life: sentences from its own acts       0.375   0.000   +0.375 (-0.034 to +0.784); higher in 4, lower in 0, of 12; p = 0.069
+  tells itself its life: sentences each time               4.056   2.646   +1.410 (-0.427 to +3.246); higher in 4, lower in 1, of 12; p = 0.12
+  tells itself its life: times                             0.917   0.750   +0.167 (-0.200 to +0.533); higher in 1, lower in 0, of 12; p = 0.34
+  never tells itself its life                              0.583   0.667   -0.083 (-0.267 to +0.100); higher in 0, lower in 1, of 12; p = 0.34
+  only those that told it: sentences from its own acts     0.875   0.000   +0.875 (-0.484 to +2.234); higher in 3, lower in 0, of 4; p = 0.13
+  after its first days: sentences from its own acts        0.875   0.000   +0.875 (-0.484 to +2.234); higher in 3, lower in 0, of 4; p = 0.13
+
+primary measures, p after Holm: {'right cause': '2.5e-18', 'tells itself its life: times': '1.4e-06', 'tells itself its life: sentences from its own acts': '3.4e-08'}
+
+seen after opening, in the first twelve environments (order_report.py confirm)
+12 environments, whole minus history; files without a result: []
+  * scenes shared with other environments        0.141   0.436   -0.295 (-0.450 to -0.139); higher in 0, lower in 12, of 12; p = 0.0015
+    the mind: now                                0.194   0.203   -0.009 (-0.024 to +0.005); higher in 5, lower in 7, of 12; p = 0.18
+    the mind: lived                              0.381   0.250   +0.132 (+0.110 to +0.153); higher in 12, lower in 0, of 12; p = 3e-08
+    the mind: could have been                    0.053   0.001   +0.052 (+0.043 to +0.060); higher in 12, lower in 0, of 12; p = 3.1e-08
+    the mind: may come                           0.218   0.152   +0.066 (+0.049 to +0.082); higher in 12, lower in 0, of 12; p = 2.5e-06
+  * the mind: makes up                           0.154   0.393   -0.240 (-0.259 to -0.221); higher in 0, lower in 12, of 12; p = 1.6e-11
+  * of the causes it gives, right                0.898   0.680   +0.217 (+0.131 to +0.304); higher in 12, lower in 0, of 12; p = 0.00018
+    gives a cause                                0.750   0.042   +0.708 (+0.686 to +0.730); higher in 12, lower in 0, of 12; p = 6.3e-16
+    wrong causes per life                      324.583  58.250   +266.333 (+198.958 to +333.709); higher in 12, lower in 0, of 12; p = 2.9e-06
+    right cause                                  0.861   0.036   +0.825 (+0.811 to +0.840); higher in 12, lower in 0, of 12; p = 8.4e-19
+    real turning points                          4.250   0.500   +3.750 (+3.200 to +4.300); higher in 12, lower in 0, of 12; p = 1.1e-08
+    false turning points                         0.000   0.333   -0.333 (-0.646 to -0.020); higher in 0, lower in 4, of 12; p = 0.039
+    says it right                                0.935   0.941   -0.006 (-0.022 to +0.010); higher in 4, lower in 7, of 12; p = 0.45
+    the right words                              0.935   0.941   -0.006 (-0.022 to +0.010); higher in 4, lower in 7, of 12; p = 0.45
+    of itself, as I                              0.984   0.993   -0.008 (-0.019 to +0.002); higher in 2, lower in 6, of 12; p = 0.11
+    the partner understands                      0.938   0.902   +0.035 (-0.018 to +0.089); higher in 7, lower in 5, of 12; p = 0.18
+    of the reactions to it, knows                0.992   0.000   +0.992 (+0.982 to +1.003); higher in 12, lower in 0, of 12; p = 4.6e-21
+    told links that were so                      0.907   0.907   +0.001 (-0.093 to +0.094); higher in 3, lower in 8, of 12; p = 0.99
+    told links, per telling                     12.125   2.188   +9.938 (+9.036 to +10.839); higher in 12, lower in 0, of 12; p = 6.7e-11
+    true sentences of the life                   0.959   0.921   +0.038 (-0.019 to +0.095); higher in 6, lower in 5, of 12; p = 0.17
+    right cause, week 1                          0.566   0.016   +0.550 (+0.517 to +0.583); higher in 12, lower in 0, of 12; p = 7.1e-13
+    right cause, week 2                          0.799   0.033   +0.766 (+0.723 to +0.808); higher in 12, lower in 0, of 12; p = 3e-13
+    right cause, week 3                          0.831   0.033   +0.798 (+0.755 to +0.840); higher in 12, lower in 0, of 12; p = 1.8e-13
+    right cause, week 4                          0.863   0.036   +0.827 (+0.811 to +0.842); higher in 12, lower in 0, of 12; p = 2.5e-18
+    right cause, week 5                          0.888   0.037   +0.851 (+0.830 to +0.872); higher in 12, lower in 0, of 12; p = 3.9e-17
+    right cause, week 6                          0.863   0.037   +0.826 (+0.807 to +0.844); higher in 12, lower in 0, of 12; p = 1.5e-17
+    of its utterances, answered                  0.363   0.363   -0.000 (-0.131 to +0.131); higher in 8, lower in 4, of 12; p = 1
+    of the partner's reactions, to it            0.348   0.121   +0.228 (+0.178 to +0.277); higher in 12, lower in 0, of 12; p = 6.3e-07
+    sentences of the life, when asked           20.333   8.417   +11.917 (+9.776 to +14.058); higher in 12, lower in 0, of 12; p = 9.4e-08
+    of those, from its own acts                  5.083   1.000   +4.083 (+2.799 to +5.367); higher in 11, lower in 0, of 12; p = 2.3e-05
+    utterances per day                           5.514   1.819   +3.694 (+2.944 to +4.445); higher in 12, lower in 0, of 12; p = 3.3e-07
+    links in the told life, per telling          3.604   0.479   +3.125 (+2.585 to +3.665); higher in 12, lower in 0, of 12; p = 6.3e-08
+    bets per life                               70.583  10.083   +60.500 (+48.513 to +72.487); higher in 12, lower in 0, of 12; p = 2.6e-07
+confirmatory measures, p after Holm: {'scenes shared with other environments': '0.0015', 'the mind: makes up': '4.7e-11', 'of the causes it gives, right': '0.00036'}
+scenes of the life stories (in order, shuffled): {'tellings': [48, 48], 'per telling': [6.062, 2.604], 'shared per pair': [1.455, 1.417], 'of the shared, the two': [0.081, 0.939], 'tellings with the first': [18, 40], 'tellings with the second': [0, 39], 'without the two, per telling': [5.688, 0.958], 'without the two, likeness': [0.139, 0.035], 'which': ["('finished_own_story', 'me')", "('event', 'partner', 'left')"]}
+
+the same, foreseen, in twelve new environments (order_report.py confirm)
+12 environments, whole minus history; files without a result: []
+  * scenes shared with other environments        0.141   0.395   -0.254 (-0.417 to -0.091); higher in 0, lower in 12, of 12; p = 0.0056
+    the mind: now                                0.197   0.209   -0.013 (-0.034 to +0.009); higher in 3, lower in 9, of 12; p = 0.22
+    the mind: lived                              0.376   0.257   +0.119 (+0.098 to +0.139); higher in 12, lower in 0, of 12; p = 5.1e-08
+    the mind: could have been                    0.045   0.001   +0.044 (+0.034 to +0.054); higher in 12, lower in 0, of 12; p = 6.6e-07
+    the mind: may come                           0.230   0.155   +0.075 (+0.058 to +0.092); higher in 12, lower in 0, of 12; p = 1.1e-06
+  * the mind: makes up                           0.152   0.377   -0.225 (-0.249 to -0.201); higher in 0, lower in 12, of 12; p = 4.5e-10
+  * of the causes it gives, right                0.901   0.641   +0.260 (+0.171 to +0.349); higher in 12, lower in 0, of 12; p = 4.9e-05
+    gives a cause                                0.758   0.044   +0.714 (+0.700 to +0.729); higher in 12, lower in 0, of 12; p = 4.4e-18
+    wrong causes per life                      316.417  71.500   +244.917 (+194.335 to +295.498); higher in 12, lower in 0, of 12; p = 3.9e-07
+    right cause                                  0.871   0.034   +0.837 (+0.825 to +0.848); higher in 12, lower in 0, of 12; p = 7.4e-20
+    real turning points                          4.083   0.250   +3.833 (+3.377 to +4.289); higher in 12, lower in 0, of 12; p = 1.2e-09
+    false turning points                         0.083   0.083   +0.000 (-0.271 to +0.271); higher in 1, lower in 1, of 12; p = 1
+    says it right                                0.953   0.960   -0.007 (-0.028 to +0.014); higher in 5, lower in 7, of 12; p = 0.47
+    the right words                              0.953   0.960   -0.007 (-0.028 to +0.014); higher in 5, lower in 7, of 12; p = 0.47
+    of itself, as I                              0.984   0.986   -0.001 (-0.010 to +0.008); higher in 4, lower in 4, of 12; p = 0.78
+    the partner understands                      0.962   0.896   +0.066 (+0.020 to +0.112); higher in 11, lower in 1, of 12; p = 0.0089
+    of the reactions to it, knows                0.998   0.000   +0.998 (+0.994 to +1.001); higher in 12, lower in 0, of 12; p = 2.1e-26
+    told links that were so                      0.956   0.901   +0.055 (-0.070 to +0.181); higher in 3, lower in 9, of 12; p = 0.35
+    told links, per telling                     11.083   2.333   +8.750 (+7.721 to +9.779); higher in 12, lower in 0, of 12; p = 1.1e-09
+    true sentences of the life                   0.966   0.981   -0.014 (-0.049 to +0.021); higher in 3, lower in 5, of 12; p = 0.39
+    right cause, week 1                          0.577   0.008   +0.569 (+0.534 to +0.605); higher in 12, lower in 0, of 12; p = 1.1e-12
+    right cause, week 2                          0.817   0.031   +0.786 (+0.754 to +0.817); higher in 12, lower in 0, of 12; p = 8.5e-15
+    right cause, week 3                          0.857   0.032   +0.824 (+0.795 to +0.853); higher in 12, lower in 0, of 12; p = 2.2e-15
+    right cause, week 4                          0.880   0.035   +0.845 (+0.819 to +0.871); higher in 12, lower in 0, of 12; p = 4.7e-16
+    right cause, week 5                          0.879   0.035   +0.844 (+0.824 to +0.864); higher in 12, lower in 0, of 12; p = 2.4e-17
+    right cause, week 6                          0.869   0.034   +0.835 (+0.812 to +0.859); higher in 12, lower in 0, of 12; p = 1.8e-16
+    of its utterances, answered                  0.383   0.357   +0.026 (-0.104 to +0.157); higher in 6, lower in 6, of 12; p = 0.66
+    of the partner's reactions, to it            0.373   0.110   +0.263 (+0.211 to +0.315); higher in 12, lower in 0, of 12; p = 2.6e-07
+    sentences of the life, when asked           17.667   8.583   +9.083 (+6.147 to +12.020); higher in 11, lower in 0, of 12; p = 2.9e-05
+    of those, from its own acts                  4.083   1.333   +2.750 (+1.888 to +3.612); higher in 12, lower in 0, of 12; p = 2.2e-05
+    utterances per day                           5.661   1.812   +3.849 (+3.426 to +4.272); higher in 12, lower in 0, of 12; p = 5.3e-10
+    links in the told life, per telling          2.833   0.396   +2.438 (+1.763 to +3.112); higher in 12, lower in 0, of 12; p = 6.9e-06
+    bets per life                               74.000  10.917   +63.083 (+47.788 to +78.379); higher in 12, lower in 0, of 12; p = 1.9e-06
+confirmatory measures, p after Holm: {'scenes shared with other environments': '0.0056', 'the mind: makes up': '1.4e-09', 'of the causes it gives, right': '9.9e-05'}
+scenes of the life stories (in order, shuffled): {'tellings': [48, 48], 'per telling': [5.417, 2.104], 'shared per pair': [1.307, 1.087], 'of the shared, the two': [0.049, 0.941], 'tellings with the first': [14, 37], 'tellings with the second': [0, 34], 'without the two, per telling': [5.125, 0.625], 'without the two, likeness': [0.142, 0.04], 'which': ["('finished_own_story', 'me')", "('event', 'partner', 'left')"]}

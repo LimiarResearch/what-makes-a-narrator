@@ -1,0 +1,100 @@
+T1. All the parts occur together only in the whole agent in the ordered life  ->  NOT MET
+    result: lives with all thirteen parts: whole 11 of 12, words 0 of 12, scene 0 of 12, hours 0 of 12, days 2 of 12, everything 0 of 12, open_loop 0 of 12, outward_only 0 of 12, no_ideas 0 of 12, no_story 0 of 12. Lives with each part: knows what caused what: whole 12, words 12, scene 12, hours 0, days 12, everything 0, open_loop 12, outward_only 12, no_ideas 12, no_story 12; has a before and an after: whole 12, words 12, scene 12, hours 12, days 2, everything 3, open_loop 12, outward_only 12, no_ideas 12, no_story 0; notices when it changes inside: whole 12, words 12, scene 12, hours 12, days 12, everything 12, open_loop 12, outward_only 0, no_ideas 12, no_story 12; its mind drifts, and it hears itself think: whole 12, words 0, scene 0, hours 12, days 12, everything 0, open_loop 12, outward_only 0, no_ideas 0, no_story 12; says I of itself: whole 12, words 12, scene 0, hours 12, days 12, everything 0, open_loop 12, outward_only 12, no_ideas 12, no_story 12; knows which effects are its own: whole 12, words 0, scene 0, hours 0, days 12, everything 0, open_loop 0, outward_only 11, no_ideas 12, no_story 11; the reason it gives happened: whole 12, words 12, scene 0, hours 2, days 12, everything 0, open_loop 0, outward_only 12, no_ideas 12, no_story 12; wants, and the want moves it: whole 11, words 12, scene 0, hours 7, days 12, everything 0, open_loop 12, outward_only 12, no_ideas 12, no_story 10; goes everywhere from now: whole 12, words 11, scene 11, hours 3, days 12, everything 0, open_loop 12, outward_only 12, no_ideas 0, no_story 12; what could have been, could have: whole 12, words 12, scene 12, hours 1, days 12, everything 1, open_loop 11, outward_only 11, no_ideas 0, no_story 12; what it sees coming, comes: whole 12, words 12, scene 12, hours 3, days 12, everything 1, open_loop 12, outward_only 12, no_ideas 0, no_story 12; speaks, and is understood: whole 12, words 0, scene 0, hours 12, days 12, everything 0, open_loop 12, outward_only 12, no_ideas 12, no_story 12; tells a life, its own, and the same one: whole 12, words 0, scene 0, hours 6, days 5, everything 0, open_loop 0, outward_only 10, no_ideas 11, no_story 0
+    required: at least 9 of 12 in the whole agent in the ordered life, at most 1 in each of the other nine conditions
+T2. Each ablation removes the predicted parts and preserves the others  ->  met
+    result: predictions confirmed 124 of 126 (98.4%). Exceptions: has a before and an after in everything: expected lost, 3 of 12; what it sees coming, comes in hours: expected lost, 3 of 12
+    required: at least 90% of the predictions; preserved means at least 10 of the 12 lives, lost means at most 2
+T3. With the hours shuffled, learning makes the choice worse than the initial beliefs  ->  NOT MET
+    result: value of the first choice, minus that of its initial beliefs: in the ordered life +0.021 (from -0.008 to +0.050), with the hours shuffled -0.075 (from -0.105 to -0.050)
+    required: in the ordered life at least 0.015, with the interval above zero; with the hours shuffled at most -0.03, with the interval below zero
+Main experiment: the whole agent and its ablations (no criterion)
+                                             whole           words           scene           hours            days      everything       open_loop    outward_only        no_ideas        no_story
+    lives                                       12              12              12              12              12              12              12              12              12              12
+    says it right                    94.6% of 3000    4.1% of 3000    0.0% of 3000   93.5% of 3000   96.6% of 3000    0.0% of 3000   95.4% of 3000   95.4% of 3000   95.1% of 3000   94.1% of 3000
+    the right words                  94.6% of 3000   58.4% of 3000    0.0% of 3000   93.5% of 3000   96.6% of 3000    0.0% of 3000   95.4% of 3000   95.4% of 3000   95.1% of 3000   94.1% of 3000
+    the partner understands          96.7% of 2283    0.6% of 1355       0.0% of 2   93.1% of 1105   97.1% of 2279       0.0% of 2   96.7% of 2283   94.8% of 2249   99.9% of 1894   94.1% of 2220
+    of itself, as I                   98.0% of 840    94.3% of 840     1.2% of 840    99.3% of 840    98.3% of 840     0.6% of 840    98.5% of 840    98.1% of 840    98.2% of 840    98.6% of 840
+    caused, right                   87.1% of 39505  86.7% of 38573  86.6% of 38572   3.6% of 38707  87.4% of 40828   3.3% of 41744  87.1% of 39505  86.8% of 38958  87.2% of 39239  86.8% of 39636
+    from nothing, right              94.2% of 8539   94.9% of 8426   94.9% of 8429   94.7% of 8359   95.7% of 8827   94.8% of 8816   94.0% of 8539   94.2% of 8507   95.8% of 8604   95.0% of 8493
+    points, right                   89.9% of 38326  89.5% of 37391  89.5% of 37360   39.9% of 3463  90.0% of 39669   38.8% of 3590  89.8% of 38376  89.6% of 37795  89.9% of 38110  89.9% of 38350
+    right reaction                   100.0% of 831     100.0% of 2               -    12.8% of 218    99.9% of 845               -     0.0% of 311    99.9% of 756   100.0% of 870   100.0% of 648
+    told link was so                  98.3% of 602    94.9% of 374               -    72.1% of 190    98.0% of 561               -    68.6% of 547    97.9% of 571    96.0% of 501    96.8% of 503
+    told habit is so                  96.1% of 284   100.0% of 138               -     95.6% of 91    99.2% of 240               -    52.9% of 244    96.4% of 281    98.4% of 250   100.0% of 225
+    links per told life                      18.46           10.67            0.00            5.85           16.69            0.00           16.48           17.75           15.65           15.17
+    utterances per day                        5.15            3.27            0.02            1.55            4.93            0.01            5.02            4.58            4.94            4.37
+    same                             100.0% of 192   100.0% of 192               -   100.0% of 182   100.0% of 192               -   100.0% of 192   100.0% of 192   100.0% of 192   100.0% of 192
+    without the cited                 34.9% of 192     0.0% of 192               -    32.4% of 182    34.9% of 192               -    29.2% of 192    33.3% of 192    25.0% of 192    42.7% of 192
+    without another                    4.2% of 192     0.0% of 192               -     2.7% of 182     5.2% of 192               -     1.6% of 192     5.2% of 192     3.1% of 192     9.9% of 192
+    the episode was so               100.0% of 192   100.0% of 192               -    40.3% of 181   100.0% of 192               -     4.2% of 192   100.0% of 192   100.0% of 192   100.0% of 192
+    choice: ours                             0.313           0.334               -           0.216           0.323               -           0.218           0.318           0.281           0.311
+    choice: prior only                       0.292           0.431               -           0.291           0.311               -           0.250           0.292           0.248           0.326
+    choice: chance                           0.171           0.389               -           0.210           0.187               -           0.160           0.173           0.137           0.199
+    choice: oracle                           0.625           0.924               -           0.637           0.633               -           0.620           0.617           0.495           0.671
+    turning points per life                   4.67            3.92            3.92            3.67            1.50            0.50            4.33            4.67            4.42            0.00
+    turning points per life, real             4.58            3.92            3.92            3.58            0.75            0.50            4.33            4.67            4.42            0.00
+    turning points per life, false            0.00            0.00            0.00            0.08            0.67            0.00            0.00            0.00            0.00            0.00
+    turning points checked, real              4.58            3.92            3.92            3.58            0.75            0.50            4.33            4.67            4.42            0.00
+    turning points checked, false             0.08            0.00            0.00            0.08            0.75            0.00            0.00            0.00            0.00            0.00
+    told and real                     100.0% of 35    100.0% of 35    100.0% of 35     97.2% of 36     57.1% of 14     100.0% of 6    100.0% of 36    100.0% of 36    100.0% of 36               -
+    tomorrow                          92.9% of 252    93.3% of 252    93.3% of 252    93.3% of 252    75.8% of 252    76.6% of 252    93.7% of 252    91.7% of 252    94.0% of 252    94.0% of 252
+    always comes                      76.6% of 252    76.6% of 252    76.6% of 252    76.6% of 252    76.2% of 252    77.4% of 252    76.6% of 252    77.0% of 252    75.8% of 252    75.8% of 252
+    sentences in the life                    18.08           10.83            0.17           14.25           12.00            0.33           15.42           16.50           14.67            6.67
+    true sentences                    98.0% of 544   100.0% of 315               -    90.0% of 430    95.7% of 305     100.0% of 4    69.0% of 436    98.1% of 430    99.1% of 435   100.0% of 183
+    still tells it                     39.3% of 12     29.4% of 12      10.0% of 5     49.7% of 12     40.0% of 12       0.0% of 4     37.3% of 12     33.3% of 12     41.4% of 12     36.8% of 12
+    in common with another            14.2% of 132    11.5% of 132      9.1% of 22    19.8% of 132    13.7% of 132      4.5% of 33    15.9% of 132    19.3% of 132    19.1% of 132    25.1% of 132
+    came from it, and it knows        80.5% of 889       0.0% of 2               -     0.0% of 224    79.2% of 930               -               -    79.0% of 811    90.2% of 877    77.4% of 713
+    says it was its doing, and it was    99.6% of 719               -               -       0.0% of 4    98.5% of 748               -      0.0% of 17    99.4% of 645    99.4% of 796    99.8% of 553
+    changed in secret, notices        84.6% of 143    88.0% of 142    86.5% of 141    87.9% of 140    88.0% of 142    91.4% of 140    85.0% of 140     0.0% of 144    86.3% of 139    84.4% of 141
+    the twin notices                   1.4% of 143     0.0% of 142     0.0% of 141     1.4% of 140     1.4% of 142     0.0% of 140     0.7% of 140     0.0% of 144     0.7% of 139     0.7% of 141
+    without the want, of what it wanted     91.7% of 96     95.8% of 96     100.0% of 1     95.5% of 66     93.8% of 96               -     94.8% of 96     95.8% of 96     93.8% of 96     85.1% of 94
+    without the want, of the others      0.0% of 96      0.0% of 96       0.0% of 1      0.0% of 96      0.0% of 96       0.0% of 2      0.0% of 96      1.0% of 96      0.0% of 96      1.0% of 96
+    what it tells is understood       99.1% of 217     0.0% of 130       0.0% of 2   100.0% of 171    98.6% of 144       0.0% of 4    99.5% of 185    99.0% of 198    99.4% of 176    100.0% of 80
+    led to by the previous one         62.7% of 12     69.0% of 12     73.1% of 12     62.7% of 12     64.5% of 12     64.8% of 12     64.1% of 12     69.4% of 12     13.2% of 12     68.0% of 12
+    with words                     74.0% of 388078 54.3% of 403650  0.9% of 377293 78.6% of 455225 74.6% of 401942  0.5% of 403191 75.2% of 394719  0.0% of 316346 10.1% of 334389 78.1% of 405877
+    right words inside             98.3% of 291175  3.0% of 222032    0.0% of 3374 90.9% of 361641 98.5% of 303837    0.0% of 2205 98.0% of 301621               -  99.7% of 34973 98.1% of 320211
+    linked right inside             95.1% of 45596  94.9% of 21850               -  75.3% of 21341  96.1% of 47188               -  94.1% of 56105               -   98.7% of 3646  95.5% of 61848
+    told with a date, and it was that day   100.0% of 255   100.0% of 143               -    92.4% of 172    95.8% of 119               -    71.3% of 202   100.0% of 229   100.0% of 203    100.0% of 48
+    what it fears and bets on came   49.0% of 1399   49.7% of 1806   47.5% of 1591    29.0% of 748   48.3% of 1626    25.8% of 489   46.1% of 1420   46.8% of 1404               -   46.9% of 1690
+    those at the same hour, another day   12.7% of 1399   13.1% of 1806   13.5% of 1591    19.7% of 748   12.7% of 1626    19.3% of 489   13.7% of 1420   14.2% of 1404               -   12.4% of 1690
+    what it hopes for came            14.9% of 677    19.4% of 731    23.4% of 798    16.6% of 616    14.0% of 721    14.1% of 608    23.3% of 843    13.6% of 675     0.3% of 325    16.1% of 690
+    that, another day                 11.3% of 677    12.8% of 731    13.3% of 798    11.0% of 616    11.5% of 721    11.3% of 608    13.2% of 843    10.8% of 675     0.5% of 325    10.3% of 690
+    what it fears came                43.0% of 442    41.3% of 562    43.8% of 575    42.3% of 291    43.3% of 608    40.4% of 114    39.9% of 489    36.0% of 495               -    39.4% of 502
+    what it fears, another day        13.8% of 442    13.1% of 562    16.1% of 575    29.0% of 291    14.3% of 608    29.5% of 114    15.7% of 489    17.3% of 495               -    12.3% of 502
+    what it bets on came              51.7% of 957   53.5% of 1244   49.5% of 1016    20.6% of 457   51.3% of 1018    21.3% of 375    49.4% of 931    52.7% of 909               -   50.1% of 1188
+    what it bets on, another day      12.2% of 957   13.1% of 1244   12.0% of 1016    13.8% of 457   11.8% of 1018    16.3% of 375    12.6% of 931    12.5% of 909               -   12.4% of 1188
+    could have been, without the teacher               -               -               -               -               -               -               -               -               -               -
+    with the ends exchanged, without the teacher               -               -               -               -               -               -               -               -               -               -
+    has of the previous            76.4% of 354746 73.3% of 388737 75.2% of 356870 66.4% of 440893 74.6% of 390379 68.7% of 380134 75.9% of 371605 78.6% of 282350 44.7% of 246188 75.3% of 397169
+    has of another of the day       37.6% of 67122  30.1% of 67125  32.3% of 67132  33.7% of 67144  35.5% of 67131  33.7% of 67124  36.0% of 67120  42.1% of 67094  34.3% of 67093  35.2% of 67137
+    in the place it visits least        4.0% of 12      4.4% of 12      4.6% of 12      0.3% of 12      4.0% of 12      0.2% of 12      3.5% of 12      3.7% of 12      0.0% of 12      4.0% of 12
+    days on which it goes everywhere    99.7% of 336    94.3% of 336    96.7% of 336    68.2% of 336   100.0% of 336    19.0% of 336    99.1% of 336    99.4% of 336     0.0% of 336    99.7% of 336
+    could have been                  75.2% of 1418   79.0% of 1368   80.7% of 1544     55.2% of 58   80.7% of 1448    17.4% of 149   70.5% of 1396   73.4% of 1043               -   79.4% of 1356
+    with the ends exchanged        12.1% of 221902 13.7% of 244744 14.5% of 264262   25.1% of 1918 18.8% of 238898   1.9% of 15359 12.2% of 215384 13.9% of 139831               - 14.1% of 222604
+    would have been better            97.9% of 145               -               -     100.0% of 1   100.0% of 131               -      0.0% of 43   100.0% of 106               -    99.1% of 106
+    any other manner                  99.3% of 145               -               -     100.0% of 1   100.0% of 131               -      0.0% of 43   100.0% of 106               -    99.1% of 106
+    what it saw coming came          37.9% of 2076   41.0% of 2537   39.4% of 2389   23.4% of 1364   37.8% of 2347   19.3% of 1097   37.6% of 2263   36.0% of 2079     0.3% of 325   38.0% of 2380
+    same hour, another day           12.2% of 2076   13.0% of 2537   13.4% of 2389   15.8% of 1364   12.3% of 2347   14.9% of 1097   13.5% of 2263   13.1% of 2079     0.5% of 325   11.8% of 2380
+    knows what caused what                                  12            12            12             0            12             0            12            12            12            12
+    has a before and an after                               12            12            12            12             2             3            12            12            12             0
+    notices when it changes inside                          12            12            12            12            12            12            12             0            12            12
+    its mind drifts, and it hears itself think              12             0             0            12            12             0            12             0             0            12
+    says I of itself                                        12            12             0            12            12             0            12            12            12            12
+    knows which effects are its own                         12             0             0             0            12             0             0            11            12            11
+    the reason it gives happened                            12            12             0             2            12             0             0            12            12            12
+    wants, and the want moves it                            11            12             0             7            12             0            12            12            12            10
+    goes everywhere from now                                12            11            11             3            12             0            12            12             0            12
+    what could have been, could have                        12            12            12             1            12             1            11            11             0            12
+    what it sees coming, comes                              12            12            12             3            12             1            12            12             0            12
+    speaks, and is understood                               12             0             0            12            12             0            12            12            12            12
+    tells a life, its own, and the same one                 12             0             0             6             5             0             0            10            11             0
+    TODAS                                                   11             0             0             0             2             0             0             0             0             0
+    whole | under what name it turned: {'who yes': 32, 'partner yes': 23, 'partner': 1} | regimes {'usual': 25, 'silence': 12, 'anger': 1}
+    words | under what name it turned: {'who yes': 44, 'partner yes': 3} | regimes {'usual': 14, 'silence': 2}
+    scene | under what name it turned: {'who yes': 47} | regimes {'usual': 12}
+    hours | under what name it turned: {'who yes': 38, 'manner yes': 1, 'partner yes': 4, 'manner no': 1} | regimes {'usual': 15, 'silence': 3}
+    days | under what name it turned: {'who no': 2, 'who yes': 4, 'partner yes': 5, 'partner no': 6, 'partner': 1} | regimes {'usual': 19, 'silence': 5, 'anger': 2}
+    everything | under what name it turned: {'who yes': 6} | regimes {'usual': 12}
+    open_loop | under what name it turned: {'who yes': 39, 'partner yes': 13} | regimes {'usual': 19, 'silence': 7}
+    outward_only | under what name it turned: {'who yes': 31, 'partner yes': 24, 'tone yes': 1} | regimes {'usual': 24, 'silence': 12}
+    no_ideas | under what name it turned: {'who yes': 31, 'partner yes': 22} | regimes {'usual': 24, 'silence': 12}
+    no_story | under what name it turned: {} | regimes {'usual': 12}

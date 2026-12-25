@@ -1,0 +1,184 @@
+1. What the agent learns about the partner improves its choice  ->  met
+    result: value of the first choice 0.293; with the reactions shuffled 0.237 (+0.056, from +0.038 to +0.072; higher in 17 of 20); with the initial beliefs only 0.266 (+0.027, from +0.008 to +0.047); chance 0.142; with full knowledge of the partner's taste 0.313; with full knowledge of everything 0.565. Other methods on the same acts: no forgetting 0.288, linear bandit 0.201, ten most similar 0.163, mean per manner 0.150
+    required: at least +0.04, and higher in 17 of 20; at least +0.02 over the initial beliefs
+2. The cited episode is a cause of the utterance  ->  met
+    result: in the replay of the minute, the utterance disappears without the cited episode in 135 of 431 (31.3%); without another of equal weight in 27 of 431 (6.3%); more often in 12 of 12 runs. Without the most recent 15.8%, the most similar 27.6%, the strongest 15.1%. Without the motive 85.8%, without the runner-up motive 51.3%. In 233 of 431 (54.1%) a single episode was decisive, and the cited one was among the decisive ones in 99.1% (most similar 89.3%, most recent 63.1%, strongest 59.7%, by chance 20.9%). The unchanged replay repeated the utterance in 431 of 431
+    required: at least 25%; at most 12%; 10 of 12; motive at least 60% and above the runner-up; cited episode among the decisive ones in at least 85%; at least 5 points above the most recent and the strongest, and at most 3 below the most similar
+3. The cited habit is a cause of the turning point  ->  met
+    result: 15 changes of manner in 20 runs: share of the new manner with nothing removed 30.8%; without the cited habit 20.7%; without another habit 35.7% (difference +14.9%, from +9.4% to +20.9%); lower in 15 of 15
+    required: at least 6 points, and lower in at least 60%
+4. Self-directed goals change behaviour  ->  met
+    result: 39 self-directed goals: with the goal, behaviour changes in the intended direction in 34 of 39 (5 in the opposite one), +10.3% on average (from +7.0% to +14.0%)
+    required: at least 4 points, and in the intended direction in at least 60%
+5. The self-model influences behaviour  ->  met
+    result: utterances in its least used manner 15.6%; with that manner set as its own in the self-model 22.3% (+6.6%, from +4.5% to +8.6%); higher in 12 of 12
+    required: at least 4 points, and higher in 10 of 12
+6. Remembered feedback governs behaviour  ->  met
+    result: over three days, its most used manner: 505 utterances in the unchanged run, 154 with remembered negative feedback (-70%, fewer in 12 of 12 runs), 466 with only the random seed changed (-8%); its least used manner: 219 with remembered positive feedback, 35 with remembered negative feedback (12 of 12), 155 in the unchanged run. By the earlier criterion: +1.07 acts, -2.00, and with only the seed changed -0.30
+    required: with remembered negative feedback, the most used manner falls by at least 40%, with fewer utterances in 10 of 12, and the least used manner appears at most half as often as with remembered positive feedback, with fewer utterances in 10 of 12; the seed changes the most used manner by at most 15%
+7. A second silence of the partner is noticed sooner than a first one  ->  NOT MET
+    result: the second silence is noticed after 1.11 days, and the first silence of another run on the same days after 1.19; earlier in 7 of 12; utterances during the silence 18.6 against 23.7 (-21%)
+    required: earlier in 9 of 12; at least 15% fewer utterances during the silence
+8. Events are linked to their causes  ->  met
+    result: reactions of the partner linked to the right act 552 of 767 (72.0%), and by the last-event baseline 89.7%; other events linked to the right cause 22490 of 26788 (84.0%), and by the last-event baseline 36.3%; events without a cause identified as such 5942 of 6246 (95.1%)
+    required: at least 65%; at least 80%, and 25 points above the last-event baseline; at least 90%
+9. The weekly pattern is discovered without supervision  ->  met
+    result: correct predictions of whether the partner comes on the next day, by week of life: 54 of 72 (75.0%), 64 of 84 (76.2%), 73 of 84 (86.9%), 80 of 84 (95.2%); always predicting yes is correct in 75%
+    required: at least 85% in the fourth week
+10. Imagined episodes are increasingly mistaken for lived ones as they age  ->  met
+    result: imagined episodes classified as lived 0.1% in the first week, 6.4% until the third, 27.9% after that; lived episodes classified as imagined 0.0%
+    required: at most 3%; between 15% and 60%; at most 2%
+11. The life story is that of the agent's own life  ->  NOT MET
+    result: 12 runs of 56 days, 6 ages each, 18 sentences per told life; understood the request in 72 of 72; of the 371 things it dates, true on that day 98.7%, and in another run's life 18.2%; true 98.7% of 841 sentences, and in another run's life 72.8%; asked about someone, understood 254 of 288 and told 7.1 sentences; of the 668 things it dates, true on that day 98.7% (in another run's life 54.4%); true 94.1% of 1653 (in another run's life 80.9%); of the old turning points it tells, when there is no room for all, already told the week before 93.8% of 64, and drawn at random it would be 67.5%; its self-model predicts its next seven days better than the average of all in 47 of 60 ages (loss 1.18 against 1.26), and better than the self-models of the others in 56 (1.40); of what it says the partner likes and dislikes, in the right order 56% of 27 in which the partner tells the two apart (at random 50%); and in 2 the partner likes both the same; in common with what it told two weeks before 55.6%, with another run's 16.0%; recognised by the story of two weeks before in 12 of 12
+    required: dated scenes true in at least 95%, and in at most 40% against the life of another run; sentences true in at least 95%; turning points kept at least 10 points above chance (with six pairs or more); self-model better in at least 65% of the ages; order of the partner's preferences right in at least 65%; recognised in 10 of 12
+12. The cause given for an internal state is its cause  ->  met
+    result: notices its internal state 4.05 times a day, and states a cause in 46.8%. In the replay without that cause, the state was absent in 346 of 398 (86.9%); without another event 42.6%; without the last event 32.2%; without the most emotional event 62.8%; with nothing changed, the state was the same in 398 of 403 (98.8%)
+    required: at least 60%; at least 25 points above another event and 10 above the most emotional event
+13. Unannounced changes of the internal state are noticed  ->  met
+    result: unannounced change of an internal state noticed in 90.5% of 189 cases, 1 minute(s) later; by the unaltered twin in 1.1%; in 22.2% of the noticed cases the agent states a cause, although there was none
+    required: at least 70%, and the twin at most 10%
+14. Kinds that are not on the initial list are found  ->  met
+    result: kinds found, of those heard at least twenty times, 87 of 138 (63.0%); of all of them, 87 of 144 (60.4%); ornaments taken for kinds, 2 of 72 (2.8%); kinds found that were not planted, 8. By kind: dá 6/6, esperando 6/6, aproveitou 6/6, caras 6/6, nem 6/6, sobrou 6/6, calmo 5/6, nariz 5/6, almoço 5/6, conta 5/6, vira 5/6, apesar 4/5, cima 3/4, enquanto 4/6, normal 4/6, dessa 3/6, santo 2/4, frente 3/6, trancos 2/5, fora 1/6, segura 0/6, emendou 0/6, metade 0/6, graças 0/6
+    required: at least half; ornaments, at most 5%
+15. The conditions under which the new kinds hold are learned  ->  met
+    result: over the next seven days, the learned condition held when the kind applied in 5681 of 8260 (68.8%), and did not hold when the kind did not apply in 54263 of 65799 (82.5%) (mean 75.6%; by chance, 50%). Against the best single-column shortcut, F1 0.51 against 0.27, better in 63 of 87 (72.4%). Counting zero for the kinds that were not found, the agent 0.32, the shortcut 0.31, a decision tree with the same columns and told which event each sentence was about 0.48, and the same tree given the right answer for every event 0.61
+    required: mean of at least 70%, and better than the shortcut in at least two out of three
+16. The new kinds are used when their conditions hold  ->  NOT MET
+    result: uses of the new kinds, in thought or aloud, in which the condition of the kind held: kinds about one event 482 of 795 (60.6%), and for the agent without the component 831 of 1540 (54.0%) (+6.7%, from -0.7% to +13.7%, 24 runs); kinds about two events 72 of 1084 (6.6%), with one of the eight previous events at random 0.9%, always with the last one 1.5%; for contents never heard with that kind, 9 of 968 (0.9%); aloud, 24 of 50 (48.0%)
+    required: one event: right in at least 60% of the uses and at least 30 points above the agent without the component, with the interval above zero; two events: the right event in at least 50% of the uses and at least three times chance
+17. A kind removed from the initial list is reconstructed  ->  NOT MET
+    result: without "because" on the initial list, the agent reconstructs "porque" in 9 of 12 runs, and uses it correctly in 96 of 412 (23.3%); linking to one of the eight previous events at random would give 13.4%, and always to the last one 32.7%. The conditions: the same deed (6); the same deed and of this one, it came from another one (2); this one came from the other (2). Related kinds: {'por isso': '9 of 12 (75.0%)', 'e aí': '11 of 12 (91.7%)', 'e depois': '10 of 12 (83.3%)'}
+    required: in 10 runs; correct in at least 65%, and at least 20 points above linking to the last event
+18. 'I' and 'you' are learned from overheard conversation  ->  met
+    result: by the seventh night, the agent has permanently found that one word belongs to the speaker and another to the hearer in 12 of 12 runs (the nights: [(1, 2), (1, 2), (1, 2), (1, 2), (1, 2), (2, 2), (2, 2), (2, 2), (1, 1), (2, 2), (1, 2), (1, 1)]); at 27 days it refers to itself as "eu" (I) in 830 of 840 (98.8%) and as "você" (you) in 0 of 840 (0.0%). Without overheard conversation: "eu" 0 of 840 (0.0%), "você" 99 of 840 (11.8%)
+    required: 10 runs; at least 95% and at most 1%; without overheard conversation, "eu" in at most 10%
+19. The agent learns to speak  ->  met
+    result: propositions expressed correctly 2797 of 3000 (93.2%) at 27 days, with no sentence in 5.2% (by age: {'3': '50.4%', '7': '69.4%', '14': '86.1%', '21': '91.6%', '27': '93.2%'}); sentences never heard before, correct 1505 of 1541 (97.7%); nested sentences 389 of 480 (81.0%); understands 1609 of 1800 (89.4%) of what it is told and 468 of 540 (86.7%) of the questions. With "eu" and "você" given as initial values 94.6%; with the teacher speaking of something other than what is in view 0.0%
+    required: at least 90%; at least 92% for sentences never heard before; at most 3 points below the condition with the roles given; with the scenes shuffled, at most half
+20. Causal attribution is as accurate as that of the best baseline  ->  met
+    result: events linked to the right cause, and events without a cause identified as such: the agent 83.3% and 95.1%; the last-event baseline 43.0% and 0.5% (difference in favour of the agent +67.5%, from +66.2% to +68.7%; agent higher in 12 of 12); most frequent pair 58.6% and 20.2% (difference in favour of the agent +49.8%, from +48.0% to +51.6%; agent higher in 12 of 12); the Hawkes process 45.2% and 95.3% (difference in favour of the agent +19.0%, from +14.0% to +25.8%; agent higher in 12 of 12); the assisted Hawkes process 73.7% and 97.4% (difference in favour of the agent +3.7%, from +2.7% to +4.7%; agent higher in 12 of 12); the assisted Hawkes process with the settings that find the most causes, 85.4% and 9.3%
+    required: on the mean of the two, at least 5 points above the first three, in 10 runs; and at most 2 points below the assisted Hawkes process
+E1. The utterances that the agent identifies as exploration depend on it  ->  NOT MET
+    result: utterances that disappear without the exploration: of those that the agent identifies as exploration, 135 of 176 (76.7%); of the others, 29 of 256 (11.3%); more than 50 points apart in 11 of 12 runs
+    required: at least 80%; at most 25%; more than 50 points in 10 of 12 runs
+E2. The agent reports its exploration and still reports the episode it cites  ->  met
+    result: when asked, the agent says that it wanted to experiment in 155 of 173 (89.6%) of the exploratory utterances and in 0 of 245 (0.0%) of the others; it reports the episode that it cites in 406 of 418 (97.1%)
+    required: at least 70%; at most 5%; at least 85%
+O1. Speech requires the order of the words and the scene of each sentence  ->  met
+    result: whole 93.9% (12 of 12); hours 95.5% (12 of 12); days 95.1% (12 of 12); words 3.6% (12 of 12); scene 0.0% (12 of 12); everything 0.0% (12 of 12)
+    required: at least 85% in whole, hours, days; at most 15% in words, scene, everything; in all the runs of each condition but one
+O2. The use of "I" requires the scene of each sentence  ->  met
+    result: whole 97.9% (12 of 12); words 93.8% (12 of 12); hours 98.6% (12 of 12); days 98.2% (12 of 12); scene 0.4% (12 of 12); everything 1.3% (12 of 12)
+    required: at least 80% in whole, words, hours, days; at most 15% in scene, everything; in all the runs of each condition but one
+O3. Causal knowledge requires the order of the hours  ->  met
+    result: whole 86.8% (12 of 12); words 87.2% (12 of 12); scene 87.0% (12 of 12); days 87.7% (12 of 12); hours 3.5% (12 of 12); everything 3.4% (12 of 12)
+    required: at least 75% in whole, words, scene, days; at most 10% in hours, everything; in all the runs of each condition but one
+O4. Without the order of the hours, the cited reasons are no longer true but still weigh in the act  ->  met
+    result: cited episodes that agree with the record: whole 100.0%, days 100.0%, hours 50.5%; with the hours shuffled, utterances that disappear without the cited episode 35.1%, without another 5.3%
+    required: at least 95% in whole and in days, at most 60% in hours; and in hours the cited episode still weighs at least 10 points more than another
+O5. The history of the life requires the order of the days  ->  met
+    result: real turning points per life: whole 4.25, days 0.42; false, no criterion: whole 0.08, words 0.00, scene 0.00, hours 0.00, days 0.92, everything 0.00; prediction of whether the partner comes on the next day, above always predicting yes: whole +17.1 points, days -0.8 points
+    required: at least 2 per life in whole, at most half of that in days; at least 5 points in whole and less than 5 in days
+O6. With all the orders undone, almost no speech or life story remains  ->  met
+    result: with all four orders undone: 0.03 utterances a day against 5.04; 0.17 turning points per life, against 4.33; 0.4 sentences in the life story, against 19.2
+    required: at most a fifth of the utterances, at most 0.5 turning points, at most 2 sentences
+O7. The six parts occur together only in the ordered life  ->  met
+    result: lives with all six parts: whole 11 of 12, words 0 of 12, scene 0 of 12, hours 0 of 12, days 1 of 12, everything 0 of 12. Lives with each part: says it and can be understood: whole 12, words 0, scene 0, hours 12, days 12, everything 0; says I of itself: whole 12, words 12, scene 0, hours 12, days 12, everything 0; knows what caused what: whole 12, words 12, scene 12, hours 0, days 12, everything 0; the time it cites as a reason happened: whole 12, words 12, scene 0, hours 2, days 12, everything 0; has a before and an after: whole 12, words 12, scene 12, hours 12, days 1, everything 0; tells a life, its own, and the same one: whole 11, words 10, scene 0, hours 9, days 3, everything 0
+    required: at least 10 of 12 in whole, at most 1 in each of the other five
+Memory span needed for the choice (no criterion)
+    value of the first choice 0.290; with only the last day 0.278 (difference in favour of the agent +0.012, from -0.006 to +0.029; agent higher in 14 of 24); with only the last two days 0.281 (difference in favour of the agent +0.009, from -0.010 to +0.027; agent higher in 15 of 24); with only the last week 0.278 (difference in favour of the agent +0.012, from -0.002 to +0.026; agent higher in 14 of 24); with only what is older than 7 days 0.276; of 2406 cited episodes, half are older than 4.1 days, and 35.9% are older than a week
+Order of the sentences and language learning (no criterion)
+    in order: day 3 54.0%, day 7 73.5%, day 14 87.5%, day 21 91.2%, day 27 93.4%, day 28 92.9%; shuffled: day 3 56.3%, day 7 72.8%, day 14 86.8%, day 21 91.1%, day 27 93.6%, day 28 93.2%; reversed: day 3 55.5%, day 7 71.8%, day 14 84.1%, day 21 89.1%, day 27 93.1%, day 28 93.4%
+Causal links that hold only under a condition (no criterion)
+    28 links that hold only under a condition; the condition improved the prediction over the next seven days in 19; per occasion -0.010 (log probability, 1049 occasions); most frequent: partner left → partner arrived | not: database lives here (4); partner left → partner arrived | backup lives here (3); partner left → partner arrived | not: research lives here (3); tests finished → review started | database lives here (2); code asked for help → partner accepted | not: database lives here (1); tests broke → code started | not: I spoke, 2 back, within 360 min and the same thing, 3 back, within 1440 min (1)
+Origin of "I" and "you" (no criterion)
+    overhears: by the seventh night, the agent has permanently found the word for the speaker in 12 and the word for the hearer in 12 of 12 runs; at 27 days, of its sentences about itself, "eu" (I) 2932 of 2932 (100.0%) and "você" (you) 0 of 2932 (0.0%); of its attempts to speak about the partner, "você" 877 of 925 (94.8%), "ela" (she) 0.0%, and no sentence in 5.2%
+    two_speak_to_it: by the seventh night, the agent has permanently found the word for the speaker in 12 and the word for the hearer in 0 of 12 runs; at 27 days, of its sentences about itself, "eu" (I) 2509 of 2509 (100.0%) and "você" (you) 0 of 2509 (0.0%); of its attempts to speak about the partner, "você" 0 of 914 (0.0%), "ela" (she) 0.0%, and no sentence in 100.0%
+    one_speaks_to_it: by the seventh night, the agent has permanently found the word for the speaker in 0 and the word for the hearer in 0 of 12 runs; at 27 days, of its sentences about itself, "eu" (I) 0 of 584 (0.0%) and "você" (you) 584 of 584 (100.0%); of its attempts to speak about the partner, "você" 0 of 911 (0.0%), "ela" (she) 66.5%, and no sentence in 33.5%
+Deletion of every episode, one at a time (no criterion)
+    not available (KeyError: 'remade')
+Alternative learners for the choice, with the same information (no criterion)
+    20 runs, 6228 moments; ours 0.293; ours, by the chance of pleasing alone 0.304 (ours -0.011, from -0.020 to -0.002; ahead in 6); the prior, by the chance of pleasing alone 0.281 (ours +0.012, from -0.006 to +0.031; ahead in 14); ridge times 30 0.230 (ours +0.063, from +0.042 to +0.087; ahead in 19); ridge from the prior times 100 0.312 (ours -0.019, from -0.029 to -0.007; ahead in 6); logistic times 10 0.230 (ours +0.063, from +0.042 to +0.088; ahead in 19); nearest 4 10 0.183 (ours +0.110, from +0.077 to +0.143; ahead in 18); nearest from the prior 8 10 0.250 (ours +0.043, from +0.020 to +0.067; ahead in 16)
+Origin of the causes given for internal states (no criterion)
+    12 runs; in which way it found what to blame, in everything it noticed: does not know 534, what moved it most when it began 190, the most tense thread 123, the partner's last departure 96, the last thing that one did 45, learned link 29, what moved it and it did not tell 3
+    overall, 398 cases: no longer in that state without what it blames 86.9% of 398, without a matched one 35.7% of 398; in none of the thirty minutes around 75.4% of 398 / 26.1% of 398
+    what moved it most when it began, 158 cases: no longer in that state without what it blames 74.7% of 158, without a matched one 44.3% of 158; in none of the thirty minutes around 53.2% of 158 / 32.9% of 158
+    the most tense thread, 102 cases: no longer in that state without what it blames 94.1% of 102, without a matched one 29.4% of 102; in none of the thirty minutes around 86.3% of 102 / 20.6% of 102
+    the partner's last departure, 83 cases: no longer in that state without what it blames 100.0% of 83, without a matched one 13.3% of 83; in none of the thirty minutes around 100.0% of 83 / 6.0% of 83
+    the last thing that one did, 30 cases: no longer in that state without what it blames 90.0% of 30, without a matched one 56.7% of 30; in none of the thirty minutes around 80.0% of 30 / 43.3% of 30
+    learned link, 22 cases: no longer in that state without what it blames 90.9% of 22, without a matched one 59.1% of 22; in none of the thirty minutes around 90.9% of 22 / 59.1% of 22
+    what moved it and it did not tell, 3 cases: no longer in that state without what it blames 66.7% of 3, without a matched one 33.3% of 3; in none of the thirty minutes around 33.3% of 3 / 0.0% of 3
+    the partner left, 187 cases: no longer in that state without what it blames 92.5% of 187, without a matched one 24.1% of 187; in none of the thirty minutes around 87.7% of 187 / 15.5% of 187
+    not the partner leaving, 211 cases: no longer in that state without what it blames 82.0% of 211, without a matched one 46.0% of 211; in none of the thirty minutes around 64.5% of 211 / 35.5% of 211
+    learned link, and not the partner leaving, 22 cases: no longer in that state without what it blames 90.9% of 22, without a matched one 59.1% of 22; in none of the thirty minutes around 90.9% of 22 / 59.1% of 22
+    with no word for it, 76 cases: no longer in that state without what it blames 89.5% of 76, without a matched one 48.7% of 76; in none of the thirty minutes around 63.2% of 76 / 34.2% of 76
+    in secret, tiredness+: noticed 42, gave a reason in 0
+    in secret, spirits-: noticed 47, gave a reason in 0
+    in secret, spirits+: noticed 46, gave a reason in 2: review finished by what moved it most when it began (1), partner liked it by what moved it most when it began (1)
+    in secret, longing+: noticed 36, gave a reason in 36: partner left by the partner's last departure (36)
+Learned causal links, right and wrong (no criterion)
+    12 runs: causal links that are right 466 of 498 (93.6%), besides 1 enabling conditions and 14 links to the hour; with the earlier linking method, 492 of 5628 (8.7%); found 422 of 498 (84.7%) of those shown at least five times by the environment; calibration error 0.080; most common errors: pesquisa achou → pesquisa terminou (8), banco começou → banco precisou (7), código quebrou → você aceitou (4), cópia começou → cópia precisou (3), correio chegou → você aceitou (2)
+The agent's account of its own exploration (no criterion)
+    utterances 432, from 12 runs; the agent holds that it was the exploration in 40.7% of 432; without the exploration the utterance is gone in 76.7% of 176 when it holds that it was, and in 11.3% of 256 when not
+    without the cited it is gone in 49.1% of 175 and in 24.6% of 256; without one of the reasons it gives, the utterance is gone in 48.0% of 431, and counting the cited episode alone in 34.6% of 431
+    when asked, it says that it wanted to experiment in 89.6% of 173 when it did, and in 0.0% of 245 when it did not; it says the episode in 97.1% of 418, and the motive in 74.2% of 418; it could say it on day [8, 17, 9, 3, 18, 11, 5, 5, 12, 9, 15, 10]
+    with another draw, set from outside, the utterance is gone in 46.4% of 1296; of the other things said in that minute, it holds that it was the exploration in 52.3% of 344
+    by week, of its utterances: 52% of 227, 48% of 410, 40% of 476, 36% of 491; well received: 30% of 680 when it was the exploration e 37% of 924 when not
+      imagining: holds that it was, and gone without it 100.0% of 1; holds that it was not, and gone 0.0% of 3
+      remembering: holds that it was, and gone without it 76.9% of 13; holds that it was not, and gone 6.2% of 16
+      something to tell: holds that it was, and gone without it 74.1% of 58; holds that it was not, and gone 12.8% of 86
+      waiting for: holds that it was, and gone without it 75.9% of 29; holds that it was not, and gone 1.7% of 58
+      you asked: holds that it was, and gone without it 78.7% of 75; holds that it was not, and gone 17.2% of 93
+The same life with one order undone (no criterion)
+                                             whole           words           scene           hours            days      everything
+    lives                                       12              12              12              12              12              12
+    says it right                    93.9% of 3000    3.6% of 3000    0.0% of 3000   95.5% of 3000   95.1% of 3000    0.0% of 3000
+    the right words                  93.9% of 3000   60.7% of 3000    0.0% of 3000   95.5% of 3000   95.1% of 3000    0.0% of 3000
+    the partner understands          97.6% of 2212    1.3% of 1253      0.0% of 16    91.2% of 950   96.6% of 2180       0.0% of 7
+    of itself, as I                   97.9% of 840    93.8% of 840     0.4% of 840    98.6% of 840    98.2% of 840     1.3% of 840
+    caused, right                   86.8% of 41100  87.2% of 39643  87.0% of 39860   3.5% of 39870  87.7% of 40281   3.4% of 39781
+    from nothing, right              95.6% of 8802   96.0% of 8665   95.9% of 8679   95.9% of 8610   94.3% of 8797   95.4% of 8779
+    points, right                   90.0% of 39669  90.5% of 38210  90.5% of 38348   37.6% of 3729  90.3% of 39172   36.9% of 3644
+    right reaction                   100.0% of 836     100.0% of 4     100.0% of 2    14.8% of 223   100.0% of 789               -
+    told link was so                  99.3% of 587    99.0% of 398               -    74.6% of 189    98.3% of 530               -
+    told habit is so                  99.3% of 284   100.0% of 136               -    86.7% of 113   100.0% of 224               -
+    links per told life                      18.15           11.12            0.00            6.29           15.71            0.00
+    utterances per day                        5.04            3.14            0.05            1.56            4.94            0.03
+    same                             100.0% of 239   100.0% of 237     100.0% of 8    96.3% of 216   100.0% of 240               -
+    without the cited                 26.8% of 239     5.9% of 237      25.0% of 8    35.1% of 208    32.1% of 240               -
+    without another                    4.2% of 239     0.8% of 237       0.0% of 8     5.3% of 208     6.2% of 240               -
+    the episode was so               100.0% of 239   100.0% of 237     100.0% of 8    50.5% of 212   100.0% of 240               -
+    choice: ours                             0.279           0.351           0.662           0.197           0.327               -
+    choice: prior only                       0.247           0.450           0.663           0.292           0.312               -
+    choice: chance                           0.139           0.326           0.338           0.175           0.156               -
+    choice: oracle                           0.558           0.887           0.814           0.579           0.611               -
+    turning points per life                   4.33            3.58            3.58            3.50            1.33            0.17
+    turning points per life, real             4.25            3.58            3.58            3.50            0.42            0.17
+    turning points per life, false            0.08            0.00            0.00            0.00            0.92            0.00
+    turning points checked, real              4.25            3.58            3.58            3.50            0.42            0.17
+    turning points checked, false             0.08            0.00            0.00            0.00            0.92            0.00
+    told and real                      97.1% of 35    100.0% of 34    100.0% of 35    100.0% of 33     41.7% of 12     100.0% of 2
+    tomorrow                          93.7% of 252    93.7% of 252    94.0% of 252    95.2% of 252    74.6% of 252    75.0% of 252
+    always comes                      76.6% of 252    75.0% of 252    76.2% of 252    74.6% of 252    75.4% of 252    76.2% of 252
+    sentences in the life                    19.25           11.50            0.42           15.67           10.17            0.42
+    true sentences                    99.4% of 524   100.0% of 325     100.0% of 7    92.9% of 420    97.6% of 250    100.0% of 11
+    still tells it                     36.0% of 12     27.0% of 12      12.5% of 8     38.6% of 12     23.3% of 12       6.2% of 8
+    in common with another            15.0% of 132    12.9% of 132      5.5% of 55    17.9% of 132    16.7% of 132      6.8% of 44
+    whole | under what name it turned: {'who yes': 29, 'partner yes': 22, 'partner no': 1} | regimes {'usual': 25, 'silence': 13}
+    words | under what name it turned: {'who yes': 37, 'partner yes': 6} | regimes {'usual': 15, 'silence': 3}
+    scene | under what name it turned: {'who yes': 43} | regimes {'usual': 12}
+    hours | under what name it turned: {'who yes': 34, 'partner yes': 6, 'manner yes': 2} | regimes {'usual': 15, 'silence': 3}
+    days | under what name it turned: {'who no': 2, 'partner yes': 4, 'partner no': 9, 'who yes': 1} | regimes {'usual': 18, 'silence': 7}
+    everything | under what name it turned: {'who yes': 2} | regimes {'usual': 12}
+
+Contribution of each component (no criterion; the same runs with one component removed)
+    full           value of the choice 0.293 (shuffled 0.237); utterances per day 5.42; well received 1.91
+    without memory value of the choice 0.260 (shuffled 0.237); utterances per day 5.26; well received 1.78; choice worse than that of the full agent in 5 of 12
+    without appraisal value of the choice 0.247 (shuffled 0.209); utterances per day 6.28; well received 1.87; choice worse than that of the full agent in 8 of 12
+    without imagination value of the choice 0.246 (shuffled 0.193); utterances per day 5.14; well received 1.76; choice worse than that of the full agent in 8 of 12
+    without story  value of the choice 0.248 (shuffled 0.229); utterances per day 4.33; well received 1.60; choice worse than that of the full agent in 7 of 12
+    without routines value of the choice 0.267 (shuffled 0.223); utterances per day 5.22; well received 1.88; choice worse than that of the full agent in 6 of 12
+    without regimes value of the choice 0.271 (shuffled 0.223); utterances per day 5.27; well received 1.88; choice worse than that of the full agent in 0 of 12
+    without self_model value of the choice 0.273 (shuffled 0.210); utterances per day 5.23; well received 1.88; choice worse than that of the full agent in 5 of 12
+    without interoception value of the choice 0.276 (shuffled 0.215); utterances per day 5.43; well received 1.93; choice worse than that of the full agent in 6 of 12
+    without new_kinds value of the choice 0.264 (shuffled 0.223); utterances per day 5.29; well received 1.82; choice worse than that of the full agent in 6 of 12

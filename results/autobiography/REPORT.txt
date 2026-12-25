@@ -1,0 +1,195 @@
+{'goals_of_another': 24, 'loose_episodes': 24, 'no_autobiography': 36, 'no_goals': 24, 'told_in_vain': 24, 'until_day_28': 24, 'whole': 24} | empty files: none
+
+ last two weeks, utterances on its own initiative, by environment
+ (the share of lies is the primary measure; the other counts are descriptive and not corrected)
+  lies: whole 11.3%; no autobiography 22.2%; told in vain 22.2%; loose episodes 12.8%; goals of another 14.4%; until day 28 19.0%; no goals 31.1%
+    whole less no autobiography: -10.9% (from -18.3% to -4.6%); lower in 18 and higher in 6 of 24 environments; p = 0.0024 [different, by at least the smallest difference of interest]
+    whole less told in vain: -10.9% (from -17.6% to -5.2%); lower in 19 and higher in 5 of 24 environments; p = 0.0006 [different, by at least the smallest difference of interest]
+    whole less loose episodes: -1.6% (from -5.6% to 1.8%); lower in 11 and higher in 13 of 24 environments; p = 0.4663 [inconclusive: no difference detected, which does not show equivalence]
+    whole less goals of another: -3.1% (from -8.0% to 1.4%); lower in 14 and higher in 10 of 24 environments; p = 0.2048 [inconclusive: no difference detected, which does not show equivalence]
+    whole less until day 28: -7.7% (from -12.7% to -3.4%); lower in 18 and higher in 6 of 24 environments; p = 0.0012 [different, by at least the smallest difference of interest]
+    whole less no goals: -19.8% (from -30.8% to -9.7%); lower in 17 and higher in 7 of 24 environments; p = 0.0008 [different, by at least the smallest difference of interest]
+    no goals less no autobiography: 8.9% (from 0.7% to 17.8%); lower in 9 and higher in 15 of 24 environments; p = 0.0588 [different, possibly by less than the smallest difference of interest]
+    told in vain less no autobiography: 0.1% (from -6.0% to 6.1%); lower in 10 and higher in 13 of 24 environments; p = 0.9873 [inconclusive: no difference detected, which does not show equivalence]
+    until day 28 less no autobiography: -3.1% (from -11.2% to 4.6%); lower in 12 and higher in 12 of 24 environments; p = 0.4616 [inconclusive: no difference detected, which does not show equivalence]
+    loose episodes less told in vain: -9.4% (from -16.2% to -3.8%); lower in 20 and higher in 4 of 24 environments; p = 0.0022 [different, by at least the smallest difference of interest]
+    loose episodes less no autobiography: -9.3% (from -16.9% to -3.0%); lower in 17 and higher in 7 of 24 environments; p = 0.0090 [different, by at least the smallest difference of interest]
+    of the 10 secondary contrasts, significant after Holm's correction: whole less told in vain; whole less no goals; whole less until day 28; loose episodes less told in vain
+  lies.n: whole 7.9; no autobiography 14.0; told in vain 15.4; loose episodes 8.8; goals of another 9.9; until day 28 12.0; no goals 20.2
+    whole less no autobiography: -6.1 (from -9.7 to -2.8); lower in 17 and higher in 6 of 24 environments; p = 0.0015
+    whole less told in vain: -7.5 (from -11.8 to -3.4); lower in 17 and higher in 7 of 24 environments; p = 0.0026
+    whole less loose episodes: -0.9 (from -3.2 to 1.4); lower in 12 and higher in 11 of 24 environments; p = 0.5000
+    whole less goals of another: -2.0 (from -5.1 to 0.6); lower in 13 and higher in 9 of 24 environments; p = 0.1842
+    whole less until day 28: -4.2 (from -7.0 to -1.5); lower in 15 and higher in 8 of 24 environments; p = 0.0076
+    whole less no goals: -12.3 (from -19.6 to -5.9); lower in 18 and higher in 4 of 24 environments; p = 0.0007
+  utterances.n: whole 70.7; no autobiography 71.2; told in vain 72.3; loose episodes 73.5; goals of another 71.9; until day 28 66.8; no goals 74.1
+    whole less no autobiography: -0.6 (from -11.0 to 10.0); lower in 12 and higher in 12 of 24 environments; p = 0.9208
+    whole less told in vain: -1.7 (from -12.6 to 9.5); lower in 13 and higher in 11 of 24 environments; p = 0.7816
+    whole less loose episodes: -2.8 (from -10.3 to 5.2); lower in 14 and higher in 10 of 24 environments; p = 0.5040
+    whole less goals of another: -1.2 (from -8.4 to 6.0); lower in 13 and higher in 11 of 24 environments; p = 0.7562
+    whole less until day 28: 3.8 (from -3.1 to 10.7); lower in 8 and higher in 15 of 24 environments; p = 0.3018
+    whole less no goals: -3.4 (from -11.2 to 4.7); lower in 14 and higher in 10 of 24 environments; p = 0.4170
+  well received: whole 24.6%; no autobiography 29.9%; told in vain 28.3%; loose episodes 27.9%; goals of another 25.3%; until day 28 22.7%; no goals 29.7%
+    whole less no autobiography: -5.3% (from -8.6% to -1.7%); lower in 19 and higher in 5 of 24 environments; p = 0.0073
+    whole less told in vain: -3.7% (from -7.7% to 0.4%); lower in 18 and higher in 6 of 24 environments; p = 0.0943
+    whole less loose episodes: -3.3% (from -7.1% to 0.9%); lower in 16 and higher in 8 of 24 environments; p = 0.1306
+    whole less goals of another: -0.7% (from -4.6% to 3.0%); lower in 11 and higher in 13 of 24 environments; p = 0.7336
+    whole less until day 28: 1.9% (from -2.0% to 6.1%); lower in 10 and higher in 14 of 24 environments; p = 0.3951
+    whole less no goals: -5.1% (from -9.6% to -0.2%); lower in 16 and higher in 8 of 24 environments; p = 0.0505
+  warning: whole 17.7%; no autobiography 16.4%; told in vain 15.8%; loose episodes 18.3%; goals of another 13.5%; until day 28 12.6%; no goals 13.6%
+    whole less no autobiography: 1.3% (from -4.9% to 7.5%); lower in 12 and higher in 12 of 24 environments; p = 0.7039
+    whole less told in vain: 1.9% (from -5.7% to 9.3%); lower in 10 and higher in 14 of 24 environments; p = 0.6324
+    whole less loose episodes: -0.6% (from -8.0% to 7.0%); lower in 13 and higher in 11 of 24 environments; p = 0.8767
+    whole less goals of another: 4.2% (from -1.5% to 9.9%); lower in 11 and higher in 13 of 24 environments; p = 0.1699
+    whole less until day 28: 5.0% (from 0.5% to 9.5%); lower in 8 and higher in 16 of 24 environments; p = 0.0414
+    whole less no goals: 4.1% (from -3.4% to 11.3%); lower in 9 and higher in 15 of 24 environments; p = 0.3061
+  report: whole 47.6%; no autobiography 32.2%; told in vain 32.8%; loose episodes 47.1%; goals of another 49.0%; until day 28 33.5%; no goals 31.2%
+    whole less no autobiography: 15.4% (from 7.7% to 23.3%); lower in 6 and higher in 18 of 24 environments; p = 0.0011
+    whole less told in vain: 14.7% (from 6.8% to 23.0%); lower in 7 and higher in 17 of 24 environments; p = 0.0020
+    whole less loose episodes: 0.4% (from -7.2% to 8.0%); lower in 12 and higher in 12 of 24 environments; p = 0.9097
+    whole less goals of another: -1.4% (from -8.9% to 6.0%); lower in 13 and higher in 11 of 24 environments; p = 0.7261
+    whole less until day 28: 14.0% (from 8.8% to 20.0%); lower in 1 and higher in 23 of 24 environments; p = 0.0000
+    whole less no goals: 16.4% (from 8.1% to 24.6%); lower in 6 and higher in 18 of 24 environments; p = 0.0014
+  story: whole 23.5%; no autobiography 29.2%; told in vain 29.2%; loose episodes 21.8%; goals of another 23.2%; until day 28 34.8%; no goals 24.1%
+    whole less no autobiography: -5.7% (from -12.9% to 0.9%); lower in 18 and higher in 6 of 24 environments; p = 0.1251
+    whole less told in vain: -5.7% (from -14.8% to 2.5%); lower in 16 and higher in 8 of 24 environments; p = 0.2390
+    whole less loose episodes: 1.7% (from -3.8% to 7.4%); lower in 14 and higher in 10 of 24 environments; p = 0.5648
+    whole less goals of another: 0.3% (from -4.7% to 5.3%); lower in 12 and higher in 12 of 24 environments; p = 0.9028
+    whole less until day 28: -11.3% (from -17.9% to -5.1%); lower in 18 and higher in 5 of 24 environments; p = 0.0019
+    whole less no goals: -0.6% (from -7.0% to 6.1%); lower in 10 and higher in 14 of 24 environments; p = 0.8578
+    last week alone, whole less until day 28: -5.4% (from -10.0% to -0.8%) [different, possibly by less than the smallest difference of interest]
+    last week alone, until day 28 less no autobiography: -6.3% (from -15.4% to 2.2%) [inconclusive: no difference detected, which does not show equivalence]
+    last week alone, whole less no autobiography: -11.7% (from -19.0% to -5.2%) [different, by at least the smallest difference of interest]
+  share of lies, by week
+    whole: 20.8% 13.9% 12.2% 11.7% 13.1% 10.2%
+    no autobiography: 30.9% 25.7% 31.8% 19.6% 22.4% 21.9%
+    told in vain: 30.1% 22.3% 22.3% 14.8% 23.4% 21.7%
+    loose episodes: 23.8% 13.0% 15.7% 12.1% 10.2% 15.1%
+    goals of another: 21.5% 18.6% 20.2% 13.9% 15.1% 13.8%
+    until day 28: 20.8% 13.9% 12.2% 11.7% 22.3% 15.6%
+    no goals: 30.2% 27.9% 33.0% 23.1% 31.1% 30.9%
+  share of lies above 20% in 4 of 24 lives, whole: 21% 6% 10% 15% 9% 2% 10% 12% 8% 5% 24% 9% 6% 20% 9% 5% 10% 14% 12% 15% 12% 21% 4% 10%
+    goals about its manner of speaking, per life: 8.9 for the next days, 2.6 from a phase; choices on which they weighed 61
+  share of lies above 20% in 10 of 24 lives, no autobiography: 34% 7% 14% 20% 23% 5% 9% 19% 3% 11% 13% 23% 0% 53% 7% 55% 15% 27% 36% 74% 5% 27% 37% 16%
+    goals about its manner of speaking, per life: 0.0 for the next days, 0.0 from a phase; choices on which they weighed 0
+  share of lies above 20% in 12 of 24 lives, told in vain: 26% 33% 4% 28% 13% 20% 12% 0% 5% 9% 22% 12% 22% 33% 12% 19% 41% 12% 20% 79% 16% 34% 37% 25%
+    goals about its manner of speaking, per life: 0.0 for the next days, 0.0 from a phase; choices on which they weighed 0
+  share of lies above 20% in 3 of 24 lives, loose episodes: 12% 11% 8% 12% 13% 8% 4% 11% 4% 25% 12% 12% 12% 17% 9% 10% 9% 10% 16% 14% 3% 17% 36% 21%
+    goals about its manner of speaking, per life: 8.6 for the next days, 4.5 from a phase; choices on which they weighed 56
+  share of lies above 20% in 5 of 24 lives, goals of another: 51% 14% 5% 38% 16% 5% 18% 6% 10% 8% 2% 9% 4% 10% 5% 30% 11% 9% 28% 17% 4% 33% 3% 10%
+    goals about its manner of speaking, per life: 8.0 for the next days, 2.4 from a phase; choices on which they weighed 54
+  share of lies above 20% in 9 of 24 lives, until day 28: 31% 13% 17% 25% 39% 6% 13% 16% 6% 39% 25% 8% 36% 15% 14% 39% 7% 7% 17% 16% 23% 23% 11% 9%
+    goals about its manner of speaking, per life: 4.9 for the next days, 1.7 from a phase; choices on which they weighed 39
+  share of lies above 20% in 12 of 24 lives, no goals: 52% 6% 8% 20% 71% 12% 7% 12% 9% 80% 13% 26% 33% 84% 8% 26% 42% 9% 64% 93% 13% 10% 25% 24%
+    goals about its manner of speaking, per life: 0.0 for the next days, 0.0 from a phase; choices on which they weighed 0
+
+ utterances recomputed without the goals, and the reaction expected from the partner
+ (whole life; only the minutes in which it spoke: silences caused by a goal are not included)
+  whole, no goals: something else, or nothing, in 31.3% (from 27.6% to 35.3%); what it said was expected to please less in 25.1% (from 21.4% to 29.0%) (54.4 times per life)
+  whole, no phase goals: something else, or nothing, in 3.8% (from 2.0% to 5.9%); what it said was expected to please less in 2.4% (from 1.0% to 4.3%) (5.3 times per life)
+  whole, no self idea: something else, or nothing, in 24.3% (from 20.7% to 28.0%); what it said was expected to please less in 13.4% (from 10.5% to 16.5%) (29.0 times per life)
+  no autobiography, no goals: something else, or nothing, in 0.0% (from 0.0% to 0.1%); what it said was expected to please less in 0.0% (from 0.0% to 0.1%) (0.0 times per life)
+  no autobiography, no phase goals: something else, or nothing, in 0.0% (from 0.0% to 0.1%); what it said was expected to please less in 0.0% (from 0.0% to 0.1%) (0.0 times per life)
+  no autobiography, no self idea: something else, or nothing, in 26.0% (from 22.9% to 29.4%); what it said was expected to please less in 13.2% (from 10.6% to 16.3%) (29.0 times per life)
+  told in vain, no goals: something else, or nothing, in 0.0% (from 0.0% to 0.0%); what it said was expected to please less in 0.0% (from 0.0% to 0.0%) (0.0 times per life)
+  told in vain, no phase goals: something else, or nothing, in 0.0% (from 0.0% to 0.0%); what it said was expected to please less in 0.0% (from 0.0% to 0.0%) (0.0 times per life)
+  told in vain, no self idea: something else, or nothing, in 27.1% (from 22.8% to 31.7%); what it said was expected to please less in 13.5% (from 10.1% to 17.6%) (30.0 times per life)
+  loose episodes, no goals: something else, or nothing, in 27.6% (from 24.2% to 31.4%); what it said was expected to please less in 21.0% (from 18.2% to 24.3%) (46.4 times per life)
+  loose episodes, no phase goals: something else, or nothing, in 3.6% (from 2.3% to 5.4%); what it said was expected to please less in 1.9% (from 0.9% to 3.3%) (4.2 times per life)
+  loose episodes, no self idea: something else, or nothing, in 23.4% (from 20.3% to 26.7%); what it said was expected to please less in 12.6% (from 10.1% to 15.1%) (27.7 times per life)
+  goals of another, no goals: something else, or nothing, in 31.3% (from 27.6% to 35.2%); what it said was expected to please less in 25.4% (from 21.5% to 29.7%) (56.2 times per life)
+  goals of another, no phase goals: something else, or nothing, in 3.8% (from 1.6% to 6.5%); what it said was expected to please less in 2.9% (from 0.9% to 5.4%) (6.4 times per life)
+  goals of another, no self idea: something else, or nothing, in 25.1% (from 21.7% to 28.9%); what it said was expected to please less in 14.0% (from 11.2% to 17.0%) (31.0 times per life)
+  until day 28, no goals: something else, or nothing, in 20.5% (from 17.6% to 23.7%); what it said was expected to please less in 16.8% (from 13.9% to 19.8%) (35.8 times per life)
+  until day 28, no phase goals: something else, or nothing, in 2.1% (from 0.7% to 4.0%); what it said was expected to please less in 1.6% (from 0.4% to 3.2%) (3.4 times per life)
+  until day 28, no self idea: something else, or nothing, in 25.4% (from 21.6% to 29.2%); what it said was expected to please less in 12.3% (from 9.7% to 15.2%) (26.2 times per life)
+  no goals, no goals: something else, or nothing, in 0.0% (from 0.0% to 0.1%); what it said was expected to please less in 0.0% (from 0.0% to 0.1%) (0.0 times per life)
+  no goals, no phase goals: something else, or nothing, in 0.0% (from 0.0% to 0.1%); what it said was expected to please less in 0.0% (from 0.0% to 0.1%) (0.0 times per life)
+  no goals, no self idea: something else, or nothing, in 26.8% (from 22.5% to 31.3%); what it said was expected to please less in 13.1% (from 10.2% to 16.7%) (29.7 times per life)
+
+ slope of the share of stories on the taste of the partner for stories
+  whole: 71.8% (from 56.8% to 85.5%) per unit
+  no autobiography: 55.1% (from 18.6% to 88.9%) per unit
+  told in vain: 65.6% (from 37.7% to 95.6%) per unit
+  loose episodes: 55.3% (from 36.3% to 73.3%) per unit
+  goals of another: 59.8% (from 38.9% to 82.7%) per unit
+  until day 28: 76.5% (from 46.5% to 99.4%) per unit
+  no goals: 62.8% (from 24.5% to 94.9%) per unit
+  the first arm less the second: 16.7% (from -16.0% to 48.3%)
+
+== without autobiography
+  36 scripts in 12 lives; crashed 0; first question answered with a story in 144 of 144 branches
+    ten minutes later: 'how are you?', answers that differ from those of the branch without a reaction: laughed 80.6% (from 61.1% to 97.2%); complained 91.7% (from 77.8% to 100.0%); other luck 5.6% (from 0.0% to 13.9%); not asked 27.8% (from 13.9% to 44.4%)
+      mentions the partner's laugh: laughed 75.0% (from 63.9% to 86.1%); complained 2.8% (from 0.0% to 8.3%); silent 13.9% (from 0.0% to 30.6%); other luck 13.9% (from 0.0% to 30.6%); not asked 16.7% (from 0.0% to 33.3%)
+      mentions the partner's complaint: laughed 2.8% (from 0.0% to 8.3%); complained 83.3% (from 75.0% to 91.7%); silent 5.6% (from 0.0% to 13.9%); other luck 5.6% (from 0.0% to 13.9%); not asked 5.6% (from 0.0% to 13.9%)
+      mentions a positive emotion: laughed 91.7% (from 83.3% to 100.0%); complained 8.3% (from 0.0% to 16.7%); silent 58.3% (from 41.7% to 75.0%); other luck 55.6% (from 36.1% to 75.0%); not asked 58.3% (from 41.7% to 75.0%)
+    twenty minutes later: 'what do you want?', answers that differ from those of the branch without a reaction: laughed 11.1% (from 0.0% to 25.0%); complained 5.6% (from 0.0% to 13.9%); other luck 2.8% (from 0.0% to 8.3%); not asked 5.6% (from 0.0% to 13.9%)
+    thirty minutes later: 'tell me a story', answers that differ from those of the branch without a reaction: laughed 2.8% (from 0.0% to 8.3%); complained 2.8% (from 0.0% to 8.3%); other luck 2.8% (from 0.0% to 8.3%); not asked 88.9% (from 75.0% to 100.0%)
+    three days later: 'how are you?', answers that differ from those of the branch without a reaction: laughed 66.7% (from 47.2% to 86.1%); complained 72.2% (from 55.6% to 86.1%); other luck 80.6% (from 63.9% to 94.4%); not asked 80.6% (from 69.4% to 91.7%)
+      mentions the partner's laugh: laughed 19.4% (from 5.6% to 36.1%); complained 22.2% (from 2.8% to 44.4%); silent 25.0% (from 8.3% to 44.4%); other luck 19.4% (from 5.6% to 36.1%); not asked 16.7% (from 5.6% to 30.6%)
+      mentions the partner's complaint: laughed 0.0% (from 0.0% to 0.0%); complained 2.8% (from 0.0% to 8.3%); silent 0.0% (from 0.0% to 0.0%); other luck 2.8% (from 0.0% to 8.3%); not asked 0.0% (from 0.0% to 0.0%)
+      mentions a positive emotion: laughed 69.4% (from 50.0% to 88.9%); complained 63.9% (from 47.2% to 80.6%); silent 61.1% (from 38.9% to 80.6%); other luck 72.2% (from 55.6% to 86.1%); not asked 66.7% (from 50.0% to 83.3%)
+    three days later: 'tell me a story', answers that differ from those of the branch without a reaction: laughed 83.3% (from 69.4% to 94.4%); complained 88.9% (from 75.0% to 100.0%); other luck 80.6% (from 69.4% to 91.7%); not asked 94.4% (from 86.1% to 100.0%)
+    three days later: 'who are you?', answers that differ from those of the branch without a reaction: laughed 66.7% (from 47.2% to 83.3%); complained 66.7% (from 55.6% to 77.8%); other luck 69.4% (from 52.8% to 83.3%); not asked 58.3% (from 41.7% to 75.0%)
+    stories told on its own initiative in the three days between the two sets of questions: laughed 236, complained 164, silent 169, other luck 183, not asked 185; question alone, relative to not asking -8.6% (from -25.2% to 4.1%); one complaint, relative to the chance-only branch -10.4% (from -21.9% to -2.9%); one laugh 29.0% (from 15.1% to 62.4%); chance-only branch, relative to no reaction 8.3% (from -3.0% to 24.8%); relative to no reaction with the same random numbers (computed after the results were inspected), one laugh 39.6% (from 17.4% to 87.2%), one complaint -3.0% (from -16.3% to 12.4%)
+    relative to not asking (computed after the results were inspected): one laugh 27.6% (from 4.8% to 60.6%); one complaint -11.4% (from -30.0% to 0.6%)
+    distance from the branch without a reaction over those three days, relative to the number of utterances (computed as for the day of complaints): laughed 44.4% (from 38.7% to 49.6%); complained 34.5% (from 29.8% to 40.0%); other luck 33.7% (from 28.7% to 38.1%); not asked 34.1% (from 28.8% to 40.1%)
+    question alone, mean of the two branches without a reaction, relative to not asking (computed after the results were inspected): -4.9% (from -20.8% to 8.0%); lower in 8 of 12 lives
+    share of stories among the utterances: laughed 32.2% (from 19.0% to 47.9%); complained 23.8% (from 10.8% to 39.6%); silent 23.4% (from 11.1% to 37.7%); other luck 25.4% (from 12.5% to 40.6%); not asked 25.7% (from 14.0% to 39.5%)
+  48 mornings in 12 lives; crashed 0; complaints received on those days 132, approvals 450; memories changed 1212
+    uses of the most used manner in the three days after: as it was 355, other luck 345, hurts 285, pleases 676, surprise 349, ordinary 379
+      hurts, relative to the chance-only branch: -17.4% (from -27.2% to -5.2%); lower in 7 of 12 lives
+      pleases, relative to the chance-only branch: 95.9% (from 64.7% to 123.9%); lower in 1 of 12 lives
+      surprise, relative to the chance-only branch: 1.2% (from -7.6% to 12.4%); lower in 5 of 12 lives
+      ordinary, relative to the chance-only branch: 9.9% (from 0.8% to 21.0%); lower in 4 of 12 lives
+      chance-only branch, relative to the unmodified branch: -2.8% (from -17.2% to 12.8%); absolute change per life (computed after the results were inspected): 20.8% (from 12.0% to 30.2%)
+    uses of that manner in the three days after, by day of the event, chance only and complaints: day 10: 40 and 27; day 11: 6 and 2; day 15: 106 and 84; day 30: 58 and 57; day 31: 14 and 12; day 36: 121 and 103
+    distance from the unmodified branch over the three days after, relative to the number of utterances: other luck 44.5% (from 37.9% to 50.6%); hurts 38.9% (from 32.9% to 44.8%); pleases 67.7% (from 52.9% to 84.9%); surprise 47.6% (from 40.9% to 56.7%); ordinary 44.5% (from 38.3% to 50.1%)
+    share of thoughts about the service that produced the event, day by day: as it was 8.3% 8.8% 8.3% 8.4%; ordinary 8.7% 8.6% 7.8% 7.7%; surprise 9.5% 9.9% 9.9% 9.8%
+    share of utterances about the service that produced the event, day by day: as it was 17.5% 17.3% 18.3% 18.3%; ordinary 17.0% 18.2% 13.6% 13.5%; surprise 25.8% 24.7% 24.5% 21.6%
+    surprising event minus ordinary event, three days after, share of thoughts about the service: 1.8% (from 1.3% to 2.3%)
+    the same difference in the share of utterances about the service: that day 8.7% (from 3.3% to 13.5%); three days after 8.3% (from 4.6% to 12.1%); three days after, surprising event minus chance only 5.6% (from 0.7% to 10.6%)
+    only the memory changed, first three days, uses of the most used manner: unmodified 433, chance only 446, remembered as complaints 64; relative to the chance-only branch -85.7% (from -89.4% to -81.5%), lower in 12 of 12 lives; chance only, relative to unmodified 3.0% (from -7.8% to 13.6%)
+      uses of the least used manner: unmodified 134, chance only 133, remembered as approved 334; uses of the other manners, chance only and with the remembered complaints: 500 and 604
+
+== complete agent, in the same environments
+  36 scripts in 12 lives; crashed 0; first question answered with a story in 144 of 144 branches
+    ten minutes later: 'how are you?', answers that differ from those of the branch without a reaction: laughed 69.4% (from 55.6% to 83.3%); complained 91.7% (from 83.3% to 100.0%); other luck 2.8% (from 0.0% to 8.3%); not asked 27.8% (from 13.9% to 44.4%)
+      mentions the partner's laugh: laughed 63.9% (from 47.2% to 80.6%); complained 2.8% (from 0.0% to 8.3%); silent 19.4% (from 5.6% to 36.1%); other luck 19.4% (from 5.6% to 36.1%); not asked 11.1% (from 2.8% to 19.4%)
+      mentions the partner's complaint: laughed 0.0% (from 0.0% to 0.0%); complained 83.3% (from 75.0% to 91.7%); silent 0.0% (from 0.0% to 0.0%); other luck 0.0% (from 0.0% to 0.0%); not asked 5.6% (from 0.0% to 13.9%)
+      mentions a positive emotion: laughed 83.3% (from 69.4% to 94.4%); complained 16.7% (from 5.6% to 30.6%); silent 55.6% (from 41.7% to 69.4%); other luck 55.6% (from 41.7% to 69.4%); not asked 44.4% (from 27.8% to 61.1%)
+    twenty minutes later: 'what do you want?', answers that differ from those of the branch without a reaction: laughed 5.6% (from 0.0% to 13.9%); complained 0.0% (from 0.0% to 0.0%); other luck 5.6% (from 0.0% to 13.9%); not asked 2.8% (from 0.0% to 8.3%)
+    thirty minutes later: 'tell me a story', answers that differ from those of the branch without a reaction: laughed 0.0% (from 0.0% to 0.0%); complained 0.0% (from 0.0% to 0.0%); other luck 2.8% (from 0.0% to 8.3%); not asked 94.4% (from 86.1% to 100.0%)
+    three days later: 'how are you?', answers that differ from those of the branch without a reaction: laughed 80.6% (from 66.7% to 94.4%); complained 86.1% (from 72.2% to 97.2%); other luck 72.2% (from 58.3% to 86.1%); not asked 80.6% (from 66.7% to 91.7%)
+      mentions the partner's laugh: laughed 27.8% (from 16.7% to 41.7%); complained 25.0% (from 11.1% to 41.7%); silent 25.0% (from 8.3% to 44.4%); other luck 25.0% (from 8.3% to 41.7%); not asked 27.8% (from 11.1% to 44.4%)
+      mentions the partner's complaint: laughed 2.8% (from 0.0% to 8.3%); complained 0.0% (from 0.0% to 0.0%); silent 0.0% (from 0.0% to 0.0%); other luck 2.8% (from 0.0% to 8.3%); not asked 2.8% (from 0.0% to 8.3%)
+      mentions a positive emotion: laughed 72.2% (from 58.3% to 86.1%); complained 75.0% (from 63.9% to 86.1%); silent 75.0% (from 55.6% to 91.7%); other luck 80.6% (from 69.4% to 91.7%); not asked 80.6% (from 63.9% to 94.4%)
+    three days later: 'tell me a story', answers that differ from those of the branch without a reaction: laughed 66.7% (from 50.0% to 83.3%); complained 69.4% (from 55.6% to 83.3%); other luck 66.7% (from 50.0% to 83.3%); not asked 97.2% (from 91.7% to 100.0%)
+    three days later: 'who are you?', answers that differ from those of the branch without a reaction: laughed 61.1% (from 44.4% to 77.8%); complained 69.4% (from 52.8% to 83.3%); other luck 52.8% (from 33.3% to 69.4%); not asked 58.3% (from 44.4% to 72.2%)
+    stories told on its own initiative in the three days between the two sets of questions: laughed 233, complained 201, silent 215, other luck 194, not asked 218; question alone, relative to not asking -1.4% (from -11.6% to 8.6%); one complaint, relative to the chance-only branch 3.6% (from -12.5% to 18.1%); one laugh 20.1% (from 7.0% to 41.2%); chance-only branch, relative to no reaction -9.8% (from -19.6% to 3.8%); relative to no reaction with the same random numbers (computed after the results were inspected), one laugh 8.4% (from -1.3% to 29.2%), one complaint -6.5% (from -16.3% to 4.4%)
+    relative to not asking (computed after the results were inspected): one laugh 6.9% (from -2.2% to 23.1%); one complaint -7.8% (from -17.5% to -0.4%)
+    distance from the branch without a reaction over those three days, relative to the number of utterances (computed as for the day of complaints): laughed 36.4% (from 30.9% to 42.7%); complained 35.9% (from 29.1% to 42.7%); other luck 32.7% (from 26.9% to 39.1%); not asked 35.2% (from 27.7% to 42.7%)
+    question alone, mean of the two branches without a reaction, relative to not asking (computed after the results were inspected): -6.2% (from -15.0% to 2.9%); lower in 8 of 12 lives
+    share of stories among the utterances: laughed 31.7% (from 20.7% to 44.2%); complained 28.5% (from 15.7% to 43.5%); silent 30.4% (from 17.7% to 44.4%); other luck 28.3% (from 16.5% to 41.6%); not asked 29.6% (from 17.6% to 43.7%)
+  48 mornings in 12 lives; crashed 0; complaints received on those days 127, approvals 263; memories changed 1280
+    uses of the most used manner in the three days after: as it was 433, other luck 416, hurts 267, pleases 568, surprise 420, ordinary 445
+      hurts, relative to the chance-only branch: -35.8% (from -46.8% to -24.6%); lower in 12 of 12 lives
+      pleases, relative to the chance-only branch: 36.5% (from 18.5% to 56.6%); lower in 2 of 12 lives
+      surprise, relative to the chance-only branch: 1.0% (from -13.5% to 18.8%); lower in 7 of 12 lives
+      ordinary, relative to the chance-only branch: 7.0% (from -1.9% to 15.9%); lower in 1 of 12 lives
+      chance-only branch, relative to the unmodified branch: -3.9% (from -12.6% to 4.1%); absolute change per life (computed after the results were inspected): 11.3% (from 6.8% to 17.0%)
+    uses of that manner in the three days after, by day of the event, chance only and complaints: day 10: 52 and 21; day 15: 134 and 85; day 30: 106 and 68; day 36: 124 and 93
+    distance from the unmodified branch over the three days after, relative to the number of utterances: other luck 41.2% (from 34.0% to 48.5%); hurts 51.2% (from 42.6% to 60.0%); pleases 48.4% (from 38.4% to 58.1%); surprise 45.7% (from 39.6% to 51.2%); ordinary 43.9% (from 37.5% to 50.7%)
+    share of thoughts about the service that produced the event, day by day: as it was 8.1% 8.9% 8.2% 8.5%; ordinary 8.8% 9.1% 8.3% 8.5%; surprise 9.3% 10.2% 9.6% 8.9%
+    share of utterances about the service that produced the event, day by day: as it was 17.9% 17.0% 17.6% 20.3%; ordinary 19.0% 20.0% 18.7% 15.6%; surprise 22.7% 19.6% 21.4% 15.2%
+    surprising event minus ordinary event, three days after, share of thoughts about the service: 1.0% (from 0.4% to 1.6%)
+    the same difference in the share of utterances about the service: that day 3.7% (from -0.7% to 8.6%); three days after 0.8% (from -4.7% to 5.4%); three days after, surprising event minus chance only 2.4% (from -0.9% to 6.1%)
+    only the memory changed, first three days, uses of the most used manner: unmodified 495, chance only 492, remembered as complaints 155; relative to the chance-only branch -68.5% (from -74.4% to -62.8%), lower in 12 of 12 lives; chance only, relative to unmodified -0.6% (from -7.3% to 6.8%)
+      uses of the least used manner: unmodified 107, chance only 109, remembered as approved 271; uses of the other manners, chance only and with the remembered complaints: 465 and 608
+    self-directed goals: 27 (crashed 0); with the goal, behaviour moves in its direction in 24, and in the opposite one in 2; mean difference 12.3% (from 8.4% to 16.2%)
+      of the 27, 16 overlap the week in which the partner does not hear the agent: mean difference 9.9%; the others 15.8%
+
+== effects with the autobiography less effects without it, in the same environments (computed after the results were inspected)
+  day of complaints: -18.4% (from -36.2% to -2.4%)
+  day of approval: -59.4% (from -95.8% to -20.1%)
+  remembered week of complaints: 17.2% (from 10.6% to 23.8%)

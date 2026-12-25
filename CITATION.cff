@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or its recorded lives, please cite the paper."
+title: "What Makes a Narrator? A Closed-Loop Agent That Tells Its Own Life and Acts Inside the Story It Makes Up"
+type: software
+authors:
+  - family-names: Santos
+    given-names: Gabriel
+    affiliation: "Limiar Research"
+    email: gabriel@limiarresearch.com.br
+repository-code: "https://github.com/LimiarResearch/what-makes-a-narrator"
+version: 1.0.0
+doi: 10.5281/zenodo.25629926
+date-released: 2026-12-25
+license: MIT
+keywords:
+  - narrator
+  - narrative self
+  - autobiographical memory
+  - sense of agency
+  - inner speech
+  - ablation
+  - simulated agent
+preferred-citation:
+  type: article
+  title: "What Makes a Narrator? A Closed-Loop Agent That Tells Its Own Life and Acts Inside the Story It Makes Up"
+  authors:
+    - family-names: Santos
+      given-names: Gabriel
+      affiliation: "Limiar Research"
+      email: gabriel@limiarresearch.com.br
+  doi: 10.5281/zenodo.25629926
+  year: 2026
+  month: 12

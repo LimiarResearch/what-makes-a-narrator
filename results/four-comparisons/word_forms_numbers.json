@@ -1,0 +1,45 @@
+{
+ "lives": 72,
+ "lives with a form": 72,
+ "forms": 143,
+ "forms per life": [
+  13.0,
+  5,
+  25
+ ],
+ "share of the words": 0.002412301896742065,
+ "asked": {
+  "asked": 15000,
+  "with a new form": 335,
+  "right": 127
+ },
+ "asked, by age": {
+  "3": {
+   "asked": 3000,
+   "with a new form": 62,
+   "right": 28
+  },
+  "7": {
+   "asked": 3000,
+   "with a new form": 112,
+   "right": 50
+  },
+  "14": {
+   "asked": 3000,
+   "with a new form": 74,
+   "right": 22
+  },
+  "21": {
+   "asked": 3000,
+   "with a new form": 48,
+   "right": 15
+  },
+  "27": {
+   "asked": 3000,
+   "with a new form": 39,
+   "right": 12
+  }
+ },
+ "asked lives": 12,
+ "heard outside the grammar": []
+}
